@@ -1,0 +1,1162 @@
+/* DSE 中史每日十題 — App Logic */
+(function () {
+  'use strict';
+
+  const STORAGE_KEYS = {
+    CUSTOM_BANK: 'dse_chist_custom_bank_v1',
+    REMOVED_IDS: 'dse_chist_removed_ids_v1',
+    PROGRESS: 'dse_chist_progress_v1'
+  };
+
+  // ---------- State ----------
+  let questions = [];
+  let progress = loadProgress();
+  let currentTopicFilter = 'all';
+  let quizState = null;
+
+  // ---------- Init ----------
+  function init() {
+    loadQuestions();
+    registerSW();
+    bindEvents();
+    renderAll();
+  }
+
+  function registerSW() {
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  }
+
+  function todayStr(offsetDays = 0) {
+    const d = new Date();
+    d.setDate(d.getDate() + offsetDays);
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+
+  function loadProgress() {
+    const fallback = {
+      answeredTotal: 0,
+      correctTotal: 0,
+      masteredIds: [],
+      mistakes: {}, // { [id]: { count: number, lastWrong: ISO } }
+      dailyHistory: {}, // { 'YYYY-MM-DD': { done: boolean, score: number, total: number, ids: [] } }
+      streak: 0,
+      bestStreak: 0
+    };
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.PROGRESS);
+      if (!raw) return fallback;
+      return Object.assign(fallback, JSON.parse(raw));
+    } catch {
+      return fallback;
+    }
+  }
+
+  function saveProgress() {
+    localStorage.setItem(STORAGE_KEYS.PROGRESS, JSON.stringify(progress));
+  }
+
+  function loadQuestions() {
+    const builtIn = Array.isArray(window.BUILTIN_QUESTIONS) ? window.BUILTIN_QUESTIONS : [];
+    let custom = [];
+    let removed = [];
+    try {
+      custom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_BANK) || '[]');
+      removed = JSON.parse(localStorage.getItem(STORAGE_KEYS.REMOVED_IDS) || '[]');
+    } catch {
+      custom = [];
+      removed = [];
+    }
+    const removedSet = new Set(removed);
+    const map = new Map();
+    builtIn.forEach((q) => {
+      if (!removedSet.has(q.id)) map.set(q.id, q);
+    });
+    custom.forEach((q) => {
+      if (q && q.id) map.set(q.id, { ...q, isCustom: true });
+    });
+    questions = Array.from(map.values());
+  }
+
+  function saveCustomQuestions(newItems) {
+    let existing = [];
+    try {
+      existing = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_BANK) || '[]');
+    } catch {
+      existing = [];
+    }
+    const map = new Map(existing.map((q) => [q.id, q]));
+    newItems.forEach((q) => map.set(q.id, { ...q, isCustom: true }));
+    localStorage.setItem(STORAGE_KEYS.CUSTOM_BANK, JSON.stringify(Array.from(map.values())));
+    loadQuestions();
+  }
+
+  function deleteQuestionById(id) {
+    let custom = [];
+    let removed = [];
+    try {
+      custom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_BANK) || '[]');
+      removed = JSON.parse(localStorage.getItem(STORAGE_KEYS.REMOVED_IDS) || '[]');
+    } catch {}
+    custom = custom.filter((q) => q.id !== id);
+    if (!removed.includes(id)) removed.push(id);
+    localStorage.setItem(STORAGE_KEYS.CUSTOM_BANK, JSON.stringify(custom));
+    localStorage.setItem(STORAGE_KEYS.REMOVED_IDS, JSON.stringify(removed));
+    delete progress.mistakes[id];
+    progress.masteredIds = progress.masteredIds.filter((x) => x !== id);
+    saveProgress();
+    loadQuestions();
+    renderAll();
+    showToast('已刪除題目');
+  }
+
+  // ---------- Streak & Daily Seed ----------
+  function computeStreak() {
+    let streak = 0;
+    let offset = 0;
+    if (!progress.dailyHistory[todayStr(0)]?.done) {
+      offset = -1; // still alive if completed yesterday
+    }
+    while (progress.dailyHistory[todayStr(offset)]?.done) {
+      streak++;
+      offset--;
+    }
+    progress.streak = streak;
+    if (streak > progress.bestStreak) progress.bestStreak = streak;
+    saveProgress();
+    return streak;
+  }
+
+  function hashString(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function seededShuffle(arr, seedStr) {
+    const copy = arr.slice();
+    let seed = hashString(seedStr);
+    for (let i = copy.length - 1; i > 0; i--) {
+      seed = (Math.imul(1664525, seed) + 1013904223) >>> 0;
+      const j = seed % (i + 1);
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function shuffle(arr) {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function getDailyQuestions() {
+    const today = todayStr();
+    const record = progress.dailyHistory[today];
+    if (record && Array.isArray(record.ids) && record.ids.length > 0) {
+      const byId = new Map(questions.map((q) => [q.id, q]));
+      const resolved = record.ids.map((id) => byId.get(id)).filter(Boolean);
+      if (resolved.length > 0) return resolved;
+    }
+    // Build a balanced 10-question daily set: prioritize mistakes + unmastered, mix MC/TF/Match
+    const mistakeIds = new Set(Object.keys(progress.mistakes));
+    const masteredSet = new Set(progress.masteredIds);
+
+    const priority = seededShuffle(
+      questions.filter((q) => mistakeIds.has(q.id) || !masteredSet.has(q.id)),
+      today + '-p'
+    );
+    const rest = seededShuffle(
+      questions.filter((q) => !mistakeIds.has(q.id) && masteredSet.has(q.id)),
+      today + '-r'
+    );
+    const pool = [...priority, ...rest];
+
+    // Ensure nice mix: up to 6 MC, 2 TF, 2 Match if available
+    const pick = [];
+    const used = new Set();
+    const takeByType = (type, limit) => {
+      for (const q of pool) {
+        if (pick.length >= 10) break;
+        if (q.type === type && !used.has(q.id)) {
+          pick.push(q);
+          used.add(q.id);
+          if (--limit <= 0) break;
+        }
+      }
+    };
+    takeByType('mc', 6);
+    takeByType('tf', 2);
+    takeByType('match', 2);
+    for (const q of pool) {
+      if (pick.length >= 10) break;
+      if (!used.has(q.id)) {
+        pick.push(q);
+        used.add(q.id);
+      }
+    }
+    return seededShuffle(pick, today + '-order');
+  }
+
+  // ---------- Rendering ----------
+  function renderAll() {
+    renderHeader();
+    renderHome();
+    renderTopics();
+    renderMistakes();
+    renderManage();
+  }
+
+  function renderHeader() {
+    const d = new Date();
+    const weekdays = ['日', '一', '二', '三', '四', '五', '六'];
+    document.getElementById('headerDate').textContent =
+      `${d.getMonth() + 1}月${d.getDate()}日（星期${weekdays[d.getDay()]}）· Scan Notes 題庫`;
+    const streak = computeStreak();
+    document.getElementById('streakCount').textContent = streak;
+  }
+
+  function renderHome() {
+    const today = todayStr();
+    const dailyRec = progress.dailyHistory[today];
+    const dailyTag = document.getElementById('dailyStatusTag');
+    const dailyProgText = document.getElementById('dailyProgressText');
+    const dailyProgBar = document.getElementById('dailyProgressBar');
+    const dailyHeroDesc = document.getElementById('dailyHeroDesc');
+    const btnStartDaily = document.getElementById('btnStartDaily');
+
+    if (dailyRec && dailyRec.done) {
+      dailyTag.textContent = '✓ 今日已完成';
+      dailyProgText.textContent = `得分 ${dailyRec.score} / ${dailyRec.total}`;
+      dailyProgBar.style.width = '100%';
+      dailyHeroDesc.textContent = '太讚了！今日打卡已完成，隨時可以重溫或挑戰隨機十題。';
+      btnStartDaily.textContent = '重溫今日十題';
+    } else {
+      dailyTag.textContent = '今日挑戰';
+      dailyProgText.textContent = `0 / ${Math.min(10, questions.length)} 題`;
+      dailyProgBar.style.width = '0%';
+      dailyHeroDesc.textContent = '涵蓋秦漢、晚清（上／下）及民國筆記重點，3 分鐘輕鬆溫習。';
+      btnStartDaily.textContent = '開始今日十題';
+    }
+
+    // 7-day strip
+    const weekStrip = document.getElementById('weekStrip');
+    const weekdays = ['日', '一', '二', '三', '四', '五', '六'];
+    weekStrip.innerHTML = '';
+    for (let i = -6; i <= 0; i++) {
+      const ds = todayStr(i);
+      const dt = new Date();
+      dt.setDate(dt.getDate() + i);
+      const done = Boolean(progress.dailyHistory[ds]?.done);
+      const isToday = i === 0;
+      const cell = document.createElement('div');
+      cell.className = 'day-cell';
+      cell.innerHTML = `
+        <span class="day-lbl">${isToday ? '今' : weekdays[dt.getDay()]}</span>
+        <div class="day-dot ${done ? 'done' : ''} ${isToday ? 'today' : ''}">${done ? '✓' : dt.getDate()}</div>
+      `;
+      weekStrip.appendChild(cell);
+    }
+
+    const totalDays = Object.values(progress.dailyHistory).filter((x) => x && x.done).length;
+    document.getElementById('totalDaysLabel').textContent = `累計 ${totalDays} 天`;
+
+    // Quick mistakes count
+    const mistakeCount = Object.keys(progress.mistakes).filter((id) =>
+      questions.some((q) => q.id === id)
+    ).length;
+    document.getElementById('quickMistakeSub').textContent = `${mistakeCount} 題待重溫`;
+
+    const badge = document.getElementById('navMistakeBadge');
+    if (mistakeCount > 0) {
+      badge.textContent = mistakeCount > 99 ? '99+' : mistakeCount;
+      badge.classList.remove('hidden');
+    } else {
+      badge.classList.add('hidden');
+    }
+
+    // Stats
+    const acc = progress.answeredTotal > 0
+      ? Math.round((progress.correctTotal / progress.answeredTotal) * 100)
+      : 0;
+    document.getElementById('bankCountLabel').textContent = `題庫共 ${questions.length} 題`;
+    document.getElementById('statAnswered').textContent = progress.answeredTotal;
+    document.getElementById('statAccuracy').textContent = `${acc}%`;
+    document.getElementById('statMastered').textContent = progress.masteredIds.length;
+    document.getElementById('statBestStreak').textContent = progress.bestStreak;
+  }
+
+  function renderTopics() {
+    const container = document.getElementById('topicsContainer');
+    const filtered = currentTopicFilter === 'all'
+      ? questions
+      : questions.filter((q) => q.type === currentTopicFilter);
+
+    const masteredSet = new Set(progress.masteredIds);
+    const eraMap = new Map();
+
+    filtered.forEach((q) => {
+      if (!eraMap.has(q.era)) eraMap.set(q.era, new Map());
+      const topicMap = eraMap.get(q.era);
+      if (!topicMap.has(q.topic)) topicMap.set(q.topic, []);
+      topicMap.get(q.topic).push(q);
+    });
+
+    if (eraMap.size === 0) {
+      container.innerHTML = `<div class="empty-state"><div class="empty-emoji">📜</div><p>此篩選暫無題目</p></div>`;
+      return;
+    }
+
+    container.innerHTML = '';
+    eraMap.forEach((topicMap, eraName) => {
+      const eraQuestions = Array.from(topicMap.values()).flat();
+      const group = document.createElement('div');
+      group.className = 'era-group';
+
+      const heading = document.createElement('div');
+      heading.className = 'era-heading';
+      heading.innerHTML = `<h2>${escapeHtml(eraName)}</h2>`;
+      const eraBtn = document.createElement('button');
+      eraBtn.className = 'era-btn';
+      eraBtn.textContent = `隨機練 ${Math.min(10, eraQuestions.length)} 題`;
+      eraBtn.addEventListener('click', () => {
+        startQuiz(shuffle(eraQuestions).slice(0, 10), `${eraName} · 綜合練習`, false);
+      });
+      heading.appendChild(eraBtn);
+      group.appendChild(heading);
+
+      topicMap.forEach((qs, topicName) => {
+        const mastered = qs.filter((q) => masteredSet.has(q.id)).length;
+        const pct = Math.round((mastered / qs.length) * 100);
+        const card = document.createElement('div');
+        card.className = 'topic-card';
+        card.innerHTML = `
+          <div class="topic-top">
+            <div>
+              <div class="topic-name">${escapeHtml(topicName)}</div>
+              <div class="topic-meta">共 ${qs.length} 題 · 已掌握 ${mastered}/${qs.length}（${pct}%）</div>
+            </div>
+            <div class="topic-actions">
+              <button class="btn btn-primary btn-sm btn-start-topic">開始練習</button>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: ${pct}%; background: var(--jade);"></div>
+          </div>
+        `;
+        card.querySelector('.btn-start-topic').addEventListener('click', () => {
+          startQuiz(shuffle(qs).slice(0, 10), topicName, false);
+        });
+        group.appendChild(card);
+      });
+
+      container.appendChild(group);
+    });
+  }
+
+  function renderMistakes() {
+    const listEl = document.getElementById('mistakesList');
+    const btnReview = document.getElementById('btnReviewMistakes');
+    const summaryEl = document.getElementById('mistakesSummary');
+
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    const mistakeEntries = Object.entries(progress.mistakes)
+      .map(([id, meta]) => ({ q: byId.get(id), meta }))
+      .filter((item) => item.q)
+      .sort((a, b) => (b.meta.count || 1) - (a.meta.count || 1));
+
+    btnReview.disabled = mistakeEntries.length === 0;
+    summaryEl.textContent = mistakeEntries.length > 0
+      ? `目前有 ${mistakeEntries.length} 道錯題，重練答對後會自動標記掌握！`
+      : '目前沒有錯題，繼續保持！';
+
+    if (mistakeEntries.length === 0) {
+      listEl.innerHTML = `
+        <div class="empty-state">
+          <div class="empty-emoji">✨</div>
+          <p>錯題本空空如也！<br/>去完成「每日十題」挑戰吧。</p>
+        </div>`;
+      return;
+    }
+
+    listEl.innerHTML = '';
+    mistakeEntries.forEach(({ q, meta }) => {
+      const card = document.createElement('div');
+      card.className = 'mistake-card';
+      card.innerHTML = `
+        <div class="mistake-meta">
+          <span class="tag tag-topic">${escapeHtml(q.era)} · ${escapeHtml(q.topic)}</span>
+          <span class="text-red" style="font-weight:700">錯 ${meta.count || 1} 次</span>
+        </div>
+        <p class="mistake-q">${escapeHtml(q.question)}</p>
+        <div class="mistake-ans">
+          <div><strong>正確答案：</strong>${escapeHtml(formatAnswerText(q))}</div>
+          <div style="margin-top:4px; color: var(--ink-soft);">${escapeHtml(q.explanation)}</div>
+        </div>
+        <div class="btn-row" style="margin-top:6px; justify-content: flex-end;">
+          <button class="btn btn-outline btn-sm btn-remove-mistake">✓ 已掌握，移出</button>
+        </div>
+      `;
+      card.querySelector('.btn-remove-mistake').addEventListener('click', () => {
+        delete progress.mistakes[q.id];
+        if (!progress.masteredIds.includes(q.id)) progress.masteredIds.push(q.id);
+        saveProgress();
+        renderAll();
+        showToast('已移出錯題本');
+      });
+      listEl.appendChild(card);
+    });
+  }
+
+  function renderManage() {
+    // Populate era filter & datalist
+    const eras = Array.from(new Set(questions.map((q) => q.era)));
+    const eraSelect = document.getElementById('manageEraFilter');
+    const prevVal = eraSelect.value;
+    eraSelect.innerHTML = '<option value="all">全部時期</option>' +
+      eras.map((e) => `<option value="${escapeHtml(e)}">${escapeHtml(e)}</option>`).join('');
+    if (eras.includes(prevVal)) eraSelect.value = prevVal;
+
+    const datalist = document.getElementById('eraSuggestions');
+    datalist.innerHTML = eras.map((e) => `<option value="${escapeHtml(e)}"></option>`).join('');
+
+    renderManageList();
+  }
+
+  function renderManageList() {
+    const keyword = (document.getElementById('manageSearch').value || '').trim().toLowerCase();
+    const eraFilter = document.getElementById('manageEraFilter').value;
+    const filtered = questions.filter((q) => {
+      if (eraFilter !== 'all' && q.era !== eraFilter) return false;
+      if (!keyword) return true;
+      return (
+        q.question.toLowerCase().includes(keyword) ||
+        q.topic.toLowerCase().includes(keyword) ||
+        q.era.toLowerCase().includes(keyword) ||
+        (q.explanation || '').toLowerCase().includes(keyword) ||
+        (q.noteRef || '').toLowerCase().includes(keyword)
+      );
+    });
+
+    document.getElementById('manageCountInfo').textContent = `共顯示 ${filtered.length} / ${questions.length} 題`;
+    const list = document.getElementById('manageList');
+    if (filtered.length === 0) {
+      list.innerHTML = `<div class="empty-state"><p>找不到符合條件的題目</p></div>`;
+      return;
+    }
+
+    list.innerHTML = '';
+    filtered.slice(0, 80).forEach((q) => {
+      const item = document.createElement('div');
+      item.className = 'manage-item';
+      item.innerHTML = `
+        <div class="manage-item-top">
+          <div>
+            <span class="tag tag-era">${escapeHtml(q.era)}</span>
+            <span class="tag tag-type">${typeLabel(q.type)}</span>
+            ${q.isCustom ? '<span class="tag" style="background:var(--jade-soft);color:var(--jade)">自訂</span>' : ''}
+          </div>
+          <button class="btn btn-ghost btn-sm btn-del-q" style="color:var(--red);padding:4px 8px;">刪除</button>
+        </div>
+        <p class="manage-q">${escapeHtml(q.question)}</p>
+        <p class="manage-exp">答案：${escapeHtml(formatAnswerText(q))}</p>
+      `;
+      item.querySelector('.btn-del-q').addEventListener('click', () => {
+        if (confirm('確定刪除此題目？')) deleteQuestionById(q.id);
+      });
+      list.appendChild(item);
+    });
+  }
+
+  // ---------- Quiz Engine ----------
+  function startQuiz(qList, modeLabel, isDaily) {
+    if (!qList || qList.length === 0) {
+      showToast('暫無題目可供練習');
+      return;
+    }
+    quizState = {
+      questions: qList,
+      index: 0,
+      score: 0,
+      modeLabel,
+      isDaily,
+      answered: false,
+      missed: [],
+      matchState: null
+    };
+    document.getElementById('quizOverlay').classList.remove('hidden');
+    document.getElementById('quizQuestionView').classList.remove('hidden');
+    document.getElementById('quizFooter').classList.remove('hidden');
+    document.getElementById('quizSummaryView').classList.add('hidden');
+    document.getElementById('quizModeLabel').textContent = modeLabel;
+    renderCurrentQuestion();
+  }
+
+  function renderCurrentQuestion() {
+    const q = quizState.questions[quizState.index];
+    quizState.answered = false;
+    quizState.matchState = null;
+
+    const total = quizState.questions.length;
+    const num = quizState.index + 1;
+    document.getElementById('quizCounter').textContent = `${num} / ${total}`;
+    document.getElementById('quizProgressBar').style.width = `${(num / total) * 100}%`;
+
+    document.getElementById('qEraTag').textContent = q.era;
+    document.getElementById('qTopicTag').textContent = q.topic;
+    document.getElementById('qTypeTag').textContent = typeLabel(q.type);
+    document.getElementById('qText').textContent = q.question;
+
+    const feedbackBox = document.getElementById('feedbackBox');
+    feedbackBox.classList.add('hidden');
+    feedbackBox.classList.remove('is-correct', 'is-wrong');
+
+    const btnNext = document.getElementById('btnNextQuestion');
+    btnNext.classList.add('hidden');
+    btnNext.textContent = num === total ? '查看成績' : '下一題 →';
+
+    const area = document.getElementById('qInteractiveArea');
+    area.innerHTML = '';
+
+    if (q.type === 'mc') {
+      renderMC(q, area);
+    } else if (q.type === 'tf') {
+      renderTF(q, area);
+    } else if (q.type === 'match') {
+      renderMatch(q, area);
+    }
+    document.getElementById('quizQuestionView').scrollTop = 0;
+  }
+
+  function renderMC(q, area) {
+    const list = document.createElement('div');
+    list.className = 'option-list';
+    const letters = ['A', 'B', 'C', 'D'];
+    (q.options || []).forEach((opt, idx) => {
+      const btn = document.createElement('button');
+      btn.className = 'option-btn';
+      btn.innerHTML = `<span class="option-letter">${letters[idx]}</span><span>${escapeHtml(opt)}</span>`;
+      btn.addEventListener('click', () => {
+        if (quizState.answered) return;
+        const isCorrect = idx === q.answer;
+        const allBtns = list.querySelectorAll('.option-btn');
+        allBtns.forEach((b, i) => {
+          b.disabled = true;
+          if (i === q.answer) b.classList.add('correct');
+          else if (i === idx && !isCorrect) b.classList.add('wrong');
+        });
+        completeQuestion(q, isCorrect);
+      });
+      list.appendChild(btn);
+    });
+    area.appendChild(list);
+  }
+
+  function renderTF(q, area) {
+    const grid = document.createElement('div');
+    grid.className = 'tf-grid';
+    [
+      { val: true, icon: '⭕', label: '正確' },
+      { val: false, icon: '❌', label: '錯誤' }
+    ].forEach((item) => {
+      const btn = document.createElement('button');
+      btn.className = 'tf-btn';
+      btn.innerHTML = `<span class="tf-icon">${item.icon}</span><span>${item.label}</span>`;
+      btn.addEventListener('click', () => {
+        if (quizState.answered) return;
+        const isCorrect = item.val === q.answer;
+        const allBtns = grid.querySelectorAll('.tf-btn');
+        allBtns.forEach((b, i) => {
+          b.disabled = true;
+          const bVal = i === 0;
+          if (bVal === q.answer) b.classList.add('correct');
+          else if (bVal === item.val && !isCorrect) b.classList.add('wrong');
+        });
+        completeQuestion(q, isCorrect);
+      });
+      grid.appendChild(btn);
+    });
+    area.appendChild(grid);
+  }
+
+  function renderMatch(q, area) {
+    const pairs = (q.pairs || []).map((p, idx) => ({ idx, left: p.left, right: p.right }));
+    const rightShuffled = shuffle(pairs);
+
+    const state = {
+      selectedLeft: null,
+      matchedCount: 0,
+      hadMistake: false
+    };
+    quizState.matchState = state;
+
+    const hint = document.createElement('p');
+    hint.className = 'match-hint';
+    hint.textContent = '先點選左邊項目，再點選右邊對應描述完成配對：';
+    area.appendChild(hint);
+
+    const grid = document.createElement('div');
+    grid.className = 'match-grid';
+    const leftCol = document.createElement('div');
+    leftCol.className = 'match-col';
+    const rightCol = document.createElement('div');
+    rightCol.className = 'match-col';
+
+    pairs.forEach((p) => {
+      const btn = document.createElement('button');
+      btn.className = 'match-card';
+      btn.dataset.idx = p.idx;
+      btn.textContent = p.left;
+      btn.addEventListener('click', () => {
+        if (btn.classList.contains('matched') || quizState.answered) return;
+        leftCol.querySelectorAll('.match-card').forEach((b) => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        state.selectedLeft = btn;
+      });
+      leftCol.appendChild(btn);
+    });
+
+    rightShuffled.forEach((p) => {
+      const btn = document.createElement('button');
+      btn.className = 'match-card';
+      btn.dataset.idx = p.idx;
+      btn.textContent = p.right;
+      btn.addEventListener('click', () => {
+        if (btn.classList.contains('matched') || quizState.answered) return;
+        if (!state.selectedLeft) {
+          showToast('請先點選左欄項目');
+          return;
+        }
+        const leftBtn = state.selectedLeft;
+        if (leftBtn.dataset.idx === btn.dataset.idx) {
+          leftBtn.classList.remove('selected');
+          leftBtn.classList.add('matched');
+          btn.classList.add('matched');
+          state.selectedLeft = null;
+          state.matchedCount++;
+          if (state.matchedCount === pairs.length) {
+            completeQuestion(q, !state.hadMistake);
+          }
+        } else {
+          state.hadMistake = true;
+          leftBtn.classList.add('wrong-flash');
+          btn.classList.add('wrong-flash');
+          setTimeout(() => {
+            leftBtn.classList.remove('wrong-flash', 'selected');
+            btn.classList.remove('wrong-flash');
+          }, 360);
+          state.selectedLeft = null;
+        }
+      });
+      rightCol.appendChild(btn);
+    });
+
+    grid.appendChild(leftCol);
+    grid.appendChild(rightCol);
+    area.appendChild(grid);
+  }
+
+  function completeQuestion(q, isCorrect) {
+    quizState.answered = true;
+    progress.answeredTotal++;
+
+    if (isCorrect) {
+      quizState.score++;
+      progress.correctTotal++;
+      if (!progress.masteredIds.includes(q.id)) {
+        progress.masteredIds.push(q.id);
+      }
+      // If reviewing mistakes and got it right, remove from mistakes!
+      if (progress.mistakes[q.id]) {
+        delete progress.mistakes[q.id];
+      }
+    } else {
+      quizState.missed.push(q);
+      const prev = progress.mistakes[q.id] || { count: 0 };
+      progress.mistakes[q.id] = {
+        count: prev.count + 1,
+        lastWrong: new Date().toISOString()
+      };
+    }
+    saveProgress();
+
+    const feedbackBox = document.getElementById('feedbackBox');
+    feedbackBox.classList.remove('hidden');
+    feedbackBox.classList.add(isCorrect ? 'is-correct' : 'is-wrong');
+    document.getElementById('feedbackHead').textContent = isCorrect
+      ? '✓ 答對了！'
+      : (q.type === 'match' ? '完成配對（過程中有配錯，已加入錯題本重溫）' : '✕ 答錯了，已收錄到錯題本');
+    document.getElementById('feedbackRef').textContent = q.noteRef ? `📝 筆記重點：${q.noteRef}` : '📝 溫習解析';
+    document.getElementById('feedbackExp').textContent = q.explanation || '';
+
+    document.getElementById('btnNextQuestion').classList.remove('hidden');
+    setTimeout(() => {
+      feedbackBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 60);
+  }
+
+  function nextQuestion() {
+    if (!quizState) return;
+    if (quizState.index + 1 < quizState.questions.length) {
+      quizState.index++;
+      renderCurrentQuestion();
+    } else {
+      showQuizSummary();
+    }
+  }
+
+  function showQuizSummary() {
+    const total = quizState.questions.length;
+    const score = quizState.score;
+    const pct = Math.round((score / total) * 100);
+
+    if (quizState.isDaily) {
+      const today = todayStr();
+      progress.dailyHistory[today] = {
+        done: true,
+        score,
+        total,
+        ids: quizState.questions.map((q) => q.id)
+      };
+      computeStreak();
+      saveProgress();
+    }
+
+    document.getElementById('quizQuestionView').classList.add('hidden');
+    document.getElementById('quizFooter').classList.add('hidden');
+    document.getElementById('quizSummaryView').classList.remove('hidden');
+
+    document.getElementById('summaryScore').textContent = score;
+    document.getElementById('summaryTotal').textContent = total;
+    document.getElementById('summaryPct').textContent = `正確率 ${pct}%`;
+
+    const emoji = pct >= 90 ? '🏆' : pct >= 70 ? '🎉' : pct >= 50 ? '💪' : '📖';
+    document.getElementById('summaryEmoji').textContent = emoji;
+    document.getElementById('summaryTitle').textContent = quizState.isDaily
+      ? '今日十題打卡完成！'
+      : '練習完成！';
+    document.getElementById('summarySub').textContent = pct >= 80
+      ? '表現出色，DSE 5** 在望！'
+      : '答錯的題目已存入錯題本，記得重溫筆記重點。';
+
+    const missedWrap = document.getElementById('summaryMissedWrap');
+    const missedList = document.getElementById('summaryMissedList');
+    const btnRetry = document.getElementById('btnRetryMissed');
+
+    if (quizState.missed.length > 0) {
+      missedWrap.classList.remove('hidden');
+      btnRetry.classList.remove('hidden');
+      missedList.innerHTML = quizState.missed.map((q) => `
+        <div class="summary-missed-item">
+          <div style="font-weight:700;margin-bottom:3px;">${escapeHtml(q.question)}</div>
+          <div style="color:var(--jade);font-weight:600;">答案：${escapeHtml(formatAnswerText(q))}</div>
+          <div style="color:var(--ink-soft);margin-top:2px;">${escapeHtml(q.explanation)}</div>
+        </div>
+      `).join('');
+    } else {
+      missedWrap.classList.add('hidden');
+      btnRetry.classList.add('hidden');
+    }
+
+    renderAll();
+  }
+
+  function closeQuiz() {
+    document.getElementById('quizOverlay').classList.add('hidden');
+    quizState = null;
+    renderAll();
+  }
+
+  // ---------- Import / Export / Add ----------
+  function handleAddFormSubmit(e) {
+    e.preventDefault();
+    const era = document.getElementById('addEra').value.trim();
+    const topic = document.getElementById('addTopic').value.trim();
+    const type = document.getElementById('addType').value;
+    const question = document.getElementById('addQuestion').value.trim();
+    const explanation = document.getElementById('addExplanation').value.trim();
+    const noteRef = document.getElementById('addNoteRef').value.trim();
+
+    const item = {
+      id: 'custom-' + Date.now(),
+      era,
+      topic,
+      type,
+      question,
+      explanation,
+      noteRef: noteRef || topic
+    };
+
+    if (type === 'mc') {
+      const opts = [0, 1, 2, 3].map((i) => document.getElementById('addOpt' + i).value.trim());
+      if (opts.some((o) => !o)) {
+        showToast('請填寫全部 4 個選項');
+        return;
+      }
+      item.options = opts;
+      item.answer = Number(document.getElementById('addMcAnswer').value);
+    } else if (type === 'tf') {
+      item.answer = document.getElementById('addTfAnswer').value === 'true';
+    } else if (type === 'match') {
+      const lefts = Array.from(document.querySelectorAll('.pair-l')).map((el) => el.value.trim());
+      const rights = Array.from(document.querySelectorAll('.pair-r')).map((el) => el.value.trim());
+      const pairs = [];
+      for (let i = 0; i < lefts.length; i++) {
+        if (lefts[i] && rights[i]) pairs.push({ left: lefts[i], right: rights[i] });
+      }
+      if (pairs.length < 3) {
+        showToast('配對題最少需要 3 組配對');
+        return;
+      }
+      item.pairs = pairs;
+    }
+
+    saveCustomQuestions([item]);
+    e.target.reset();
+    toggleAddTypeFields();
+    renderAll();
+    showToast('已成功加入題庫！');
+  }
+
+  function parseImportText(raw) {
+    const trimmed = raw.trim();
+    if (!trimmed) throw new Error('請貼上 JSON 或 CSV 內容');
+
+    // Try JSON first
+    if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+      const parsed = JSON.parse(trimmed);
+      const arr = Array.isArray(parsed) ? parsed : [parsed];
+      return arr.map((q, idx) => normalizeQuestion(q, idx)).filter(Boolean);
+    }
+
+    // Parse CSV
+    const lines = trimmed.split(/\r?\n/).filter((l) => l.trim());
+    if (lines.length < 2) throw new Error('CSV 格式至少需要標題列及一筆題目');
+    const headers = splitCsvLine(lines[0]).map((h) => h.trim());
+    const result = [];
+    for (let i = 1; i < lines.length; i++) {
+      const cols = splitCsvLine(lines[i]);
+      const row = {};
+      headers.forEach((h, idx) => (row[h] = (cols[idx] || '').trim()));
+      const type = (row.type || 'mc').toLowerCase();
+      const obj = {
+        id: row.id || `imp-${Date.now()}-${i}`,
+        era: row.era || '自訂時期',
+        topic: row.topic || '自訂課題',
+        type,
+        question: row.question,
+        explanation: row.explanation || '',
+        noteRef: row.noteRef || row.topic || ''
+      };
+      if (type === 'mc') {
+        obj.options = [row.optA, row.optB, row.optC, row.optD].filter(Boolean);
+        const ansRaw = (row.answer || '0').toUpperCase();
+        const letterMap = { A: 0, B: 1, C: 2, D: 3 };
+        obj.answer = ansRaw in letterMap ? letterMap[ansRaw] : Number(ansRaw) || 0;
+      } else if (type === 'tf') {
+        obj.answer = ['true', '1', '正確', '是', 'yes'].includes((row.answer || '').toLowerCase());
+      } else if (type === 'match' && row.pairs) {
+        obj.pairs = row.pairs.split(';').map((seg) => {
+          const [l, r] = seg.split('=');
+          return l && r ? { left: l.trim(), right: r.trim() } : null;
+        }).filter(Boolean);
+      }
+      const norm = normalizeQuestion(obj, i);
+      if (norm) result.push(norm);
+    }
+    return result;
+  }
+
+  function normalizeQuestion(q, idx) {
+    if (!q || !q.question || !q.type) return null;
+    const base = {
+      id: q.id || `imp-${Date.now()}-${idx}`,
+      era: q.era || '自訂時期',
+      topic: q.topic || '自訂課題',
+      type: q.type,
+      question: String(q.question),
+      explanation: String(q.explanation || ''),
+      noteRef: String(q.noteRef || q.topic || '')
+    };
+    if (q.type === 'mc' && Array.isArray(q.options) && q.options.length >= 2) {
+      return { ...base, options: q.options.map(String), answer: Number(q.answer) || 0 };
+    }
+    if (q.type === 'tf') {
+      return { ...base, answer: Boolean(q.answer) };
+    }
+    if (q.type === 'match' && Array.isArray(q.pairs) && q.pairs.length >= 2) {
+      return { ...base, pairs: q.pairs };
+    }
+    return null;
+  }
+
+  function splitCsvLine(line) {
+    const out = [];
+    let cur = '';
+    let inQuotes = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (ch === '"') {
+        if (inQuotes && line[i + 1] === '"') {
+          cur += '"';
+          i++;
+        } else {
+          inQuotes = !inQuotes;
+        }
+      } else if (ch === ',' && !inQuotes) {
+        out.push(cur);
+        cur = '';
+      } else {
+        cur += ch;
+      }
+    }
+    out.push(cur);
+    return out;
+  }
+
+  function downloadFile(filename, content, mime) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function exportCSV() {
+    const header = 'id,era,topic,type,question,optA,optB,optC,optD,answer,pairs,explanation,noteRef';
+    const esc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const rows = questions.map((q) => {
+      const opts = q.type === 'mc' ? q.options : ['', '', '', ''];
+      const ans = q.type === 'mc' ? ['A', 'B', 'C', 'D'][q.answer] : q.type === 'tf' ? String(q.answer) : '';
+      const pairs = q.type === 'match' ? (q.pairs || []).map((p) => `${p.left}=${p.right}`).join(';') : '';
+      return [
+        q.id, q.era, q.topic, q.type, q.question,
+        opts[0], opts[1], opts[2], opts[3],
+        ans, pairs, q.explanation, q.noteRef
+      ].map(esc).join(',');
+    });
+    downloadFile(`dse-chist-bank-${todayStr()}.csv`, '\uFEFF' + [header, ...rows].join('\n'), 'text/csv;charset=utf-8');
+    showToast('已匯出 CSV 檔案');
+  }
+
+  // ---------- Helpers ----------
+  function typeLabel(t) {
+    return t === 'mc' ? '選擇題' : t === 'tf' ? '是非題' : '配對題';
+  }
+
+  function formatAnswerText(q) {
+    if (q.type === 'mc') {
+      const letters = ['A', 'B', 'C', 'D'];
+      return `${letters[q.answer]}. ${q.options[q.answer] || ''}`;
+    }
+    if (q.type === 'tf') {
+      return q.answer ? '⭕ 正確' : '❌ 錯誤';
+    }
+    if (q.type === 'match') {
+      return (q.pairs || []).map((p) => `${p.left}→${p.right}`).join('；');
+    }
+    return '';
+  }
+
+  function escapeHtml(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+  }
+
+  function toggleAddTypeFields() {
+    const t = document.getElementById('addType').value;
+    document.getElementById('addFieldsMC').classList.toggle('hidden', t !== 'mc');
+    document.getElementById('addFieldsTF').classList.toggle('hidden', t !== 'tf');
+    document.getElementById('addFieldsMatch').classList.toggle('hidden', t !== 'match');
+  }
+
+  // ---------- Events ----------
+  function bindEvents() {
+    // Bottom nav
+    document.querySelectorAll('.nav-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.target;
+        document.querySelectorAll('.nav-item').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === target));
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      });
+    });
+
+    // Home actions
+    document.getElementById('btnStartDaily').addEventListener('click', () => {
+      startQuiz(getDailyQuestions(), '每日十題打卡', true);
+    });
+    document.getElementById('btnStartRandom').addEventListener('click', () => {
+      startQuiz(shuffle(questions).slice(0, 10), '隨機十題挑戰', false);
+    });
+    document.getElementById('btnQuickMistakes').addEventListener('click', () => {
+      const mList = questions.filter((q) => progress.mistakes[q.id]);
+      if (mList.length === 0) {
+        showToast('暫時沒有錯題，做得好！');
+      } else {
+        startQuiz(shuffle(mList).slice(0, 10), '錯題急救', false);
+      }
+    });
+    document.getElementById('btnQuickMatch').addEventListener('click', () => {
+      const mList = questions.filter((q) => q.type === 'match');
+      startQuiz(shuffle(mList).slice(0, 8), '人物事件配對特訓', false);
+    });
+    document.getElementById('btnQuickTF').addEventListener('click', () => {
+      const tfList = questions.filter((q) => q.type === 'tf');
+      startQuiz(shuffle(tfList).slice(0, 10), '是非快問特訓', false);
+    });
+
+    // Topic type filter
+    document.querySelectorAll('#topicTypeFilter .chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        currentTopicFilter = chip.dataset.qtype;
+        document.querySelectorAll('#topicTypeFilter .chip').forEach((c) => c.classList.toggle('active', c === chip));
+        renderTopics();
+      });
+    });
+
+    // Mistakes review button
+    document.getElementById('btnReviewMistakes').addEventListener('click', () => {
+      const mList = questions.filter((q) => progress.mistakes[q.id]);
+      startQuiz(shuffle(mList), '錯題本重練', false);
+    });
+
+    // Quiz controls
+    document.getElementById('btnCloseQuiz').addEventListener('click', () => {
+      if (quizState && quizState.index > 0 && !document.getElementById('quizSummaryView').classList.contains('hidden')) {
+        closeQuiz();
+      } else {
+        closeQuiz();
+      }
+    });
+    document.getElementById('btnNextQuestion').addEventListener('click', nextQuestion);
+    document.getElementById('btnFinishSummary').addEventListener('click', closeQuiz);
+    document.getElementById('btnPlayAgain').addEventListener('click', () => {
+      startQuiz(shuffle(questions).slice(0, 10), '隨機十題挑戰', false);
+    });
+    document.getElementById('btnRetryMissed').addEventListener('click', () => {
+      if (quizState && quizState.missed.length > 0) {
+        startQuiz(shuffle(quizState.missed), '重練本局錯題', false);
+      }
+    });
+
+    // Manage subtabs
+    document.querySelectorAll('.subtab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const sub = btn.dataset.subtab;
+        document.querySelectorAll('.subtab').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('.subtab-panel').forEach((p) => p.classList.toggle('active', p.id === 'subtab-' + sub));
+      });
+    });
+
+    document.getElementById('manageSearch').addEventListener('input', renderManageList);
+    document.getElementById('manageEraFilter').addEventListener('change', renderManageList);
+    document.getElementById('addType').addEventListener('change', toggleAddTypeFields);
+    document.getElementById('addQuestionForm').addEventListener('submit', handleAddFormSubmit);
+
+    // Import / Export
+    document.getElementById('btnCopyPrompt').addEventListener('click', () => {
+      const promptText = `請根據我提供的 HKDSE 中國歷史筆記內容，以繁體中文出 10 條練習題（包括 mc 選擇題、tf 是非題、match 配對題），並只輸出以下 JSON 陣列格式，方便我直接匯入小遊戲：\n[\n  {"era":"近代史：中華人民共和國","topic":"改革開放","type":"mc","question":"...","options":["A","B","C","D"],"answer":0,"explanation":"...","noteRef":"筆記重點"}\n]`;
+      navigator.clipboard?.writeText(promptText).then(() => {
+        showToast('已複製 AI 出題指令！貼上新筆記即可生成題庫');
+      }).catch(() => {
+        document.getElementById('importTextarea').value = promptText;
+        showToast('已將指令貼到下方文字框');
+      });
+    });
+
+    document.getElementById('btnFillSample').addEventListener('click', () => {
+      const sample = [
+        {
+          era: '古代史：唐宋',
+          topic: '安史之亂',
+          type: 'mc',
+          question: '唐代安史之亂爆發於哪一位皇帝在位期間？',
+          options: ['唐太宗', '唐高宗', '唐玄宗', '唐肅宗'],
+          answer: 2,
+          explanation: '安史之亂爆發於唐玄宗天寶十四年（755年），由安祿山與史思明發動。',
+          noteRef: '唐代由盛轉衰的轉捩點'
+        }
+      ];
+      document.getElementById('importTextarea').value = JSON.stringify(sample, null, 2);
+    });
+
+    document.getElementById('importFileInput').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        document.getElementById('importTextarea').value = String(reader.result || '');
+        showToast(`已讀取 ${file.name}，請按「匯入並合併題庫」`);
+      };
+      reader.readAsText(file, 'utf-8');
+    });
+
+    document.getElementById('btnRunImport').addEventListener('click', () => {
+      try {
+        const items = parseImportText(document.getElementById('importTextarea').value);
+        if (items.length === 0) {
+          showToast('未偵測到有效題目，請檢查格式');
+          return;
+        }
+        saveCustomQuestions(items);
+        document.getElementById('importTextarea').value = '';
+        renderAll();
+        showToast(`成功匯入 ${items.length} 道新題目！`);
+      } catch (err) {
+        showToast('匯入失敗：' + err.message);
+      }
+    });
+
+    document.getElementById('btnClearImport').addEventListener('click', () => {
+      document.getElementById('importTextarea').value = '';
+    });
+
+    document.getElementById('btnExportJSON').addEventListener('click', () => {
+      downloadFile(
+        `dse-chist-bank-${todayStr()}.json`,
+        JSON.stringify(questions, null, 2),
+        'application/json;charset=utf-8'
+      );
+      showToast('已匯出 JSON 題庫');
+    });
+
+    document.getElementById('btnExportCSV').addEventListener('click', exportCSV);
+
+    document.getElementById('btnResetBank').addEventListener('click', () => {
+      if (confirm('確定要還原至預設 Scan Notes 題庫？（自訂匯入的題目會被清除，但打卡紀錄會保留）')) {
+        localStorage.removeItem(STORAGE_KEYS.CUSTOM_BANK);
+        localStorage.removeItem(STORAGE_KEYS.REMOVED_IDS);
+        loadQuestions();
+        renderAll();
+        showToast('已還原預設題庫');
+      }
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+})();

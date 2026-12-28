@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#9E2A2B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="中史十題" />
+  <title>DSE 中史每日十題 — 碎片時間溫習小遊戲</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-brand">
+        <span class="seal-badge" aria-hidden="true">史</span>
+        <div>
+          <h1 class="app-title">DSE 中史每日十題</h1>
+          <p class="app-subtitle" id="headerDate">Scan Notes 碎片溫習</p>
+        </div>
+      </div>
+      <div class="streak-pill" id="headerStreak" title="每日連勝天數">
+        <span class="streak-flame">🔥</span>
+        <span id="streakCount">0</span>
+        <span class="streak-unit">天</span>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="app-main" id="mainView">
+      <!-- TAB 1: DAILY HOME -->
+      <section class="tab-panel active" id="tab-home" data-tab="home">
+        <!-- Daily Challenge Hero Card -->
+        <div class="hero-card">
+          <div class="hero-top">
+            <span class="hero-tag" id="dailyStatusTag">今日挑戰</span>
+            <span class="hero-count" id="dailyProgressText">0 / 10 題</span>
+          </div>
+          <h2 class="hero-title">每日十題打卡</h2>
+          <p class="hero-desc" id="dailyHeroDesc">精選自你的 Scan Notes，每日 3 分鐘保持中史手感。</p>
+          <div class="progress-track hero-progress">
+            <div class="progress-fill" id="dailyProgressBar" style="width: 0%"></div>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" id="btnStartDaily">開始今日十題</button>
+            <button class="btn btn-ghost-light" id="btnStartRandom">隨機十題</button>
+          </div>
+        </div>
+
+        <!-- 7-Day Check-in Strip -->
+        <div class="card checkin-card">
+          <div class="card-head">
+            <h3>近七日溫習打卡</h3>
+            <span class="muted-text" id="totalDaysLabel">累計 0 天</span>
+          </div>
+          <div class="week-strip" id="weekStrip"></div>
+        </div>
+
+        <!-- Quick Practice Shortcuts -->
+        <div class="quick-grid">
+          <button class="quick-btn" id="btnQuickMistakes">
+            <span class="quick-icon bg-red">📕</span>
+            <span class="quick-label">錯題急救</span>
+            <span class="quick-sub" id="quickMistakeSub">0 題待重溫</span>
+          </button>
+          <button class="quick-btn" id="btnQuickMatch">
+            <span class="quick-icon bg-gold">🧩</span>
+            <span class="quick-label">配對特訓</span>
+            <span class="quick-sub">人物事件速記</span>
+          </button>
+          <button class="quick-btn" id="btnQuickTF">
+            <span class="quick-icon bg-blue">⚡</span>
+            <span class="quick-label">是非快問</span>
+            <span class="quick-sub">釐清易錯概念</span>
+          </button>
+        </div>
+
+        <!-- Overall Stats -->
+        <div class="card stats-card">
+          <div class="card-head">
+            <h3>溫習進度統計</h3>
+            <span class="muted-text" id="bankCountLabel">題庫 0 題</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-val" id="statAnswered">0</div>
+              <div class="stat-lbl">累計答題</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val text-jade" id="statAccuracy">0%</div>
+              <div class="stat-lbl">總正確率</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val text-red" id="statMastered">0</div>
+              <div class="stat-lbl">已掌握題目</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val text-gold" id="statBestStreak">0</div>
+              <div class="stat-lbl">最高連勝</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: TOPICS BY ERA -->
+      <section class="tab-panel" id="tab-topics" data-tab="topics">
+        <div class="filter-bar" id="topicTypeFilter">
+          <button class="chip active" data-qtype="all">全部題型</button>
+          <button class="chip" data-qtype="mc">選擇題</button>
+          <button class="chip" data-qtype="tf">是非題</button>
+          <button class="chip" data-qtype="match">配對題</button>
+        </div>
+        <div id="topicsContainer" class="topics-list"></div>
+      </section>
+
+      <!-- TAB 3: MISTAKES BOOK -->
+      <section class="tab-panel" id="tab-mistakes" data-tab="mistakes">
+        <div class="card mistakes-banner">
+          <div>
+            <h2 class="section-title">錯題本</h2>
+            <p class="muted-text" id="mistakesSummary">答錯的題目會自動收錄於此，答對後可移出。</p>
+          </div>
+          <button class="btn btn-primary" id="btnReviewMistakes" disabled>重練錯題</button>
+        </div>
+        <div id="mistakesList" class="mistakes-list"></div>
+      </section>
+
+      <!-- TAB 4: QUESTION BANK MANAGER -->
+      <section class="tab-panel" id="tab-manage" data-tab="manage">
+        <div class="subtab-bar">
+          <button class="subtab active" data-subtab="browse">瀏覽題庫</button>
+          <button class="subtab" data-subtab="add">新增題目</button>
+          <button class="subtab" data-subtab="import">匯入／備份</button>
+        </div>
+
+        <!-- Subtab: Browse -->
+        <div class="subtab-panel active" id="subtab-browse">
+          <div class="search-row">
+            <input type="search" id="manageSearch" class="input" placeholder="搜尋題目、課題、人物或關鍵字..." />
+            <select id="manageEraFilter" class="input select-sm">
+              <option value="all">全部時期</option>
+            </select>
+          </div>
+          <div class="muted-text small-info" id="manageCountInfo">顯示 0 題</div>
+          <div id="manageList" class="manage-list"></div>
+        </div>
+
+        <!-- Subtab: Add Single Question -->
+        <div class="subtab-panel" id="subtab-add">
+          <form id="addQuestionForm" class="card form-card">
+            <h3>新增自訂題目</h3>
+            <div class="form-row">
+              <label>時期／大單元</label>
+              <input type="text" id="addEra" class="input" list="eraSuggestions" placeholder="例如：古代史：秦漢 或 近代史：改革開放" required />
+              <datalist id="eraSuggestions"></datalist>
+            </div>
+            <div class="form-row">
+              <label>課題名稱</label>
+              <input type="text" id="addTopic" class="input" placeholder="例如：漢武帝統治政策" required />
+            </div>
+            <div class="form-row">
+              <label>題目類型</label>
+              <select id="addType" class="input">
+                <option value="mc">選擇題 (MC)</option>
+                <option value="tf">是非題</option>
+                <option value="match">人物／事件配對題</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>題目內容</label>
+              <textarea id="addQuestion" class="input textarea" rows="2" placeholder="輸入題目..." required></textarea>
+            </div>
+
+            <!-- Dynamic Type Fields -->
+            <div id="addFieldsMC">
+              <div class="form-row">
+                <label>選項 A</label>
+                <input type="text" id="addOpt0" class="input" placeholder="選項 A" />
+              </div>
+              <div class="form-row">
+                <label>選項 B</label>
+                <input type="text" id="addOpt1" class="input" placeholder="選項 B" />
+              </div>
+              <div class="form-row">
+                <label>選項 C</label>
+                <input type="text" id="addOpt2" class="input" placeholder="選項 C" />
+              </div>
+              <div class="form-row">
+                <label>選項 D</label>
+                <input type="text" id="addOpt3" class="input" placeholder="選項 D" />
+              </div>
+              <div class="form-row">
+                <label>正確答案</label>
+                <select id="addMcAnswer" class="input">
+                  <option value="0">選項 A</option>
+                  <option value="1">選項 B</option>
+                  <option value="2">選項 C</option>
+                  <option value="3">選項 D</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="addFieldsTF" class="hidden">
+              <div class="form-row">
+                <label>正確答案</label>
+                <select id="addTfAnswer" class="input">
+                  <option value="true">⭕ 正確</option>
+                  <option value="false">❌ 錯誤</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="addFieldsMatch" class="hidden">
+              <p class="muted-text small-info">輸入 3 至 4 組配對（左欄與右欄對應）：</p>
+              <div class="pair-input-row"><input type="text" class="input pair-l" placeholder="左 1（如：李斯）" /><input type="text" class="input pair-r" placeholder="右 1（如：秦代丞相）" /></div>
+              <div class="pair-input-row"><input type="text" class="input pair-l" placeholder="左 2" /><input type="text" class="input pair-r" placeholder="右 2" /></div>
+              <div class="pair-input-row"><input type="text" class="input pair-l" placeholder="左 3" /><input type="text" class="input pair-r" placeholder="右 3" /></div>
+              <div class="pair-input-row"><input type="text" class="input pair-l" placeholder="左 4（可選）" /><input type="text" class="input pair-r" placeholder="右 4（可選）" /></div>
+            </div>
+
+            <div class="form-row">
+              <label>答案解析</label>
+              <textarea id="addExplanation" class="input textarea" rows="2" placeholder="輸入 DSE 溫習詳解..." required></textarea>
+            </div>
+            <div class="form-row">
+              <label>筆記出處／重點標籤（可選）</label>
+              <input type="text" id="addNoteRef" class="input" placeholder="例如：秦代中央集權制度" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">加入題庫</button>
+          </form>
+        </div>
+
+        <!-- Subtab: Batch Import & Export -->
+        <div class="subtab-panel" id="subtab-import">
+          <div class="card import-card">
+            <h3>批次匯入新筆記題目（JSON / CSV）</h3>
+            <p class="muted-text">日後有新的 Scan Notes，可直接貼上 JSON 或 CSV 文字，或上傳檔案，系統會自動合併而不覆蓋原有題目。</p>
+            <div class="btn-row">
+              <button class="btn btn-outline btn-sm" id="btnCopyPrompt">📋 複製 AI 出題指令</button>
+              <button class="btn btn-outline btn-sm" id="btnFillSample">貼上 JSON 範例</button>
+              <label class="btn btn-outline btn-sm file-btn">
+                📂 上傳檔案
+                <input type="file" id="importFileInput" accept=".json,.csv,.txt" hidden />
+              </label>
+            </div>
+            <textarea id="importTextarea" class="input textarea code-area" rows="7" placeholder='貼上 JSON 陣列或 CSV（欄位：era,topic,type,question,optA,optB,optC,optD,answer,explanation,noteRef）...'></textarea>
+            <div class="btn-row">
+              <button class="btn btn-primary" id="btnRunImport">匯入並合併題庫</button>
+              <button class="btn btn-ghost" id="btnClearImport">清空</button>
+            </div>
+          </div>
+
+          <div class="card import-card">
+            <h3>備份與還原</h3>
+            <p class="muted-text">所有自訂題目與溫習進度儲存在你的手機瀏覽器內，建議定期匯出備份。</p>
+            <div class="btn-row wrap">
+              <button class="btn btn-outline" id="btnExportJSON">匯出 JSON 題庫</button>
+              <button class="btn btn-outline" id="btnExportCSV">匯出 CSV（可用 Excel 編輯）</button>
+              <button class="btn btn-danger-outline" id="btnResetBank">還原預設 Scan Notes 題庫</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Navigation -->
+    <nav class="bottom-nav" aria-label="主導覽">
+      <button class="nav-item active" data-target="home">
+        <span class="nav-icon">🏮</span>
+        <span class="nav-text">每日十題</span>
+      </button>
+      <button class="nav-item" data-target="topics">
+        <span class="nav-icon">📜</span>
+        <span class="nav-text">課題分類</span>
+      </button>
+      <button class="nav-item" data-target="mistakes">
+        <span class="nav-icon">📕</span>
+        <span class="nav-text">錯題本</span>
+        <span class="nav-badge hidden" id="navMistakeBadge">0</span>
+      </button>
+      <button class="nav-item" data-target="manage">
+        <span class="nav-icon">⚙️</span>
+        <span class="nav-text">題庫管理</span>
+      </button>
+    </nav>
+
+    <!-- Full-Screen Quiz Modal -->
+    <div class="quiz-overlay hidden" id="quizOverlay" role="dialog" aria-modal="true">
+      <div class="quiz-shell">
+        <div class="quiz-header">
+          <button class="icon-btn" id="btnCloseQuiz" aria-label="退出作答">✕</button>
+          <div class="quiz-progress-wrap">
+            <div class="quiz-meta-row">
+              <span class="quiz-mode-label" id="quizModeLabel">每日十題</span>
+              <span class="quiz-counter" id="quizCounter">1 / 10</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="quizProgressBar" style="width: 10%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quiz Question Body -->
+        <div class="quiz-body" id="quizQuestionView">
+          <div class="q-tags">
+            <span class="tag tag-era" id="qEraTag">古代史：秦漢</span>
+            <span class="tag tag-topic" id="qTopicTag">秦始皇統治政策</span>
+            <span class="tag tag-type" id="qTypeTag">選擇題</span>
+          </div>
+
+          <h2 class="q-text" id="qText">題目載入中...</h2>
+
+          <!-- Interactive Area -->
+          <div id="qInteractiveArea"></div>
+
+          <!-- Instant Feedback / Explanation Drawer -->
+          <div class="feedback-box hidden" id="feedbackBox">
+            <div class="feedback-head" id="feedbackHead"></div>
+            <div class="feedback-ref" id="feedbackRef"></div>
+            <p class="feedback-exp" id="feedbackExp"></p>
+          </div>
+        </div>
+
+        <!-- Quiz Footer Action -->
+        <div class="quiz-footer" id="quizFooter">
+          <button class="btn btn-primary btn-lg btn-block hidden" id="btnNextQuestion">下一題 →</button>
+        </div>
+
+        <!-- Quiz Summary Screen -->
+        <div class="quiz-summary hidden" id="quizSummaryView">
+          <div class="summary-badge" id="summaryEmoji">🎉</div>
+          <h2 class="summary-title" id="summaryTitle">完成挑戰！</h2>
+          <p class="summary-sub" id="summarySub">太棒了，繼續保持每日手感！</p>
+
+          <div class="score-ring">
+            <div class="score-big"><span id="summaryScore">8</span><span class="score-total">/<span id="summaryTotal">10</span></span></div>
+            <div class="score-pct" id="summaryPct">80%</div>
+          </div>
+
+          <div class="summary-missed-wrap hidden" id="summaryMissedWrap">
+            <h3>本局錯題速覽（已自動加入錯題本）</h3>
+            <div id="summaryMissedList" class="summary-missed-list"></div>
+          </div>
+
+          <div class="summary-actions">
+            <button class="btn btn-primary btn-lg btn-block hidden" id="btnRetryMissed">重練本局錯題</button>
+            <button class="btn btn-outline btn-block" id="btnPlayAgain">再來一組十題</button>
+            <button class="btn btn-ghost btn-block" id="btnFinishSummary">返回主頁</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast hidden" id="toast"></div>
+  </div>
+
+  <script src="./questions.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
