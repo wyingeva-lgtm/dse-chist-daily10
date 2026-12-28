@@ -1,4 +1,4 @@
-/* DSE 中史每日十題 — App Logic */
+/* DSE 中史每日十題 — App Logic (v2) */
 (function () {
   'use strict';
 
@@ -42,8 +42,8 @@
       answeredTotal: 0,
       correctTotal: 0,
       masteredIds: [],
-      mistakes: {}, // { [id]: { count: number, lastWrong: ISO } }
-      dailyHistory: {}, // { 'YYYY-MM-DD': { done: boolean, score: number, total: number, ids: [] } }
+      mistakes: {},
+      dailyHistory: {},
       streak: 0,
       bestStreak: 0
     };
@@ -119,7 +119,7 @@
     let streak = 0;
     let offset = 0;
     if (!progress.dailyHistory[todayStr(0)]?.done) {
-      offset = -1; // still alive if completed yesterday
+      offset = -1;
     }
     while (progress.dailyHistory[todayStr(offset)]?.done) {
       streak++;
@@ -168,21 +168,23 @@
       const resolved = record.ids.map((id) => byId.get(id)).filter(Boolean);
       if (resolved.length > 0) return resolved;
     }
-    // Build a balanced 10-question daily set: prioritize mistakes + unmastered, mix MC/TF/Match
     const mistakeIds = new Set(Object.keys(progress.mistakes));
     const masteredSet = new Set(progress.masteredIds);
 
-    const priority = seededShuffle(
-      questions.filter((q) => mistakeIds.has(q.id) || !masteredSet.has(q.id)),
-      today + '-p'
+    const priorityHot = seededShuffle(
+      questions.filter((q) => (mistakeIds.has(q.id) || !masteredSet.has(q.id)) && q.isHot),
+      today + '-ph'
+    );
+    const priorityOther = seededShuffle(
+      questions.filter((q) => (mistakeIds.has(q.id) || !masteredSet.has(q.id)) && !q.isHot),
+      today + '-po'
     );
     const rest = seededShuffle(
       questions.filter((q) => !mistakeIds.has(q.id) && masteredSet.has(q.id)),
       today + '-r'
     );
-    const pool = [...priority, ...rest];
+    const pool = [...priorityHot, ...priorityOther, ...rest];
 
-    // Ensure nice mix: up to 6 MC, 2 TF, 2 Match if available
     const pick = [];
     const used = new Set();
     const takeByType = (type, limit) => {
@@ -221,7 +223,7 @@
     const d = new Date();
     const weekdays = ['日', '一', '二', '三', '四', '五', '六'];
     document.getElementById('headerDate').textContent =
-      `${d.getMonth() + 1}月${d.getDate()}日（星期${weekdays[d.getDay()]}）· Scan Notes 題庫`;
+      `${d.getMonth() + 1}月${d.getDate()}日（星期${weekdays[d.getDay()]}）· HKDSE 中國歷史`;
     const streak = computeStreak();
     document.getElementById('streakCount').textContent = streak;
   }
@@ -239,13 +241,13 @@
       dailyTag.textContent = '✓ 今日已完成';
       dailyProgText.textContent = `得分 ${dailyRec.score} / ${dailyRec.total}`;
       dailyProgBar.style.width = '100%';
-      dailyHeroDesc.textContent = '太讚了！今日打卡已完成，隨時可以重溫或挑戰隨機十題。';
+      dailyHeroDesc.textContent = '今日打卡已完成！隨時可以重溫、專攻大熱必考或挑戰隨機十題。';
       btnStartDaily.textContent = '重溫今日十題';
     } else {
       dailyTag.textContent = '今日挑戰';
       dailyProgText.textContent = `0 / ${Math.min(10, questions.length)} 題`;
       dailyProgBar.style.width = '0%';
-      dailyHeroDesc.textContent = '涵蓋秦漢、晚清（上／下）及民國筆記重點，3 分鐘輕鬆溫習。';
+      dailyHeroDesc.textContent = '涵蓋秦漢、晚清、民國及新中國核心考點與必背史例，3 分鐘輕鬆溫習。';
       btnStartDaily.textContent = '開始今日十題';
     }
 
@@ -271,10 +273,15 @@
     const totalDays = Object.values(progress.dailyHistory).filter((x) => x && x.done).length;
     document.getElementById('totalDaysLabel').textContent = `累計 ${totalDays} 天`;
 
-    // Quick mistakes count
+    // Quick mode counts
+    const hotCount = questions.filter((q) => q.isHot).length;
+    const exCount = questions.filter((q) => q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度').length;
     const mistakeCount = Object.keys(progress.mistakes).filter((id) =>
       questions.some((q) => q.id === id)
     ).length;
+
+    document.getElementById('quickHotSub').textContent = `${hotCount} 題高頻考點`;
+    document.getElementById('quickExSub').textContent = `${exCount} 題史實・數據・人物`;
     document.getElementById('quickMistakeSub').textContent = `${mistakeCount} 題待重溫`;
 
     const badge = document.getElementById('navMistakeBadge');
@@ -296,11 +303,24 @@
     document.getElementById('statBestStreak').textContent = progress.bestStreak;
   }
 
+  function collectSortedYears(qs) {
+    const set = new Set();
+    qs.forEach((q) => {
+      if (Array.isArray(q.dseYears)) q.dseYears.forEach((y) => set.add(String(y)));
+    });
+    return Array.from(set).sort((a, b) => parseInt(b, 10) - parseInt(a, 10));
+  }
+
   function renderTopics() {
     const container = document.getElementById('topicsContainer');
-    const filtered = currentTopicFilter === 'all'
-      ? questions
-      : questions.filter((q) => q.type === currentTopicFilter);
+    const filtered = questions.filter((q) => {
+      if (currentTopicFilter === 'all') return true;
+      if (currentTopicFilter === 'hot') return Boolean(q.isHot);
+      if (currentTopicFilter === 'examples') {
+        return q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度';
+      }
+      return q.type === currentTopicFilter;
+    });
 
     const masteredSet = new Set(progress.masteredIds);
     const eraMap = new Map();
@@ -338,13 +358,23 @@
       topicMap.forEach((qs, topicName) => {
         const mastered = qs.filter((q) => masteredSet.has(q.id)).length;
         const pct = Math.round((mastered / qs.length) * 100);
+        const hotCount = qs.filter((q) => q.isHot).length;
+        const years = collectSortedYears(qs);
+        const yearsHtml = years.length > 0
+          ? `<div class="topic-years">📅 DSE 考年：${years.slice(0, 8).map(escapeHtml).join(' · ')}${years.length > 8 ? ' 等' : ''}</div>`
+          : '';
+
         const card = document.createElement('div');
         card.className = 'topic-card';
         card.innerHTML = `
           <div class="topic-top">
             <div>
-              <div class="topic-name">${escapeHtml(topicName)}</div>
+              <div class="topic-title-row">
+                <span class="topic-name">${escapeHtml(topicName)}</span>
+                ${hotCount > 0 ? `<span class="tag tag-hot">🔥 大熱 ${hotCount} 題</span>` : ''}
+              </div>
               <div class="topic-meta">共 ${qs.length} 題 · 已掌握 ${mastered}/${qs.length}（${pct}%）</div>
+              ${yearsHtml}
             </div>
             <div class="topic-actions">
               <button class="btn btn-primary btn-sm btn-start-topic">開始練習</button>
@@ -391,13 +421,20 @@
 
     listEl.innerHTML = '';
     mistakeEntries.forEach(({ q, meta }) => {
+      const yearsText = Array.isArray(q.dseYears) && q.dseYears.length > 0
+        ? `<div class="topic-years" style="margin-bottom:6px;">📅 DSE：${q.dseYears.map(escapeHtml).join(' · ')}</div>`
+        : '';
       const card = document.createElement('div');
       card.className = 'mistake-card';
       card.innerHTML = `
         <div class="mistake-meta">
-          <span class="tag tag-topic">${escapeHtml(q.era)} · ${escapeHtml(q.topic)}</span>
-          <span class="text-red" style="font-weight:700">錯 ${meta.count || 1} 次</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">
+            ${q.isHot ? '<span class="tag tag-hot">🔥 大熱</span>' : ''}
+            <span class="tag tag-topic">${escapeHtml(q.era)} · ${escapeHtml(q.topic)}</span>
+          </div>
+          <span class="text-red" style="font-weight:700;flex-shrink:0;">錯 ${meta.count || 1} 次</span>
         </div>
+        ${yearsText}
         <p class="mistake-q">${escapeHtml(q.question)}</p>
         <div class="mistake-ans">
           <div><strong>正確答案：</strong>${escapeHtml(formatAnswerText(q))}</div>
@@ -419,7 +456,6 @@
   }
 
   function renderManage() {
-    // Populate era filter & datalist
     const eras = Array.from(new Set(questions.map((q) => q.era)));
     const eraSelect = document.getElementById('manageEraFilter');
     const prevVal = eraSelect.value;
@@ -439,12 +475,15 @@
     const filtered = questions.filter((q) => {
       if (eraFilter !== 'all' && q.era !== eraFilter) return false;
       if (!keyword) return true;
+      const yearsStr = Array.isArray(q.dseYears) ? q.dseYears.join(' ').toLowerCase() : '';
       return (
         q.question.toLowerCase().includes(keyword) ||
         q.topic.toLowerCase().includes(keyword) ||
         q.era.toLowerCase().includes(keyword) ||
+        (q.category || '').toLowerCase().includes(keyword) ||
         (q.explanation || '').toLowerCase().includes(keyword) ||
-        (q.noteRef || '').toLowerCase().includes(keyword)
+        (q.keyPoint || q.noteRef || '').toLowerCase().includes(keyword) ||
+        yearsStr.includes(keyword)
       );
     });
 
@@ -456,20 +495,25 @@
     }
 
     list.innerHTML = '';
-    filtered.slice(0, 80).forEach((q) => {
+    filtered.slice(0, 100).forEach((q) => {
+      const yearsStr = Array.isArray(q.dseYears) && q.dseYears.length > 0
+        ? ` · DSE ${q.dseYears.slice(0, 4).join('/')}`
+        : '';
       const item = document.createElement('div');
       item.className = 'manage-item';
       item.innerHTML = `
         <div class="manage-item-top">
-          <div>
-            <span class="tag tag-era">${escapeHtml(q.era)}</span>
+          <div style="display:flex;gap:4px;flex-wrap:wrap;">
+            ${q.isHot ? '<span class="tag tag-hot">🔥 大熱</span>' : ''}
+            <span class="tag tag-era">${escapeHtml(q.topic)}</span>
             <span class="tag tag-type">${typeLabel(q.type)}</span>
+            ${q.category ? `<span class="tag tag-cat">${escapeHtml(q.category)}</span>` : ''}
             ${q.isCustom ? '<span class="tag" style="background:var(--jade-soft);color:var(--jade)">自訂</span>' : ''}
           </div>
-          <button class="btn btn-ghost btn-sm btn-del-q" style="color:var(--red);padding:4px 8px;">刪除</button>
+          <button class="btn btn-ghost btn-sm btn-del-q" style="color:var(--red);padding:4px 8px;flex-shrink:0;">刪除</button>
         </div>
         <p class="manage-q">${escapeHtml(q.question)}</p>
-        <p class="manage-exp">答案：${escapeHtml(formatAnswerText(q))}</p>
+        <p class="manage-exp">答案：${escapeHtml(formatAnswerText(q))}${escapeHtml(yearsStr)}</p>
       `;
       item.querySelector('.btn-del-q').addEventListener('click', () => {
         if (confirm('確定刪除此題目？')) deleteQuestionById(q.id);
@@ -512,9 +556,30 @@
     document.getElementById('quizCounter').textContent = `${num} / ${total}`;
     document.getElementById('quizProgressBar').style.width = `${(num / total) * 100}%`;
 
+    const hotTag = document.getElementById('qHotTag');
+    hotTag.classList.toggle('hidden', !q.isHot);
+
     document.getElementById('qEraTag').textContent = q.era;
     document.getElementById('qTopicTag').textContent = q.topic;
     document.getElementById('qTypeTag').textContent = typeLabel(q.type);
+
+    const catTag = document.getElementById('qCatTag');
+    if (q.category) {
+      catTag.textContent = q.category;
+      catTag.classList.remove('hidden');
+    } else {
+      catTag.classList.add('hidden');
+    }
+
+    const yearsBar = document.getElementById('qDseYearsBar');
+    if (Array.isArray(q.dseYears) && q.dseYears.length > 0) {
+      yearsBar.innerHTML = `<span>📅 DSE 相關年份：</span>` +
+        q.dseYears.map((y) => `<span class="dse-year-pill">${escapeHtml(y)}</span>`).join('');
+      yearsBar.classList.remove('hidden');
+    } else {
+      yearsBar.classList.add('hidden');
+    }
+
     document.getElementById('qText').textContent = q.question;
 
     const feedbackBox = document.getElementById('feedbackBox');
@@ -676,7 +741,6 @@
       if (!progress.masteredIds.includes(q.id)) {
         progress.masteredIds.push(q.id);
       }
-      // If reviewing mistakes and got it right, remove from mistakes!
       if (progress.mistakes[q.id]) {
         delete progress.mistakes[q.id];
       }
@@ -696,7 +760,8 @@
     document.getElementById('feedbackHead').textContent = isCorrect
       ? '✓ 答對了！'
       : (q.type === 'match' ? '完成配對（過程中有配錯，已加入錯題本重溫）' : '✕ 答錯了，已收錄到錯題本');
-    document.getElementById('feedbackRef').textContent = q.noteRef ? `📝 筆記重點：${q.noteRef}` : '📝 溫習解析';
+    const kp = q.keyPoint || q.noteRef || '';
+    document.getElementById('feedbackRef').textContent = kp ? `📌 核心考點：${kp}` : '📌 溫習解析';
     document.getElementById('feedbackExp').textContent = q.explanation || '';
 
     document.getElementById('btnNextQuestion').classList.remove('hidden');
@@ -747,7 +812,7 @@
       : '練習完成！';
     document.getElementById('summarySub').textContent = pct >= 80
       ? '表現出色，DSE 5** 在望！'
-      : '答錯的題目已存入錯題本，記得重溫筆記重點。';
+      : '答錯的題目已存入錯題本，記得重溫核心考點與史例。';
 
     const missedWrap = document.getElementById('summaryMissedWrap');
     const missedList = document.getElementById('summaryMissedList');
@@ -783,18 +848,27 @@
     const era = document.getElementById('addEra').value.trim();
     const topic = document.getElementById('addTopic').value.trim();
     const type = document.getElementById('addType').value;
+    const category = document.getElementById('addCategory').value;
+    const isHot = document.getElementById('addIsHot').checked;
+    const dseYearsRaw = document.getElementById('addDseYears').value.trim();
+    const dseYears = dseYearsRaw
+      ? dseYearsRaw.split(/[,，、\s]+/).map((s) => s.trim()).filter(Boolean)
+      : [];
     const question = document.getElementById('addQuestion').value.trim();
     const explanation = document.getElementById('addExplanation').value.trim();
-    const noteRef = document.getElementById('addNoteRef').value.trim();
+    const keyPoint = document.getElementById('addKeyPoint').value.trim();
 
     const item = {
       id: 'custom-' + Date.now(),
       era,
       topic,
       type,
+      category,
+      isHot,
+      dseYears,
       question,
       explanation,
-      noteRef: noteRef || topic
+      keyPoint: keyPoint || topic
     };
 
     if (type === 'mc') {
@@ -832,14 +906,12 @@
     const trimmed = raw.trim();
     if (!trimmed) throw new Error('請貼上 JSON 或 CSV 內容');
 
-    // Try JSON first
     if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
       const parsed = JSON.parse(trimmed);
       const arr = Array.isArray(parsed) ? parsed : [parsed];
       return arr.map((q, idx) => normalizeQuestion(q, idx)).filter(Boolean);
     }
 
-    // Parse CSV
     const lines = trimmed.split(/\r?\n/).filter((l) => l.trim());
     if (lines.length < 2) throw new Error('CSV 格式至少需要標題列及一筆題目');
     const headers = splitCsvLine(lines[0]).map((h) => h.trim());
@@ -854,9 +926,12 @@
         era: row.era || '自訂時期',
         topic: row.topic || '自訂課題',
         type,
+        category: row.category || '史實例子',
+        isHot: ['true', '1', '是', 'yes'].includes((row.isHot || '').toLowerCase()),
+        dseYears: row.dseYears ? row.dseYears.split(/[;|,，\s]+/).filter(Boolean) : [],
         question: row.question,
         explanation: row.explanation || '',
-        noteRef: row.noteRef || row.topic || ''
+        keyPoint: row.keyPoint || row.noteRef || row.topic || ''
       };
       if (type === 'mc') {
         obj.options = [row.optA, row.optB, row.optC, row.optD].filter(Boolean);
@@ -884,9 +959,12 @@
       era: q.era || '自訂時期',
       topic: q.topic || '自訂課題',
       type: q.type,
+      category: q.category || '史實例子',
+      isHot: Boolean(q.isHot),
+      dseYears: Array.isArray(q.dseYears) ? q.dseYears.map(String) : [],
       question: String(q.question),
       explanation: String(q.explanation || ''),
-      noteRef: String(q.noteRef || q.topic || '')
+      keyPoint: String(q.keyPoint || q.noteRef || q.topic || '')
     };
     if (q.type === 'mc' && Array.isArray(q.options) && q.options.length >= 2) {
       return { ...base, options: q.options.map(String), answer: Number(q.answer) || 0 };
@@ -935,16 +1013,17 @@
   }
 
   function exportCSV() {
-    const header = 'id,era,topic,type,question,optA,optB,optC,optD,answer,pairs,explanation,noteRef';
+    const header = 'id,era,topic,type,category,isHot,dseYears,question,optA,optB,optC,optD,answer,pairs,explanation,keyPoint';
     const esc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const rows = questions.map((q) => {
       const opts = q.type === 'mc' ? q.options : ['', '', '', ''];
       const ans = q.type === 'mc' ? ['A', 'B', 'C', 'D'][q.answer] : q.type === 'tf' ? String(q.answer) : '';
       const pairs = q.type === 'match' ? (q.pairs || []).map((p) => `${p.left}=${p.right}`).join(';') : '';
+      const years = Array.isArray(q.dseYears) ? q.dseYears.join(';') : '';
       return [
-        q.id, q.era, q.topic, q.type, q.question,
+        q.id, q.era, q.topic, q.type, q.category || '', q.isHot ? 'true' : 'false', years, q.question,
         opts[0], opts[1], opts[2], opts[3],
-        ans, pairs, q.explanation, q.noteRef
+        ans, pairs, q.explanation, q.keyPoint || q.noteRef || ''
       ].map(esc).join(',');
     });
     downloadFile(`dse-chist-bank-${todayStr()}.csv`, '\uFEFF' + [header, ...rows].join('\n'), 'text/csv;charset=utf-8');
@@ -996,7 +1075,6 @@
 
   // ---------- Events ----------
   function bindEvents() {
-    // Bottom nav
     document.querySelectorAll('.nav-item').forEach((btn) => {
       btn.addEventListener('click', () => {
         const target = btn.dataset.target;
@@ -1006,31 +1084,33 @@
       });
     });
 
-    // Home actions
     document.getElementById('btnStartDaily').addEventListener('click', () => {
       startQuiz(getDailyQuestions(), '每日十題打卡', true);
     });
     document.getElementById('btnStartRandom').addEventListener('click', () => {
       startQuiz(shuffle(questions).slice(0, 10), '隨機十題挑戰', false);
     });
+    document.getElementById('btnQuickHot').addEventListener('click', () => {
+      const hotList = questions.filter((q) => q.isHot);
+      startQuiz(shuffle(hotList).slice(0, 10), '🔥 大熱必考特訓', false);
+    });
+    document.getElementById('btnQuickExamples').addEventListener('click', () => {
+      const exList = questions.filter((q) => q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度');
+      startQuiz(shuffle(exList).slice(0, 10), '📊 史例與數據快測', false);
+    });
+    document.getElementById('btnQuickMatch').addEventListener('click', () => {
+      const mList = questions.filter((q) => q.type === 'match');
+      startQuiz(shuffle(mList).slice(0, 8), '🧩 人物事件配對特訓', false);
+    });
     document.getElementById('btnQuickMistakes').addEventListener('click', () => {
       const mList = questions.filter((q) => progress.mistakes[q.id]);
       if (mList.length === 0) {
         showToast('暫時沒有錯題，做得好！');
       } else {
-        startQuiz(shuffle(mList).slice(0, 10), '錯題急救', false);
+        startQuiz(shuffle(mList).slice(0, 10), '📕 錯題急救', false);
       }
     });
-    document.getElementById('btnQuickMatch').addEventListener('click', () => {
-      const mList = questions.filter((q) => q.type === 'match');
-      startQuiz(shuffle(mList).slice(0, 8), '人物事件配對特訓', false);
-    });
-    document.getElementById('btnQuickTF').addEventListener('click', () => {
-      const tfList = questions.filter((q) => q.type === 'tf');
-      startQuiz(shuffle(tfList).slice(0, 10), '是非快問特訓', false);
-    });
 
-    // Topic type filter
     document.querySelectorAll('#topicTypeFilter .chip').forEach((chip) => {
       chip.addEventListener('click', () => {
         currentTopicFilter = chip.dataset.qtype;
@@ -1039,20 +1119,12 @@
       });
     });
 
-    // Mistakes review button
     document.getElementById('btnReviewMistakes').addEventListener('click', () => {
       const mList = questions.filter((q) => progress.mistakes[q.id]);
       startQuiz(shuffle(mList), '錯題本重練', false);
     });
 
-    // Quiz controls
-    document.getElementById('btnCloseQuiz').addEventListener('click', () => {
-      if (quizState && quizState.index > 0 && !document.getElementById('quizSummaryView').classList.contains('hidden')) {
-        closeQuiz();
-      } else {
-        closeQuiz();
-      }
-    });
+    document.getElementById('btnCloseQuiz').addEventListener('click', closeQuiz);
     document.getElementById('btnNextQuestion').addEventListener('click', nextQuestion);
     document.getElementById('btnFinishSummary').addEventListener('click', closeQuiz);
     document.getElementById('btnPlayAgain').addEventListener('click', () => {
@@ -1064,7 +1136,6 @@
       }
     });
 
-    // Manage subtabs
     document.querySelectorAll('.subtab').forEach((btn) => {
       btn.addEventListener('click', () => {
         const sub = btn.dataset.subtab;
@@ -1078,11 +1149,10 @@
     document.getElementById('addType').addEventListener('change', toggleAddTypeFields);
     document.getElementById('addQuestionForm').addEventListener('submit', handleAddFormSubmit);
 
-    // Import / Export
     document.getElementById('btnCopyPrompt').addEventListener('click', () => {
-      const promptText = `請根據我提供的 HKDSE 中國歷史筆記內容，以繁體中文出 10 條練習題（包括 mc 選擇題、tf 是非題、match 配對題），並只輸出以下 JSON 陣列格式，方便我直接匯入小遊戲：\n[\n  {"era":"近代史：中華人民共和國","topic":"改革開放","type":"mc","question":"...","options":["A","B","C","D"],"answer":0,"explanation":"...","noteRef":"筆記重點"}\n]`;
+      const promptText = `請根據我提供的 HKDSE 中國歷史課題內容，以繁體中文出 10 條練習題（包含 mc 選擇題、tf 是非題、match 配對題，重點考核史實例子、關鍵數據及人物制度），只輸出以下 JSON 陣列格式，題目與解析中切勿標明資料來源：\n[\n  {"era":"近代史：新中國","topic":"改革開放","type":"mc","category":"關鍵數據","isHot":true,"dseYears":["2025","2023"],"question":"...","options":["A","B","C","D"],"answer":0,"explanation":"...","keyPoint":"經濟特區"}\n]`;
       navigator.clipboard?.writeText(promptText).then(() => {
-        showToast('已複製 AI 出題指令！貼上新筆記即可生成題庫');
+        showToast('已複製出題格式指令！');
       }).catch(() => {
         document.getElementById('importTextarea').value = promptText;
         showToast('已將指令貼到下方文字框');
@@ -1095,11 +1165,14 @@
           era: '古代史：唐宋',
           topic: '安史之亂',
           type: 'mc',
-          question: '唐代安史之亂爆發於哪一位皇帝在位期間？',
-          options: ['唐太宗', '唐高宗', '唐玄宗', '唐肅宗'],
-          answer: 2,
-          explanation: '安史之亂爆發於唐玄宗天寶十四年（755年），由安祿山與史思明發動。',
-          noteRef: '唐代由盛轉衰的轉捩點'
+          category: '關鍵數據',
+          isHot: true,
+          dseYears: ['2024', '2020'],
+          question: '唐代安史之亂爆發於哪一年，並歷時約多久？',
+          options: ['755年，歷時約八年', '742年，歷時約三年', '763年，歷時約十年', '780年，歷時約五年'],
+          answer: 0,
+          explanation: '安史之亂爆發於唐玄宗天寶十四年（755年），至唐代宗廣德元年（763年）平定，前後歷時約八年，成為唐代由盛轉衰的轉捩點。',
+          keyPoint: '安史之亂爆發年份與歷時'
         }
       ];
       document.getElementById('importTextarea').value = JSON.stringify(sample, null, 2);
@@ -1148,7 +1221,7 @@
     document.getElementById('btnExportCSV').addEventListener('click', exportCSV);
 
     document.getElementById('btnResetBank').addEventListener('click', () => {
-      if (confirm('確定要還原至預設 Scan Notes 題庫？（自訂匯入的題目會被清除，但打卡紀錄會保留）')) {
+      if (confirm('確定要還原至預設題庫？（自訂匯入的題目會被清除，但打卡紀錄會保留）')) {
         localStorage.removeItem(STORAGE_KEYS.CUSTOM_BANK);
         localStorage.removeItem(STORAGE_KEYS.REMOVED_IDS);
         loadQuestions();

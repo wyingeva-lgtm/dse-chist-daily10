@@ -21,7 +21,7 @@
         <span class="seal-badge" aria-hidden="true">史</span>
         <div>
           <h1 class="app-title">DSE 中史每日十題</h1>
-          <p class="app-subtitle" id="headerDate">Scan Notes 碎片溫習</p>
+          <p class="app-subtitle" id="headerDate">HKDSE 中國歷史碎片溫習</p>
         </div>
       </div>
       <div class="streak-pill" id="headerStreak" title="每日連勝天數">
@@ -42,7 +42,7 @@
             <span class="hero-count" id="dailyProgressText">0 / 10 題</span>
           </div>
           <h2 class="hero-title">每日十題打卡</h2>
-          <p class="hero-desc" id="dailyHeroDesc">精選自你的 Scan Notes，每日 3 分鐘保持中史手感。</p>
+          <p class="hero-desc" id="dailyHeroDesc">涵蓋秦漢、晚清、民國及新中國核心考點與必背史例，每日 3 分鐘保持手感。</p>
           <div class="progress-track hero-progress">
             <div class="progress-fill" id="dailyProgressBar" style="width: 0%"></div>
           </div>
@@ -61,22 +61,27 @@
           <div class="week-strip" id="weekStrip"></div>
         </div>
 
-        <!-- Quick Practice Shortcuts -->
+        <!-- Quick Practice Shortcuts (2x2 Grid) -->
         <div class="quick-grid">
+          <button class="quick-btn" id="btnQuickHot">
+            <span class="quick-icon bg-hot">🔥</span>
+            <span class="quick-label">大熱必考特訓</span>
+            <span class="quick-sub" id="quickHotSub">0 題高頻考點</span>
+          </button>
+          <button class="quick-btn" id="btnQuickExamples">
+            <span class="quick-icon bg-blue">📊</span>
+            <span class="quick-label">史例數據快測</span>
+            <span class="quick-sub" id="quickExSub">史實・數據・人物</span>
+          </button>
+          <button class="quick-btn" id="btnQuickMatch">
+            <span class="quick-icon bg-gold">🧩</span>
+            <span class="quick-label">人物事件配對</span>
+            <span class="quick-sub">速記制度與史事</span>
+          </button>
           <button class="quick-btn" id="btnQuickMistakes">
             <span class="quick-icon bg-red">📕</span>
             <span class="quick-label">錯題急救</span>
             <span class="quick-sub" id="quickMistakeSub">0 題待重溫</span>
-          </button>
-          <button class="quick-btn" id="btnQuickMatch">
-            <span class="quick-icon bg-gold">🧩</span>
-            <span class="quick-label">配對特訓</span>
-            <span class="quick-sub">人物事件速記</span>
-          </button>
-          <button class="quick-btn" id="btnQuickTF">
-            <span class="quick-icon bg-blue">⚡</span>
-            <span class="quick-label">是非快問</span>
-            <span class="quick-sub">釐清易錯概念</span>
           </button>
         </div>
 
@@ -110,7 +115,9 @@
       <!-- TAB 2: TOPICS BY ERA -->
       <section class="tab-panel" id="tab-topics" data-tab="topics">
         <div class="filter-bar" id="topicTypeFilter">
-          <button class="chip active" data-qtype="all">全部題型</button>
+          <button class="chip active" data-qtype="all">全部題目</button>
+          <button class="chip chip-hot" data-qtype="hot">🔥 只看大熱</button>
+          <button class="chip" data-qtype="examples">📊 史例數據</button>
           <button class="chip" data-qtype="mc">選擇題</button>
           <button class="chip" data-qtype="tf">是非題</button>
           <button class="chip" data-qtype="match">配對題</button>
@@ -141,7 +148,7 @@
         <!-- Subtab: Browse -->
         <div class="subtab-panel active" id="subtab-browse">
           <div class="search-row">
-            <input type="search" id="manageSearch" class="input" placeholder="搜尋題目、課題、人物或關鍵字..." />
+            <input type="search" id="manageSearch" class="input" placeholder="搜尋題目、課題、人物、數據或年份..." />
             <select id="manageEraFilter" class="input select-sm">
               <option value="all">全部時期</option>
             </select>
@@ -156,20 +163,44 @@
             <h3>新增自訂題目</h3>
             <div class="form-row">
               <label>時期／大單元</label>
-              <input type="text" id="addEra" class="input" list="eraSuggestions" placeholder="例如：古代史：秦漢 或 近代史：改革開放" required />
+              <input type="text" id="addEra" class="input" list="eraSuggestions" placeholder="例如：古代史：秦漢 或 近代史：新中國" required />
               <datalist id="eraSuggestions"></datalist>
             </div>
             <div class="form-row">
               <label>課題名稱</label>
-              <input type="text" id="addTopic" class="input" placeholder="例如：漢武帝統治政策" required />
+              <input type="text" id="addTopic" class="input" placeholder="例如：改革開放" required />
             </div>
-            <div class="form-row">
-              <label>題目類型</label>
-              <select id="addType" class="input">
-                <option value="mc">選擇題 (MC)</option>
-                <option value="tf">是非題</option>
-                <option value="match">人物／事件配對題</option>
-              </select>
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label>題目類型</label>
+                <select id="addType" class="input">
+                  <option value="mc">選擇題 (MC)</option>
+                  <option value="tf">是非題</option>
+                  <option value="match">人物／事件配對題</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label>考核重點</label>
+                <select id="addCategory" class="input">
+                  <option value="史實例子">史實例子</option>
+                  <option value="關鍵數據">關鍵數據</option>
+                  <option value="人物制度">人物制度</option>
+                  <option value="概念辨析">概念辨析</option>
+                  <option value="因果影響">因果影響</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label>相關 DSE 年份（逗號分隔）</label>
+                <input type="text" id="addDseYears" class="input" placeholder="例如：2025, 2023, 2021" />
+              </div>
+              <div class="form-row checkbox-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="addIsHot" />
+                  <span>🔥 標記為大熱題目</span>
+                </label>
+              </div>
             </div>
             <div class="form-row">
               <label>題目內容</label>
@@ -228,8 +259,8 @@
               <textarea id="addExplanation" class="input textarea" rows="2" placeholder="輸入 DSE 溫習詳解..." required></textarea>
             </div>
             <div class="form-row">
-              <label>筆記出處／重點標籤（可選）</label>
-              <input type="text" id="addNoteRef" class="input" placeholder="例如：秦代中央集權制度" />
+              <label>核心考點標籤（可選）</label>
+              <input type="text" id="addKeyPoint" class="input" placeholder="例如：三公九卿與中央集權" />
             </div>
             <button type="submit" class="btn btn-primary btn-block">加入題庫</button>
           </form>
@@ -238,17 +269,17 @@
         <!-- Subtab: Batch Import & Export -->
         <div class="subtab-panel" id="subtab-import">
           <div class="card import-card">
-            <h3>批次匯入新筆記題目（JSON / CSV）</h3>
-            <p class="muted-text">日後有新的 Scan Notes，可直接貼上 JSON 或 CSV 文字，或上傳檔案，系統會自動合併而不覆蓋原有題目。</p>
+            <h3>批次匯入新題目（JSON / CSV）</h3>
+            <p class="muted-text">可直接貼上 JSON 或 CSV 文字，或上傳檔案，系統會自動合併而不覆蓋原有題目。</p>
             <div class="btn-row">
-              <button class="btn btn-outline btn-sm" id="btnCopyPrompt">📋 複製 AI 出題指令</button>
+              <button class="btn btn-outline btn-sm" id="btnCopyPrompt">📋 複製出題格式指令</button>
               <button class="btn btn-outline btn-sm" id="btnFillSample">貼上 JSON 範例</button>
               <label class="btn btn-outline btn-sm file-btn">
                 📂 上傳檔案
                 <input type="file" id="importFileInput" accept=".json,.csv,.txt" hidden />
               </label>
             </div>
-            <textarea id="importTextarea" class="input textarea code-area" rows="7" placeholder='貼上 JSON 陣列或 CSV（欄位：era,topic,type,question,optA,optB,optC,optD,answer,explanation,noteRef）...'></textarea>
+            <textarea id="importTextarea" class="input textarea code-area" rows="7" placeholder='貼上 JSON 陣列或 CSV...'></textarea>
             <div class="btn-row">
               <button class="btn btn-primary" id="btnRunImport">匯入並合併題庫</button>
               <button class="btn btn-ghost" id="btnClearImport">清空</button>
@@ -261,7 +292,7 @@
             <div class="btn-row wrap">
               <button class="btn btn-outline" id="btnExportJSON">匯出 JSON 題庫</button>
               <button class="btn btn-outline" id="btnExportCSV">匯出 CSV（可用 Excel 編輯）</button>
-              <button class="btn btn-danger-outline" id="btnResetBank">還原預設 Scan Notes 題庫</button>
+              <button class="btn btn-danger-outline" id="btnResetBank">還原預設題庫</button>
             </div>
           </div>
         </div>
@@ -308,10 +339,14 @@
         <!-- Quiz Question Body -->
         <div class="quiz-body" id="quizQuestionView">
           <div class="q-tags">
+            <span class="tag tag-hot hidden" id="qHotTag">🔥 大熱</span>
             <span class="tag tag-era" id="qEraTag">古代史：秦漢</span>
             <span class="tag tag-topic" id="qTopicTag">秦始皇統治政策</span>
             <span class="tag tag-type" id="qTypeTag">選擇題</span>
+            <span class="tag tag-cat hidden" id="qCatTag">史實例子</span>
           </div>
+
+          <div class="dse-years-bar hidden" id="qDseYearsBar"></div>
 
           <h2 class="q-text" id="qText">題目載入中...</h2>
 
