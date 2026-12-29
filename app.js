@@ -275,7 +275,7 @@
       dailyTag.textContent = '今日挑戰';
       dailyProgText.textContent = `0 / ${Math.min(10, questions.length)} 題`;
       dailyProgBar.style.width = '0%';
-      dailyHeroDesc.textContent = '涵蓋秦漢、晚清、民國及新中國核心考點與必背史例，3 分鐘輕鬆溫習。';
+      dailyHeroDesc.textContent = '涵蓋西周春秋、秦漢、隋唐、明清至晚清、民國、新中國核心考點與必背史例，3 分鐘輕鬆溫習。';
       btnStartDaily.textContent = '開始今日十題';
     }
 
