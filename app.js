@@ -10,13 +10,19 @@
 
   // ---------- State ----------
   let questions = [];
+  let flashcards = [];
   let progress = loadProgress();
   let currentTopicFilter = 'all';
+  let fcKindFilter = 'all';
+  let fcEraFilter = 'all';
+  let fcDeck = [];
+  let fcIndex = 0;
   let quizState = null;
 
   // ---------- Init ----------
   function init() {
     loadQuestions();
+    loadFlashcards();
     registerSW();
     bindEvents();
     renderAll();
@@ -42,6 +48,7 @@
       answeredTotal: 0,
       correctTotal: 0,
       masteredIds: [],
+      masteredFlashcardIds: [],
       mistakes: {},
       dailyHistory: {},
       streak: 0,
@@ -80,6 +87,26 @@
       if (q && q.id) map.set(q.id, { ...q, isCustom: true });
     });
     questions = Array.from(map.values());
+  }
+
+  function loadFlashcards() {
+    flashcards = Array.isArray(window.BUILTIN_FLASHCARDS) ? window.BUILTIN_FLASHCARDS.slice() : [];
+    rebuildFlashcardDeck(false);
+  }
+
+  function rebuildFlashcardDeck(doShuffle = false) {
+    const masteredSet = new Set(progress.masteredFlashcardIds || []);
+    let list = flashcards.filter((c) => {
+      if (fcEraFilter !== 'all' && c.era !== fcEraFilter) return false;
+      if (fcKindFilter === 'point') return c.kind === 'point';
+      if (fcKindFilter === 'example') return c.kind === 'example';
+      if (fcKindFilter === 'hot') return Boolean(c.isHot);
+      if (fcKindFilter === 'unmastered') return !masteredSet.has(c.id);
+      return true;
+    });
+    if (doShuffle) list = shuffle(list);
+    fcDeck = list;
+    if (fcIndex >= fcDeck.length) fcIndex = 0;
   }
 
   function saveCustomQuestions(newItems) {
@@ -214,6 +241,7 @@
   function renderAll() {
     renderHeader();
     renderHome();
+    renderFlashcards();
     renderTopics();
     renderMistakes();
     renderManage();
@@ -275,14 +303,22 @@
 
     // Quick mode counts
     const hotCount = questions.filter((q) => q.isHot).length;
+    const rapidCount = questions.filter((q) => q.isQuick).length;
     const exCount = questions.filter((q) => q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度').length;
     const mistakeCount = Object.keys(progress.mistakes).filter((id) =>
       questions.some((q) => q.id === id)
     ).length;
 
     document.getElementById('quickHotSub').textContent = `${hotCount} 題高頻考點`;
+    document.getElementById('quickRapidSub').textContent = `${rapidCount} 題 Point名・史例`;
     document.getElementById('quickExSub').textContent = `${exCount} 題史實・數據・人物`;
     document.getElementById('quickMistakeSub').textContent = `${mistakeCount} 題待重溫`;
+
+    const fcMastered = (progress.masteredFlashcardIds || []).filter((id) =>
+      flashcards.some((c) => c.id === id)
+    ).length;
+    document.getElementById('homeFcSub').textContent =
+      `Point 名・史例數據 · 已背熟 ${fcMastered} / ${flashcards.length} 張`;
 
     const badge = document.getElementById('navMistakeBadge');
     if (mistakeCount > 0) {
@@ -311,11 +347,77 @@
     return Array.from(set).sort((a, b) => parseInt(b, 10) - parseInt(a, 10));
   }
 
+  function renderFlashcards() {
+    const eraSelect = document.getElementById('fcEraFilter');
+    if (eraSelect) {
+      const eras = Array.from(new Set(flashcards.map((c) => c.era)));
+      const prev = eraSelect.value;
+      eraSelect.innerHTML = '<option value="all">全部時期</option>' +
+        eras.map((e) => `<option value="${escapeHtml(e)}">${escapeHtml(e)}</option>`).join('');
+      if (eras.includes(prev)) eraSelect.value = prev;
+    }
+
+    const masteredSet = new Set(progress.masteredFlashcardIds || []);
+    const masteredInDeck = fcDeck.filter((c) => masteredSet.has(c.id)).length;
+    document.getElementById('fcMasteredStat').textContent = `已背熟 ${masteredInDeck} / ${fcDeck.length} 張`;
+
+    const stage = document.getElementById('fcStage');
+    const controls = document.getElementById('fcControls');
+    const empty = document.getElementById('fcEmptyState');
+    const cardEl = document.getElementById('fcCard');
+
+    if (fcDeck.length === 0) {
+      document.getElementById('fcCounter').textContent = '0 / 0';
+      stage.classList.add('hidden');
+      controls.classList.add('hidden');
+      empty.classList.remove('hidden');
+      return;
+    }
+
+    stage.classList.remove('hidden');
+    controls.classList.remove('hidden');
+    empty.classList.add('hidden');
+
+    if (fcIndex >= fcDeck.length) fcIndex = 0;
+    if (fcIndex < 0) fcIndex = fcDeck.length - 1;
+    const c = fcDeck[fcIndex];
+    const isMastered = masteredSet.has(c.id);
+
+    cardEl.classList.remove('flipped');
+    document.getElementById('fcCounter').textContent = `第 ${fcIndex + 1} / ${fcDeck.length} 張${isMastered ? ' · ✓ 已背熟' : ''}`;
+
+    const kindLabel = c.kind === 'point' ? '🏷️ Point 名' : '📌 史例數據';
+    document.getElementById('fcFrontTags').innerHTML = `
+      ${c.isHot ? '<span class="tag tag-hot">🔥 大熱</span>' : ''}
+      <span class="tag tag-cat">${kindLabel}</span>
+      <span class="tag tag-era">${escapeHtml(c.topic)}</span>
+    `;
+
+    const yearsBar = document.getElementById('fcYearsBar');
+    if (Array.isArray(c.dseYears) && c.dseYears.length > 0) {
+      yearsBar.innerHTML = `<span>📅 DSE：</span>` +
+        c.dseYears.slice(0, 5).map((y) => `<span class="dse-year-pill">${escapeHtml(y)}</span>`).join('');
+      yearsBar.classList.remove('hidden');
+    } else {
+      yearsBar.classList.add('hidden');
+    }
+
+    document.getElementById('fcFrontText').textContent = c.front;
+    document.getElementById('fcBackTitle').textContent = c.front;
+    document.getElementById('fcBackKindTag').textContent = kindLabel;
+
+    const items = Array.isArray(c.back) ? c.back : [String(c.back || '')];
+    document.getElementById('fcBackList').innerHTML = items
+      .map((line) => `<li>${escapeHtml(line)}</li>`)
+      .join('');
+  }
+
   function renderTopics() {
     const container = document.getElementById('topicsContainer');
     const filtered = questions.filter((q) => {
       if (currentTopicFilter === 'all') return true;
       if (currentTopicFilter === 'hot') return Boolean(q.isHot);
+      if (currentTopicFilter === 'quick') return Boolean(q.isQuick);
       if (currentTopicFilter === 'examples') {
         return q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度';
       }
@@ -1094,13 +1196,16 @@
       const hotList = questions.filter((q) => q.isHot);
       startQuiz(shuffle(hotList).slice(0, 10), '🔥 大熱必考特訓', false);
     });
+    document.getElementById('btnQuickRapid').addEventListener('click', () => {
+      const rapidList = questions.filter((q) => q.isQuick);
+      startQuiz(shuffle(rapidList).slice(0, 10), '⚡ 最少字快答（Point名・史例）', false);
+    });
+    document.getElementById('btnGoFlashcards').addEventListener('click', () => {
+      document.querySelector('.nav-item[data-target="flashcards"]')?.click();
+    });
     document.getElementById('btnQuickExamples').addEventListener('click', () => {
       const exList = questions.filter((q) => q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度');
       startQuiz(shuffle(exList).slice(0, 10), '📊 史例與數據快測', false);
-    });
-    document.getElementById('btnQuickMatch').addEventListener('click', () => {
-      const mList = questions.filter((q) => q.type === 'match');
-      startQuiz(shuffle(mList).slice(0, 8), '🧩 人物事件配對特訓', false);
     });
     document.getElementById('btnQuickMistakes').addEventListener('click', () => {
       const mList = questions.filter((q) => progress.mistakes[q.id]);
@@ -1109,6 +1214,75 @@
       } else {
         startQuiz(shuffle(mList).slice(0, 10), '📕 錯題急救', false);
       }
+    });
+
+    // Flashcard events
+    document.querySelectorAll('#fcKindFilter .chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        fcKindFilter = chip.dataset.fckind;
+        document.querySelectorAll('#fcKindFilter .chip').forEach((c) => c.classList.toggle('active', c === chip));
+        fcIndex = 0;
+        rebuildFlashcardDeck(false);
+        renderFlashcards();
+      });
+    });
+    document.getElementById('fcEraFilter').addEventListener('change', (e) => {
+      fcEraFilter = e.target.value;
+      fcIndex = 0;
+      rebuildFlashcardDeck(false);
+      renderFlashcards();
+    });
+    document.getElementById('btnFcShuffle').addEventListener('click', () => {
+      fcIndex = 0;
+      rebuildFlashcardDeck(true);
+      renderFlashcards();
+      showToast('已隨機洗牌');
+    });
+    document.getElementById('fcCard').addEventListener('click', () => {
+      document.getElementById('fcCard').classList.toggle('flipped');
+    });
+    document.getElementById('btnFcPrev').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
+      renderFlashcards();
+    });
+    document.getElementById('btnFcNext').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      fcIndex = (fcIndex + 1) % fcDeck.length;
+      renderFlashcards();
+    });
+    document.getElementById('btnFcAgain').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      const c = fcDeck[fcIndex];
+      progress.masteredFlashcardIds = (progress.masteredFlashcardIds || []).filter((id) => id !== c.id);
+      saveProgress();
+      fcIndex = (fcIndex + 1) % fcDeck.length;
+      renderHome();
+      renderFlashcards();
+    });
+    document.getElementById('btnFcKnow').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      const c = fcDeck[fcIndex];
+      if (!Array.isArray(progress.masteredFlashcardIds)) progress.masteredFlashcardIds = [];
+      if (!progress.masteredFlashcardIds.includes(c.id)) progress.masteredFlashcardIds.push(c.id);
+      saveProgress();
+      if (fcKindFilter === 'unmastered') {
+        rebuildFlashcardDeck(false);
+      } else {
+        fcIndex = (fcIndex + 1) % fcDeck.length;
+      }
+      renderHome();
+      renderFlashcards();
+      showToast('✓ 已標記背熟');
+    });
+    document.getElementById('btnFcStartQuickQuiz').addEventListener('click', () => {
+      const pool = questions.filter((q) => {
+        if (fcEraFilter !== 'all' && q.era !== fcEraFilter) return false;
+        return Boolean(q.isQuick);
+      });
+      const fallback = pool.length > 0 ? pool : questions.filter((q) => q.isQuick);
+      const label = fcEraFilter === 'all' ? '⚡ 最少字快答（全時期）' : `⚡ 最少字快答 · ${fcEraFilter}`;
+      startQuiz(shuffle(fallback).slice(0, 10), label, false);
     });
 
     document.querySelectorAll('#topicTypeFilter .chip').forEach((chip) => {

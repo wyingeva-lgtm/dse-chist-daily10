@@ -52,6 +52,18 @@
           </div>
         </div>
 
+        <!-- Flashcard Shortcut Banner -->
+        <button class="fc-home-banner" id="btnGoFlashcards">
+          <div class="fc-banner-left">
+            <span class="fc-banner-icon">⚡</span>
+            <div>
+              <div class="fc-banner-title">極速閃卡（最少字）</div>
+              <div class="fc-banner-sub" id="homeFcSub">Point 名・史例數據 · 已背熟 0 / 0 張</div>
+            </div>
+          </div>
+          <span class="fc-banner-arrow">翻卡 →</span>
+        </button>
+
         <!-- 7-Day Check-in Strip -->
         <div class="card checkin-card">
           <div class="card-head">
@@ -68,15 +80,15 @@
             <span class="quick-label">大熱必考特訓</span>
             <span class="quick-sub" id="quickHotSub">0 題高頻考點</span>
           </button>
+          <button class="quick-btn" id="btnQuickRapid">
+            <span class="quick-icon bg-gold">⚡</span>
+            <span class="quick-label">最少字快答</span>
+            <span class="quick-sub" id="quickRapidSub">Point 名・史例速測</span>
+          </button>
           <button class="quick-btn" id="btnQuickExamples">
             <span class="quick-icon bg-blue">📊</span>
             <span class="quick-label">史例數據快測</span>
             <span class="quick-sub" id="quickExSub">史實・數據・人物</span>
-          </button>
-          <button class="quick-btn" id="btnQuickMatch">
-            <span class="quick-icon bg-gold">🧩</span>
-            <span class="quick-label">人物事件配對</span>
-            <span class="quick-sub">速記制度與史事</span>
           </button>
           <button class="quick-btn" id="btnQuickMistakes">
             <span class="quick-icon bg-red">📕</span>
@@ -112,11 +124,77 @@
         </div>
       </section>
 
-      <!-- TAB 2: TOPICS BY ERA -->
+      <!-- TAB 2: MINIMAL-TEXT FLASHCARDS -->
+      <section class="tab-panel" id="tab-flashcards" data-tab="flashcards">
+        <div class="filter-bar" id="fcKindFilter">
+          <button class="chip active" data-fckind="all">全部閃卡</button>
+          <button class="chip" data-fckind="point">🏷️ Point 名</button>
+          <button class="chip" data-fckind="example">📌 史例數據</button>
+          <button class="chip chip-hot" data-fckind="hot">🔥 只看大熱</button>
+          <button class="chip" data-fckind="unmastered">📖 未背熟</button>
+        </div>
+
+        <div class="fc-toolbar">
+          <select id="fcEraFilter" class="input fc-era-select">
+            <option value="all">全部時期</option>
+          </select>
+          <button class="btn btn-outline btn-sm" id="btnFcShuffle">🔀 洗牌</button>
+        </div>
+
+        <div class="fc-status-row">
+          <span class="muted-text" id="fcCounter">0 / 0</span>
+          <span class="fc-mastered-pill" id="fcMasteredStat">已背熟 0 張</span>
+        </div>
+
+        <!-- Flip Card Container -->
+        <div class="fc-stage" id="fcStage">
+          <div class="fc-card" id="fcCard" tabindex="0" role="button" aria-label="點擊翻轉閃卡">
+            <!-- Front Face -->
+            <div class="fc-face fc-front">
+              <div class="fc-top-tags" id="fcFrontTags"></div>
+              <div class="dse-years-bar hidden" id="fcYearsBar"></div>
+              <div class="fc-front-center">
+                <div class="fc-front-text" id="fcFrontText">載入中...</div>
+              </div>
+              <div class="fc-tap-hint">👆 點擊卡片翻面看關鍵詞</div>
+            </div>
+            <!-- Back Face -->
+            <div class="fc-face fc-back">
+              <div class="fc-back-header">
+                <span class="fc-back-title" id="fcBackTitle"></span>
+                <span class="tag tag-cat" id="fcBackKindTag">Point 名</span>
+              </div>
+              <ul class="fc-points-list" id="fcBackList"></ul>
+              <div class="fc-tap-hint">👆 點擊翻回正面</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="empty-state hidden" id="fcEmptyState">
+          <div class="empty-emoji">🎉</div>
+          <p>這個篩選的閃卡全部背熟了！<br/>試試切換其他時期或「全部閃卡」。</p>
+        </div>
+
+        <!-- Flashcard Controls -->
+        <div class="fc-controls" id="fcControls">
+          <button class="btn btn-outline fc-nav-btn" id="btnFcPrev" aria-label="上一張">←</button>
+          <button class="btn btn-danger-outline fc-rate-btn" id="btnFcAgain">↻ 再背</button>
+          <button class="btn btn-jade fc-rate-btn" id="btnFcKnow">✓ 已背熟</button>
+          <button class="btn btn-outline fc-nav-btn" id="btnFcNext" aria-label="下一張">→</button>
+        </div>
+
+        <!-- Quick Quiz Launcher for current era -->
+        <div class="fc-quiz-cta">
+          <button class="btn btn-primary btn-block" id="btnFcStartQuickQuiz">⚡ 用「最少字快答」即時測驗</button>
+        </div>
+      </section>
+
+      <!-- TAB 3: TOPICS BY ERA -->
       <section class="tab-panel" id="tab-topics" data-tab="topics">
         <div class="filter-bar" id="topicTypeFilter">
           <button class="chip active" data-qtype="all">全部題目</button>
           <button class="chip chip-hot" data-qtype="hot">🔥 只看大熱</button>
+          <button class="chip" data-qtype="quick">⚡ 最少字快答</button>
           <button class="chip" data-qtype="examples">📊 史例數據</button>
           <button class="chip" data-qtype="mc">選擇題</button>
           <button class="chip" data-qtype="tf">是非題</button>
@@ -125,7 +203,7 @@
         <div id="topicsContainer" class="topics-list"></div>
       </section>
 
-      <!-- TAB 3: MISTAKES BOOK -->
+      <!-- TAB 4: MISTAKES BOOK -->
       <section class="tab-panel" id="tab-mistakes" data-tab="mistakes">
         <div class="card mistakes-banner">
           <div>
@@ -137,7 +215,7 @@
         <div id="mistakesList" class="mistakes-list"></div>
       </section>
 
-      <!-- TAB 4: QUESTION BANK MANAGER -->
+      <!-- TAB 5: QUESTION BANK MANAGER -->
       <section class="tab-panel" id="tab-manage" data-tab="manage">
         <div class="subtab-bar">
           <button class="subtab active" data-subtab="browse">瀏覽題庫</button>
@@ -182,6 +260,7 @@
               <div class="form-row">
                 <label>考核重點</label>
                 <select id="addCategory" class="input">
+                  <option value="Point名速記">Point名速記</option>
                   <option value="史實例子">史實例子</option>
                   <option value="關鍵數據">關鍵數據</option>
                   <option value="人物制度">人物制度</option>
@@ -207,24 +286,11 @@
               <textarea id="addQuestion" class="input textarea" rows="2" placeholder="輸入題目..." required></textarea>
             </div>
 
-            <!-- Dynamic Type Fields -->
             <div id="addFieldsMC">
-              <div class="form-row">
-                <label>選項 A</label>
-                <input type="text" id="addOpt0" class="input" placeholder="選項 A" />
-              </div>
-              <div class="form-row">
-                <label>選項 B</label>
-                <input type="text" id="addOpt1" class="input" placeholder="選項 B" />
-              </div>
-              <div class="form-row">
-                <label>選項 C</label>
-                <input type="text" id="addOpt2" class="input" placeholder="選項 C" />
-              </div>
-              <div class="form-row">
-                <label>選項 D</label>
-                <input type="text" id="addOpt3" class="input" placeholder="選項 D" />
-              </div>
+              <div class="form-row"><label>選項 A</label><input type="text" id="addOpt0" class="input" placeholder="選項 A" /></div>
+              <div class="form-row"><label>選項 B</label><input type="text" id="addOpt1" class="input" placeholder="選項 B" /></div>
+              <div class="form-row"><label>選項 C</label><input type="text" id="addOpt2" class="input" placeholder="選項 C" /></div>
+              <div class="form-row"><label>選項 D</label><input type="text" id="addOpt3" class="input" placeholder="選項 D" /></div>
               <div class="form-row">
                 <label>正確答案</label>
                 <select id="addMcAnswer" class="input">
@@ -299,11 +365,15 @@
       </section>
     </main>
 
-    <!-- Bottom Tab Navigation -->
-    <nav class="bottom-nav" aria-label="主導覽">
+    <!-- Bottom Tab Navigation (5 tabs) -->
+    <nav class="bottom-nav bottom-nav-5" aria-label="主導覽">
       <button class="nav-item active" data-target="home">
         <span class="nav-icon">🏮</span>
         <span class="nav-text">每日十題</span>
+      </button>
+      <button class="nav-item" data-target="flashcards">
+        <span class="nav-icon">⚡</span>
+        <span class="nav-text">速背閃卡</span>
       </button>
       <button class="nav-item" data-target="topics">
         <span class="nav-icon">📜</span>
@@ -336,7 +406,6 @@
           </div>
         </div>
 
-        <!-- Quiz Question Body -->
         <div class="quiz-body" id="quizQuestionView">
           <div class="q-tags">
             <span class="tag tag-hot hidden" id="qHotTag">🔥 大熱</span>
@@ -350,10 +419,8 @@
 
           <h2 class="q-text" id="qText">題目載入中...</h2>
 
-          <!-- Interactive Area -->
           <div id="qInteractiveArea"></div>
 
-          <!-- Instant Feedback / Explanation Drawer -->
           <div class="feedback-box hidden" id="feedbackBox">
             <div class="feedback-head" id="feedbackHead"></div>
             <div class="feedback-ref" id="feedbackRef"></div>
@@ -361,12 +428,10 @@
           </div>
         </div>
 
-        <!-- Quiz Footer Action -->
         <div class="quiz-footer" id="quizFooter">
           <button class="btn btn-primary btn-lg btn-block hidden" id="btnNextQuestion">下一題 →</button>
         </div>
 
-        <!-- Quiz Summary Screen -->
         <div class="quiz-summary hidden" id="quizSummaryView">
           <div class="summary-badge" id="summaryEmoji">🎉</div>
           <h2 class="summary-title" id="summaryTitle">完成挑戰！</h2>
@@ -396,6 +461,7 @@
   </div>
 
   <script src="./questions.js"></script>
+  <script src="./flashcards.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

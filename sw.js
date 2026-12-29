@@ -1,9 +1,10 @@
-const CACHE_NAME = 'dse-chist-daily10-v2';
+const CACHE_NAME = 'dse-chist-daily10-v3';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './questions.js',
+  './flashcards.js',
   './app.js',
   './manifest.json',
   './icon.svg'
@@ -25,20 +26,18 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+// Network-first so GitHub updates appear immediately when online, with full offline fallback
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const networkFetch = fetch(event.request)
-        .then((res) => {
-          if (res && res.status === 200) {
-            const clone = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return res;
-        })
-        .catch(() => cached);
-      return cached || networkFetch;
-    })
+    fetch(event.request)
+      .then((res) => {
+        if (res && res.status === 200) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return res;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
