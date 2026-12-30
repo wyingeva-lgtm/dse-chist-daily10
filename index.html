@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="中史十題" />
-  <title>DSE 中史每日十題 — 碎片時間溫習小遊戲</title>
+  <title>DSE 中史每日十題 — 溫習＋卷一操卷系統</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
@@ -51,6 +51,18 @@
             <button class="btn btn-ghost-light" id="btnStartRandom">隨機十題</button>
           </div>
         </div>
+
+        <!-- NEW v7: DSE Paper 1 Exam Drill Shortcut Banner -->
+        <button class="drill-home-banner" id="btnGoDrill">
+          <div class="fc-banner-left">
+            <span class="drill-banner-icon">📝</span>
+            <div>
+              <div class="drill-banner-title">DSE 卷一操卷（真題＋2027 預測）</div>
+              <div class="drill-banner-sub" id="homeDrillSub">速寫 Point 名・史例快檢 · 已掌握 0 / 0 題</div>
+            </div>
+          </div>
+          <span class="drill-banner-arrow">開操 →</span>
+        </button>
 
         <!-- Flashcard Shortcut Banner -->
         <button class="fc-home-banner" id="btnGoFlashcards">
@@ -149,7 +161,48 @@
         </div>
       </section>
 
-      <!-- TAB 2: MINIMAL-TEXT FLASHCARDS -->
+      <!-- TAB 2 (NEW v7): DSE EXAM DRILL (PAST PAPERS + 2027 PREDICTIONS) -->
+      <section class="tab-panel" id="tab-drill" data-tab="drill">
+        <div class="drill-hero-card">
+          <div class="drill-hero-top">
+            <span class="drill-hero-badge">📝 DSE 卷一操卷實戰</span>
+            <span class="drill-hero-stat" id="drillHeroStat">已掌握 0 / 0 題</span>
+          </div>
+          <h2 class="drill-hero-title">速寫 Point 名 ＋ 史例快檢</h2>
+          <p class="drill-hero-desc">整合歷屆 DSE 真題與 2027 單數年高危預測題。每題只需寫出核心 Point 及例子，系統即時比對關鍵詞並展示 5** 評分框架。</p>
+          <div class="drill-hero-actions">
+            <button class="btn btn-drill-primary" id="btnDrillPredict2027">🔮 連操 2027 預測題</button>
+            <button class="btn btn-drill-ghost" id="btnDrillRandom5">🎲 隨機抽 5 題</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="drillFilterBar">
+          <button class="chip active" data-dfilter="all">全部題目</button>
+          <button class="chip chip-predict" data-dfilter="predict2027">🔮 2027 預測</button>
+          <button class="chip chip-pp" data-dfilter="pastpaper">📄 歷屆真題</button>
+          <button class="chip chip-p1" data-dfilter="p1">⭐⭐⭐ 必溫</button>
+          <button class="chip" data-dfilter="secA">甲部古代史</button>
+          <button class="chip" data-dfilter="secB">乙部近代史</button>
+          <button class="chip" data-dfilter="review">🔖 待重操</button>
+          <button class="chip" data-dfilter="unpracticed">🆕 未操過</button>
+        </div>
+
+        <div class="search-row" style="margin-bottom: 10px;">
+          <input type="search" id="drillSearch" class="input" placeholder="搜尋課題、史例、年份或題目..." />
+          <select id="drillEraFilter" class="input select-sm">
+            <option value="all">全部時期</option>
+          </select>
+        </div>
+
+        <div class="drill-list-bar">
+          <span class="muted-text" id="drillCountInfo">顯示 0 題</span>
+          <button class="btn btn-outline btn-sm" id="btnDrillReviewQueue">🔖 重操待加強</button>
+        </div>
+
+        <div id="drillList" class="drill-list"></div>
+      </section>
+
+      <!-- TAB 3: MINIMAL-TEXT FLASHCARDS -->
       <section class="tab-panel" id="tab-flashcards" data-tab="flashcards">
         <div class="filter-bar" id="fcKindFilter">
           <button class="chip active" data-fckind="all">全部閃卡</button>
@@ -216,7 +269,7 @@
         </div>
       </section>
 
-      <!-- TAB 3: TOPICS BY ERA -->
+      <!-- TAB 4: TOPICS BY ERA -->
       <section class="tab-panel" id="tab-topics" data-tab="topics">
         <div class="filter-bar" id="topicTypeFilter">
           <button class="chip active" data-qtype="all">全部題目</button>
@@ -232,7 +285,7 @@
         <div id="topicsContainer" class="topics-list"></div>
       </section>
 
-      <!-- TAB 4: MISTAKES BOOK -->
+      <!-- TAB 5: MISTAKES BOOK -->
       <section class="tab-panel" id="tab-mistakes" data-tab="mistakes">
         <div class="card mistakes-banner">
           <div>
@@ -244,7 +297,7 @@
         <div id="mistakesList" class="mistakes-list"></div>
       </section>
 
-      <!-- TAB 5: QUESTION BANK MANAGER -->
+      <!-- TAB 6: QUESTION BANK MANAGER -->
       <section class="tab-panel" id="tab-manage" data-tab="manage">
         <div class="subtab-bar">
           <button class="subtab active" data-subtab="browse">瀏覽題庫</button>
@@ -374,7 +427,7 @@
                 <input type="file" id="importFileInput" accept=".json,.csv,.txt" hidden />
               </label>
             </div>
-            <textarea id="importTextarea" class="input textarea code-area" rows="7" placeholder='貼上 JSON 陣列或 CSV...'></textarea>
+            <textarea id="importTextarea" class="input textarea code-area" rows="7" placeholder="貼上 JSON 陣列或 CSV..."></textarea>
             <div class="btn-row">
               <button class="btn btn-primary" id="btnRunImport">匯入並合併題庫</button>
               <button class="btn btn-ghost" id="btnClearImport">清空</button>
@@ -383,10 +436,11 @@
 
           <div class="card import-card">
             <h3>備份與還原</h3>
-            <p class="muted-text">所有自訂題目與溫習進度儲存在你的手機瀏覽器內，建議定期匯出備份。</p>
+            <p class="muted-text">所有自訂題目、操卷草稿與溫習進度儲存在你的手機瀏覽器內，建議定期匯出備份。</p>
             <div class="btn-row wrap">
               <button class="btn btn-outline" id="btnExportJSON">匯出 JSON 題庫</button>
               <button class="btn btn-outline" id="btnExportCSV">匯出 CSV（可用 Excel 編輯）</button>
+              <button class="btn btn-outline" id="btnExportDrills">匯出操卷作答紀錄</button>
               <button class="btn btn-danger-outline" id="btnResetBank">還原預設題庫</button>
             </div>
           </div>
@@ -394,28 +448,33 @@
       </section>
     </main>
 
-    <!-- Bottom Tab Navigation (5 tabs) -->
-    <nav class="bottom-nav bottom-nav-5" aria-label="主導覽">
+    <!-- Bottom Tab Navigation (6 compact tabs) -->
+    <nav class="bottom-nav bottom-nav-6" aria-label="主導覽">
       <button class="nav-item active" data-target="home">
         <span class="nav-icon">🏮</span>
-        <span class="nav-text">每日十題</span>
+        <span class="nav-text">主頁</span>
+      </button>
+      <button class="nav-item" data-target="drill">
+        <span class="nav-icon">📝</span>
+        <span class="nav-text">操卷</span>
+        <span class="nav-badge nav-badge-purple hidden" id="navDrillBadge">0</span>
       </button>
       <button class="nav-item" data-target="flashcards">
         <span class="nav-icon">⚡</span>
-        <span class="nav-text">速背閃卡</span>
+        <span class="nav-text">閃卡</span>
       </button>
       <button class="nav-item" data-target="topics">
         <span class="nav-icon">📜</span>
-        <span class="nav-text">課題分類</span>
+        <span class="nav-text">課題</span>
       </button>
       <button class="nav-item" data-target="mistakes">
         <span class="nav-icon">📕</span>
-        <span class="nav-text">錯題本</span>
+        <span class="nav-text">錯題</span>
         <span class="nav-badge hidden" id="navMistakeBadge">0</span>
       </button>
       <button class="nav-item" data-target="manage">
         <span class="nav-icon">⚙️</span>
-        <span class="nav-text">題庫管理</span>
+        <span class="nav-text">題庫</span>
       </button>
     </nav>
 
@@ -487,12 +546,78 @@
       </div>
     </div>
 
+    <!-- NEW v7: Full-Screen Exam Drill Modal -->
+    <div class="quiz-overlay hidden" id="drillOverlay" role="dialog" aria-modal="true">
+      <div class="quiz-shell">
+        <div class="quiz-header">
+          <button class="icon-btn" id="btnCloseDrill" aria-label="退出操卷">✕</button>
+          <div class="quiz-progress-wrap">
+            <div class="quiz-meta-row">
+              <span class="quiz-mode-label" id="drillModeLabel">DSE 卷一操卷</span>
+              <span class="quiz-counter" id="drillCounter">1 / 1</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill drill-progress-fill" id="drillProgressBar" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-body" id="drillModalBody">
+          <div class="q-tags" id="drillModalTags"></div>
+
+          <div class="drill-predict-box hidden" id="drillPredictBox"></div>
+          <div class="drill-source-box hidden" id="drillSourceBox"></div>
+
+          <h2 class="drill-prompt-text" id="drillPromptText">題目載入中...</h2>
+
+          <!-- Structured Short Answer Input -->
+          <div class="drill-input-section">
+            <div class="drill-input-head">
+              <span class="drill-input-title">✍️ 簡短作答（寫 Point 名＋例子）</span>
+              <button class="btn btn-ghost btn-sm" id="btnToggleDrillInputMode">切換自由速寫</button>
+            </div>
+
+            <div id="drillStructuredWrap" class="drill-point-inputs"></div>
+
+            <div id="drillFreeWrap" class="hidden">
+              <textarea id="drillFreeTextarea" class="input textarea" rows="5" placeholder="自由速寫你的核心 Point 名、人物、年份、條約及數據（例如：南書房、軍機處、跪受筆錄、密摺匣...）"></textarea>
+            </div>
+
+            <div class="drill-input-actions">
+              <button class="btn btn-outline btn-sm" id="btnAddDrillPointRow">＋ 加一個 Point</button>
+              <button class="btn btn-ghost btn-sm" id="btnClearDrillDraft">清空草稿</button>
+            </div>
+
+            <div class="drill-check-bar">
+              <button class="btn btn-drill-primary btn-lg btn-block" id="btnCheckDrill">🔍 核對答案 ＆ 關鍵詞快檢</button>
+              <button class="btn btn-outline btn-block" id="btnRevealDrillDirect">👁️ 直接展開參考 Point ＆ 史例</button>
+            </div>
+          </div>
+
+          <!-- Feedback & Model Answer Area -->
+          <div class="drill-feedback hidden" id="drillFeedbackArea">
+            <div class="drill-score-banner" id="drillScoreBanner"></div>
+            <div class="drill-model-list" id="drillModelList"></div>
+            <div class="drill-tips-box hidden" id="drillTipsBox"></div>
+          </div>
+        </div>
+
+        <div class="quiz-footer drill-footer" id="drillFooter">
+          <button class="btn btn-outline drill-foot-btn" id="btnDrillPrev" aria-label="上一題">←</button>
+          <button class="btn btn-danger-outline drill-foot-rate" id="btnDrillMarkReview">🔖 待重操</button>
+          <button class="btn btn-jade drill-foot-rate" id="btnDrillMarkMaster">✓ 已掌握</button>
+          <button class="btn btn-primary drill-foot-btn" id="btnDrillNext" aria-label="下一題">→</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Toast Notification -->
     <div class="toast hidden" id="toast"></div>
   </div>
 
   <script src="./questions.js"></script>
   <script src="./flashcards.js"></script>
+  <script src="./exam_drill.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

@@ -1,17 +1,21 @@
-/* DSE 中史每日十題 — App Logic (v2) */
+/* DSE 中史每日十題 — App Logic (v7: 含 DSE 卷一操卷與 2027 AI 預測模組) */
 (function () {
   'use strict';
 
   const STORAGE_KEYS = {
     CUSTOM_BANK: 'dse_chist_custom_bank_v1',
     REMOVED_IDS: 'dse_chist_removed_ids_v1',
-    PROGRESS: 'dse_chist_progress_v1'
+    PROGRESS: 'dse_chist_progress_v1',
+    DRILL_STATE: 'dse_chist_drill_state_v7'
   };
 
   // ---------- State ----------
   let questions = [];
   let flashcards = [];
+  let examDrills = [];
   let progress = loadProgress();
+  let drillUserState = loadDrillUserState();
+
   let currentTopicFilter = 'all';
   let fcKindFilter = 'all';
   let fcEraFilter = 'all';
@@ -19,10 +23,16 @@
   let fcIndex = 0;
   let quizState = null;
 
+  // Exam Drill UI state
+  let drillFilter = 'all';
+  let drillEraFilter = 'all';
+  let drillSession = null; // { list, index, modeLabel, freeMode }
+
   // ---------- Init ----------
   function init() {
     loadQuestions();
     loadFlashcards();
+    loadExamDrills();
     registerSW();
     bindEvents();
     renderAll();
@@ -67,6 +77,30 @@
     localStorage.setItem(STORAGE_KEYS.PROGRESS, JSON.stringify(progress));
   }
 
+  function loadDrillUserState() {
+    const fallback = {
+      masteredIds: [],
+      reviewIds: [],
+      drafts: {} // { [drillId]: { rows: [{pt, ex}], freeText: '', updatedAt } }
+    };
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.DRILL_STATE);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return {
+        masteredIds: Array.isArray(parsed.masteredIds) ? parsed.masteredIds : [],
+        reviewIds: Array.isArray(parsed.reviewIds) ? parsed.reviewIds : [],
+        drafts: parsed.drafts && typeof parsed.drafts === 'object' ? parsed.drafts : {}
+      };
+    } catch {
+      return fallback;
+    }
+  }
+
+  function saveDrillUserState() {
+    localStorage.setItem(STORAGE_KEYS.DRILL_STATE, JSON.stringify(drillUserState));
+  }
+
   function loadQuestions() {
     const builtIn = Array.isArray(window.BUILTIN_QUESTIONS) ? window.BUILTIN_QUESTIONS : [];
     let custom = [];
@@ -92,6 +126,10 @@
   function loadFlashcards() {
     flashcards = Array.isArray(window.BUILTIN_FLASHCARDS) ? window.BUILTIN_FLASHCARDS.slice() : [];
     rebuildFlashcardDeck(false);
+  }
+
+  function loadExamDrills() {
+    examDrills = Array.isArray(window.BUILTIN_EXAM_DRILLS) ? window.BUILTIN_EXAM_DRILLS.slice() : [];
   }
 
   function rebuildFlashcardDeck(doShuffle = false) {
@@ -243,6 +281,7 @@
   function renderAll() {
     renderHeader();
     renderHome();
+    renderDrillTab();
     renderFlashcards();
     renderTopics();
     renderMistakes();
@@ -271,7 +310,7 @@
       dailyTag.textContent = '✓ 今日已完成';
       dailyProgText.textContent = `得分 ${dailyRec.score} / ${dailyRec.total}`;
       dailyProgBar.style.width = '100%';
-      dailyHeroDesc.textContent = '今日打卡已完成！隨時可以重溫、專攻大熱必考或挑戰隨機十題。';
+      dailyHeroDesc.textContent = '今日打卡已完成！隨時可以去「操卷」寫 Point 或挑戰隨機十題。';
       btnStartDaily.textContent = '重溫今日十題';
     } else {
       dailyTag.textContent = '今日挑戰';
@@ -322,6 +361,25 @@
     document.getElementById('quickRapidSub').textContent = `${rapidCount} 題 Point名・史例`;
     document.getElementById('quickMistakeSub').textContent = `${mistakeCount} 題待重溫`;
 
+    // Drill summary on home banner & badge
+    const drillMastered = drillUserState.masteredIds.filter((id) =>
+      examDrills.some((d) => d.id === id)
+    ).length;
+    const drillReviewCount = drillUserState.reviewIds.filter((id) =>
+      examDrills.some((d) => d.id === id)
+    ).length;
+    const predictCnt = examDrills.filter((d) => d.sourceType === 'predict2027').length;
+    document.getElementById('homeDrillSub').textContent =
+      `含 ${predictCnt} 題 2027 預測 · 已掌握 ${drillMastered} / ${examDrills.length} 題`;
+
+    const drillBadge = document.getElementById('navDrillBadge');
+    if (drillReviewCount > 0) {
+      drillBadge.textContent = drillReviewCount > 99 ? '99+' : drillReviewCount;
+      drillBadge.classList.remove('hidden');
+    } else {
+      drillBadge.classList.add('hidden');
+    }
+
     const fcMastered = (progress.masteredFlashcardIds || []).filter((id) =>
       flashcards.some((c) => c.id === id)
     ).length;
@@ -340,13 +398,362 @@
     const acc = progress.answeredTotal > 0
       ? Math.round((progress.correctTotal / progress.answeredTotal) * 100)
       : 0;
-    document.getElementById('bankCountLabel').textContent = `題庫共 ${questions.length} 題`;
+    document.getElementById('bankCountLabel').textContent = `題庫 ${questions.length} ＋ 操卷 ${examDrills.length} 題`;
     document.getElementById('statAnswered').textContent = progress.answeredTotal;
     document.getElementById('statAccuracy').textContent = `${acc}%`;
     document.getElementById('statMastered').textContent = progress.masteredIds.length;
     document.getElementById('statBestStreak').textContent = progress.bestStreak;
   }
 
+  // ---------- NEW v7: EXAM DRILL TAB ----------
+  function getFilteredDrills() {
+    const keyword = (document.getElementById('drillSearch')?.value || '').trim().toLowerCase();
+    const masteredSet = new Set(drillUserState.masteredIds);
+    const reviewSet = new Set(drillUserState.reviewIds);
+
+    return examDrills.filter((d) => {
+      if (drillEraFilter !== 'all' && d.era !== drillEraFilter) return false;
+      if (drillFilter === 'predict2027' && d.sourceType !== 'predict2027') return false;
+      if (drillFilter === 'pastpaper' && d.sourceType !== 'pastpaper') return false;
+      if (drillFilter === 'p1' && (d.priority || 3) !== 1) return false;
+      if (drillFilter === 'secA' && d.section !== '甲部古代史') return false;
+      if (drillFilter === 'secB' && d.section !== '乙部近代史') return false;
+      if (drillFilter === 'review' && !reviewSet.has(d.id)) return false;
+      if (drillFilter === 'unpracticed' && (masteredSet.has(d.id) || reviewSet.has(d.id) || hasDrillDraft(d.id))) return false;
+
+      if (!keyword) return true;
+      const mpText = (d.modelPoints || [])
+        .map((m) => `${m.point} ${(m.examples || []).join(' ')} ${(m.keywords || []).join(' ')}`)
+        .join(' ')
+        .toLowerCase();
+      return (
+        d.topic.toLowerCase().includes(keyword) ||
+        d.era.toLowerCase().includes(keyword) ||
+        d.prompt.toLowerCase().includes(keyword) ||
+        (d.sourceLabel || '').toLowerCase().includes(keyword) ||
+        mpText.includes(keyword)
+      );
+    });
+  }
+
+  function hasDrillDraft(id) {
+    const draft = drillUserState.drafts[id];
+    if (!draft) return false;
+    if ((draft.freeText || '').trim()) return true;
+    return Array.isArray(draft.rows) && draft.rows.some((r) => (r.pt || '').trim() || (r.ex || '').trim());
+  }
+
+  function renderDrillTab() {
+    const eraSelect = document.getElementById('drillEraFilter');
+    if (eraSelect) {
+      const eras = Array.from(new Set(examDrills.map((d) => d.era)));
+      const prev = eraSelect.value;
+      eraSelect.innerHTML = '<option value="all">全部時期</option>' +
+        eras.map((e) => `<option value="${escapeHtml(e)}">${escapeHtml(e)}</option>`).join('');
+      if (eras.includes(prev)) eraSelect.value = prev;
+    }
+
+    const masteredSet = new Set(drillUserState.masteredIds);
+    const reviewSet = new Set(drillUserState.reviewIds);
+    const masteredCnt = examDrills.filter((d) => masteredSet.has(d.id)).length;
+    const reviewCnt = examDrills.filter((d) => reviewSet.has(d.id)).length;
+
+    document.getElementById('drillHeroStat').textContent = `已掌握 ${masteredCnt} / ${examDrills.length} 題`;
+    const btnRev = document.getElementById('btnDrillReviewQueue');
+    btnRev.textContent = reviewCnt > 0 ? `🔖 重操待加強 (${reviewCnt})` : '🔖 待重操 (0)';
+
+    const filtered = getFilteredDrills();
+    document.getElementById('drillCountInfo').textContent = `顯示 ${filtered.length} / ${examDrills.length} 題`;
+
+    const listEl = document.getElementById('drillList');
+    if (filtered.length === 0) {
+      listEl.innerHTML = `<div class="empty-state"><div class="empty-emoji">📝</div><p>此篩選暫無操卷題目<br/>試試切換「全部題目」或「🔮 2027 預測」。</p></div>`;
+      return;
+    }
+
+    listEl.innerHTML = '';
+    filtered.forEach((d, idx) => {
+      const isPred = d.sourceType === 'predict2027';
+      const isMastered = masteredSet.has(d.id);
+      const isReview = reviewSet.has(d.id);
+      const hasDraft = hasDrillDraft(d.id);
+
+      let statusHtml = '<span class="drill-status-chip new">🆕 尚未作答</span>';
+      if (isMastered) statusHtml = '<span class="drill-status-chip mastered">✓ 已掌握</span>';
+      else if (isReview) statusHtml = '<span class="drill-status-chip review">🔖 待重操</span>';
+      else if (hasDraft) statusHtml = '<span class="drill-status-chip draft">✍️ 已存草稿</span>';
+
+      const card = document.createElement('div');
+      card.className = `drill-card ${isPred ? 'is-predict' : 'is-pastpaper'} ${isMastered ? 'is-mastered' : ''}`;
+      card.innerHTML = `
+        <div class="drill-card-tags">
+          <span class="tag ${isPred ? 'tag-predict' : 'tag-pp'}">${escapeHtml(d.sourceLabel)}</span>
+          ${priorityBadgeHtml(d.priority || 2)}
+          <span class="tag tag-marks">${escapeHtml(d.marks)} 分</span>
+          <span class="tag tag-era">${escapeHtml(d.era)}</span>
+        </div>
+        <h3 class="drill-card-topic">${escapeHtml(d.topic)}</h3>
+        <p class="drill-card-prompt">${escapeHtml(d.prompt)}</p>
+        <div class="drill-card-foot">
+          ${statusHtml}
+          <button class="btn ${isPred ? 'btn-drill-primary' : 'btn-primary'} btn-sm btn-open-drill">開始操卷 →</button>
+        </div>
+      `;
+      card.querySelector('.btn-open-drill').addEventListener('click', () => {
+        openDrillSession(filtered, idx, isPred ? '🔮 2027 AI 預測操卷' : '📄 DSE 真題操卷');
+      });
+      listEl.appendChild(card);
+    });
+  }
+
+  function openDrillSession(list, startIndex, modeLabel) {
+    if (!list || list.length === 0) {
+      showToast('暫無符合條件的操卷題目');
+      return;
+    }
+    drillSession = {
+      list,
+      index: Math.max(0, Math.min(startIndex, list.length - 1)),
+      modeLabel,
+      freeMode: false
+    };
+    document.getElementById('drillOverlay').classList.remove('hidden');
+    renderCurrentDrill();
+  }
+
+  function closeDrillSession() {
+    saveCurrentDrillDraftFromDOM();
+    document.getElementById('drillOverlay').classList.add('hidden');
+    drillSession = null;
+    renderHome();
+    renderDrillTab();
+  }
+
+  function getDrillDraft(d) {
+    const existing = drillUserState.drafts[d.id];
+    const minRows = Math.max(2, d.requiredPointsCount || 3);
+    if (existing) {
+      const rows = Array.isArray(existing.rows) && existing.rows.length > 0
+        ? existing.rows.map((r) => ({ pt: r.pt || '', ex: r.ex || '' }))
+        : Array.from({ length: minRows }, () => ({ pt: '', ex: '' }));
+      return { rows, freeText: existing.freeText || '' };
+    }
+    return {
+      rows: Array.from({ length: minRows }, () => ({ pt: '', ex: '' })),
+      freeText: ''
+    };
+  }
+
+  function saveCurrentDrillDraftFromDOM() {
+    if (!drillSession) return;
+    const d = drillSession.list[drillSession.index];
+    if (!d) return;
+    const rowEls = document.querySelectorAll('#drillStructuredWrap .drill-point-row');
+    const rows = Array.from(rowEls).map((el) => ({
+      pt: el.querySelector('.dp-pt')?.value || '',
+      ex: el.querySelector('.dp-ex')?.value || ''
+    }));
+    const freeText = document.getElementById('drillFreeTextarea')?.value || '';
+    drillUserState.drafts[d.id] = {
+      rows,
+      freeText,
+      updatedAt: new Date().toISOString()
+    };
+    saveDrillUserState();
+  }
+
+  function renderCurrentDrill() {
+    if (!drillSession) return;
+    const d = drillSession.list[drillSession.index];
+    const total = drillSession.list.length;
+    const num = drillSession.index + 1;
+
+    document.getElementById('drillModeLabel').textContent = drillSession.modeLabel;
+    document.getElementById('drillCounter').textContent = `${num} / ${total}`;
+    document.getElementById('drillProgressBar').style.width = `${(num / total) * 100}%`;
+
+    const isPred = d.sourceType === 'predict2027';
+    document.getElementById('drillModalTags').innerHTML = `
+      <span class="tag ${isPred ? 'tag-predict' : 'tag-pp'}">${escapeHtml(d.sourceLabel)}</span>
+      ${priorityBadgeHtml(d.priority || 2)}
+      <span class="tag tag-marks">${escapeHtml(d.marks)} 分</span>
+      <span class="tag tag-era">${escapeHtml(d.era)}</span>
+      <span class="tag tag-topic">${escapeHtml(d.topic)}</span>
+      ${d.examType ? `<span class="tag tag-cat">${escapeHtml(d.examType)}</span>` : ''}
+    `;
+
+    const predBox = document.getElementById('drillPredictBox');
+    if (d.predictReason) {
+      predBox.innerHTML = `<strong>🎯 2027 預測依據：</strong>${escapeHtml(d.predictReason)}`;
+      predBox.classList.remove('hidden');
+    } else {
+      predBox.classList.add('hidden');
+    }
+
+    const srcBox = document.getElementById('drillSourceBox');
+    if (d.sourceMaterial) {
+      srcBox.innerHTML = `<strong>📜 資料情境：</strong>${escapeHtml(d.sourceMaterial)}`;
+      srcBox.classList.remove('hidden');
+    } else {
+      srcBox.classList.add('hidden');
+    }
+
+    document.getElementById('drillPromptText').textContent = d.prompt;
+
+    // Render inputs from draft
+    const draft = getDrillDraft(d);
+    renderDrillPointRows(draft.rows);
+    document.getElementById('drillFreeTextarea').value = draft.freeText;
+    updateDrillInputModeUI();
+
+    // Hide feedback until checked
+    document.getElementById('drillFeedbackArea').classList.add('hidden');
+
+    // Update footer rating button labels to reflect current state
+    const isMastered = drillUserState.masteredIds.includes(d.id);
+    const isReview = drillUserState.reviewIds.includes(d.id);
+    document.getElementById('btnDrillMarkMaster').textContent = isMastered ? '✓ 已掌握（再按取消）' : '✓ 已掌握';
+    document.getElementById('btnDrillMarkReview').textContent = isReview ? '🔖 已標待重操' : '🔖 待重操';
+
+    document.getElementById('drillModalBody').scrollTop = 0;
+  }
+
+  function renderDrillPointRows(rows) {
+    const wrap = document.getElementById('drillStructuredWrap');
+    wrap.innerHTML = '';
+    rows.forEach((r, idx) => {
+      const div = document.createElement('div');
+      div.className = 'drill-point-row';
+      div.innerHTML = `
+        <div class="drill-point-row-label">Point ${idx + 1}</div>
+        <input type="text" class="input dp-pt" placeholder="Point 名／核心論點（例：設軍機處架空議政王大臣）" value="${escapeHtml(r.pt)}" />
+        <input type="text" class="input dp-ex" placeholder="史例／人物／數據（例：雍正西北用兵、跪受筆錄、廷寄）" value="${escapeHtml(r.ex)}" />
+      `;
+      div.querySelectorAll('input').forEach((inp) => {
+        inp.addEventListener('input', () => saveCurrentDrillDraftFromDOM());
+      });
+      wrap.appendChild(div);
+    });
+  }
+
+  function updateDrillInputModeUI() {
+    const isFree = Boolean(drillSession?.freeMode);
+    document.getElementById('drillStructuredWrap').classList.toggle('hidden', isFree);
+    document.getElementById('drillFreeWrap').classList.toggle('hidden', !isFree);
+    document.getElementById('btnAddDrillPointRow').classList.toggle('hidden', isFree);
+    document.getElementById('btnToggleDrillInputMode').textContent = isFree ? '切換結構化 Point＋史例' : '切換自由速寫';
+  }
+
+  function collectUserDrillAnswerText() {
+    saveCurrentDrillDraftFromDOM();
+    if (!drillSession) return '';
+    const d = drillSession.list[drillSession.index];
+    const draft = drillUserState.drafts[d.id] || { rows: [], freeText: '' };
+    const rowText = (draft.rows || []).map((r) => `${r.pt || ''} ${r.ex || ''}`).join(' ');
+    return `${rowText} ${draft.freeText || ''}`.trim();
+  }
+
+  function normalizeForMatch(s) {
+    return String(s || '')
+      .toLowerCase()
+      .replace(/[\s，。、；：「」『』（）()【】\[\].,!?:;'"\-—–\/]/g, '');
+  }
+
+  function evaluateDrillAnswer(directReveal = false) {
+    if (!drillSession) return;
+    const d = drillSession.list[drillSession.index];
+    const userRaw = collectUserDrillAnswerText();
+    const normUser = normalizeForMatch(userRaw);
+
+    if (!directReveal && !normUser) {
+      showToast('先寫幾個 Point 名或關鍵詞，或按「直接展開參考」');
+      return;
+    }
+
+    const points = d.modelPoints || [];
+    let hitPointCount = 0;
+    let totalKwCount = 0;
+    let matchedKwCount = 0;
+
+    const evaluated = points.map((mp) => {
+      const kws = Array.isArray(mp.keywords) ? mp.keywords : [];
+      totalKwCount += kws.length;
+      const kwStatus = kws.map((kw) => {
+        const nk = normalizeForMatch(kw);
+        const matched = Boolean(nk && normUser.includes(nk));
+        if (matched) matchedKwCount++;
+        return { kw, matched };
+      });
+      const hitThisPoint = kwStatus.some((k) => k.matched);
+      if (hitThisPoint) hitPointCount++;
+      return { mp, kwStatus, hitThisPoint };
+    });
+
+    const banner = document.getElementById('drillScoreBanner');
+    banner.className = 'drill-score-banner';
+
+    if (directReveal || !normUser) {
+      banner.classList.add('info');
+      banner.innerHTML = `
+        <div class="drill-score-title">📖 參考評分框架（共 ${points.length} 個核心 Point）</div>
+        <div class="drill-score-sub">建議先口頭或用上方欄位默寫一次關鍵詞，再對照下方史例鞏固記憶。</div>
+      `;
+    } else {
+      const ratio = points.length > 0 ? hitPointCount / points.length : 0;
+      banner.classList.add(ratio >= 0.7 ? 'good' : 'mid');
+      const verdict = ratio >= 0.75
+        ? '🎯 命中率極高！答題方向與史例非常準確'
+        : ratio >= 0.5
+          ? '👍 方向不錯！補齊未命中的 Point 與史例即可升 Grade'
+          : '💡 已檢出部分要點，重點背熟下方紅框遺漏的 Point 與史例';
+      banner.innerHTML = `
+        <div class="drill-score-title">${verdict}</div>
+        <div class="drill-score-sub">命中 <strong>${hitPointCount} / ${points.length}</strong> 個核心 Point 方向 · 偵測到 <strong>${matchedKwCount} / ${totalKwCount}</strong> 個高頻關鍵詞</div>
+      `;
+    }
+
+    const listEl = document.getElementById('drillModelList');
+    listEl.innerHTML = evaluated.map(({ mp, kwStatus, hitThisPoint }, idx) => {
+      const cardCls = directReveal ? '' : (hitThisPoint ? 'hit' : 'miss');
+      const badgeHtml = directReveal
+        ? ''
+        : (hitThisPoint
+            ? '<span class="drill-hit-badge yes">✓ 已寫中方向</span>'
+            : '<span class="drill-hit-badge no">! 待補充</span>');
+      const exListHtml = (mp.examples || [])
+        .map((ex) => `<li>${escapeHtml(ex)}</li>`)
+        .join('');
+      const kwHtml = kwStatus
+        .map((k) => `<span class="drill-kw ${k.matched ? 'matched' : ''}">${k.matched ? '✓ ' : ''}${escapeHtml(k.kw)}</span>`)
+        .join('');
+      return `
+        <div class="drill-model-card ${cardCls}">
+          <div class="drill-model-head">
+            <div class="drill-model-point">Point ${idx + 1}：${escapeHtml(mp.point)}</div>
+            ${badgeHtml}
+          </div>
+          <ul class="drill-example-list">${exListHtml}</ul>
+          <div class="drill-kw-row">${kwHtml}</div>
+        </div>
+      `;
+    }).join('');
+
+    const tipsBox = document.getElementById('drillTipsBox');
+    if (d.tips) {
+      tipsBox.innerHTML = `<strong>💡 5** 奪星思路／防伏提示：</strong>${escapeHtml(d.tips)}`;
+      tipsBox.classList.remove('hidden');
+    } else {
+      tipsBox.classList.add('hidden');
+    }
+
+    const fb = document.getElementById('drillFeedbackArea');
+    fb.classList.remove('hidden');
+    setTimeout(() => {
+      fb.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  }
+
+  // ---------- Existing Flashcards / Topics / Mistakes / Manage ----------
   function collectSortedYears(qs) {
     const set = new Set();
     qs.forEach((q) => {
@@ -1234,6 +1641,9 @@
     document.getElementById('btnStartRandom').addEventListener('click', () => {
       startQuiz(shuffle(questions).slice(0, 10), '隨機十題挑戰', false);
     });
+    document.getElementById('btnGoDrill').addEventListener('click', () => {
+      document.querySelector('.nav-item[data-target="drill"]')?.click();
+    });
     document.getElementById('btnPriority1').addEventListener('click', () => {
       const list = questions.filter((q) => (q.priority || 3) === 1);
       startQuiz(shuffle(list).slice(0, 10), '⭐⭐⭐ 第一梯隊・必溫特訓', false);
@@ -1267,6 +1677,131 @@
         showToast('暫時沒有錯題，做得好！');
       } else {
         startQuiz(shuffle(mList).slice(0, 10), '📕 錯題急救', false);
+      }
+    });
+
+    // NEW v7: Exam Drill Tab Events
+    document.querySelectorAll('#drillFilterBar .chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        drillFilter = chip.dataset.dfilter;
+        document.querySelectorAll('#drillFilterBar .chip').forEach((c) => c.classList.toggle('active', c === chip));
+        renderDrillTab();
+      });
+    });
+    document.getElementById('drillSearch').addEventListener('input', renderDrillTab);
+    document.getElementById('drillEraFilter').addEventListener('change', (e) => {
+      drillEraFilter = e.target.value;
+      renderDrillTab();
+    });
+    document.getElementById('btnDrillPredict2027').addEventListener('click', () => {
+      const list = examDrills
+        .filter((d) => d.sourceType === 'predict2027')
+        .sort((a, b) => (a.priority || 3) - (b.priority || 3));
+      openDrillSession(list, 0, '🔮 2027 AI 預測卷連操');
+    });
+    document.getElementById('btnDrillRandom5').addEventListener('click', () => {
+      const pool = getFilteredDrills();
+      const source = pool.length > 0 ? pool : examDrills;
+      openDrillSession(shuffle(source).slice(0, 5), 0, '🎲 隨機 5 題操卷');
+    });
+    document.getElementById('btnDrillReviewQueue').addEventListener('click', () => {
+      const revSet = new Set(drillUserState.reviewIds);
+      const list = examDrills.filter((d) => revSet.has(d.id));
+      if (list.length === 0) {
+        showToast('暫無待重操題目，可先挑選題目開始操練！');
+      } else {
+        openDrillSession(list, 0, '🔖 待重操清單');
+      }
+    });
+
+    // NEW v7: Exam Drill Modal Events
+    document.getElementById('btnCloseDrill').addEventListener('click', closeDrillSession);
+    document.getElementById('btnToggleDrillInputMode').addEventListener('click', () => {
+      if (!drillSession) return;
+      saveCurrentDrillDraftFromDOM();
+      drillSession.freeMode = !drillSession.freeMode;
+      updateDrillInputModeUI();
+    });
+    document.getElementById('btnAddDrillPointRow').addEventListener('click', () => {
+      if (!drillSession) return;
+      saveCurrentDrillDraftFromDOM();
+      const d = drillSession.list[drillSession.index];
+      const draft = getDrillDraft(d);
+      draft.rows.push({ pt: '', ex: '' });
+      drillUserState.drafts[d.id] = { ...draft, updatedAt: new Date().toISOString() };
+      saveDrillUserState();
+      renderDrillPointRows(draft.rows);
+    });
+    document.getElementById('btnClearDrillDraft').addEventListener('click', () => {
+      if (!drillSession) return;
+      const d = drillSession.list[drillSession.index];
+      delete drillUserState.drafts[d.id];
+      saveDrillUserState();
+      const fresh = getDrillDraft(d);
+      renderDrillPointRows(fresh.rows);
+      document.getElementById('drillFreeTextarea').value = '';
+      document.getElementById('drillFeedbackArea').classList.add('hidden');
+      showToast('已清空本題草稿');
+    });
+    document.getElementById('drillFreeTextarea').addEventListener('input', () => {
+      saveCurrentDrillDraftFromDOM();
+    });
+    document.getElementById('btnCheckDrill').addEventListener('click', () => evaluateDrillAnswer(false));
+    document.getElementById('btnRevealDrillDirect').addEventListener('click', () => evaluateDrillAnswer(true));
+    document.getElementById('btnDrillPrev').addEventListener('click', () => {
+      if (!drillSession) return;
+      saveCurrentDrillDraftFromDOM();
+      drillSession.index = (drillSession.index - 1 + drillSession.list.length) % drillSession.list.length;
+      renderCurrentDrill();
+    });
+    document.getElementById('btnDrillNext').addEventListener('click', () => {
+      if (!drillSession) return;
+      saveCurrentDrillDraftFromDOM();
+      drillSession.index = (drillSession.index + 1) % drillSession.list.length;
+      renderCurrentDrill();
+    });
+    document.getElementById('btnDrillMarkReview').addEventListener('click', () => {
+      if (!drillSession) return;
+      saveCurrentDrillDraftFromDOM();
+      const d = drillSession.list[drillSession.index];
+      if (!drillUserState.reviewIds.includes(d.id)) drillUserState.reviewIds.push(d.id);
+      drillUserState.masteredIds = drillUserState.masteredIds.filter((x) => x !== d.id);
+      saveDrillUserState();
+      renderHome();
+      renderDrillTab();
+      showToast('🔖 已加入待重操清單');
+      if (drillSession.list.length > 1) {
+        drillSession.index = (drillSession.index + 1) % drillSession.list.length;
+        renderCurrentDrill();
+      } else {
+        renderCurrentDrill();
+      }
+    });
+    document.getElementById('btnDrillMarkMaster').addEventListener('click', () => {
+      if (!drillSession) return;
+      saveCurrentDrillDraftFromDOM();
+      const d = drillSession.list[drillSession.index];
+      const already = drillUserState.masteredIds.includes(d.id);
+      if (already) {
+        drillUserState.masteredIds = drillUserState.masteredIds.filter((x) => x !== d.id);
+        saveDrillUserState();
+        renderHome();
+        renderDrillTab();
+        renderCurrentDrill();
+        showToast('已取消掌握標記');
+        return;
+      }
+      drillUserState.masteredIds.push(d.id);
+      drillUserState.reviewIds = drillUserState.reviewIds.filter((x) => x !== d.id);
+      saveDrillUserState();
+      renderHome();
+      renderDrillTab();
+      showToast('✓ 已標記掌握！');
+      if (drillSession.list.length > 1) {
+        drillSession.index = (drillSession.index + 1) % drillSession.list.length;
+        renderCurrentDrill();
+      } else {
+        renderCurrentDrill();
       }
     });
 
@@ -1448,8 +1983,17 @@
 
     document.getElementById('btnExportCSV').addEventListener('click', exportCSV);
 
+    document.getElementById('btnExportDrills').addEventListener('click', () => {
+      downloadFile(
+        `dse-chist-drills-progress-${todayStr()}.json`,
+        JSON.stringify(drillUserState, null, 2),
+        'application/json;charset=utf-8'
+      );
+      showToast('已匯出操卷草稿與進度');
+    });
+
     document.getElementById('btnResetBank').addEventListener('click', () => {
-      if (confirm('確定要還原至預設題庫？（自訂匯入的題目會被清除，但打卡紀錄會保留）')) {
+      if (confirm('確定要還原至預設題庫？（自訂匯入的題目會被清除，但打卡及操卷紀錄會保留）')) {
         localStorage.removeItem(STORAGE_KEYS.CUSTOM_BANK);
         localStorage.removeItem(STORAGE_KEYS.REMOVED_IDS);
         loadQuestions();
@@ -1459,5 +2003,5 @@
     });
   }
 
-  document.addEventListener('DOMContentLoaded', init);
+  init();
 })();

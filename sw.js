@@ -1,10 +1,11 @@
-const CACHE_NAME = 'dse-chist-daily10-v6';
+const CACHE_NAME = 'dse-chist-daily10-v7';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './questions.js',
   './flashcards.js',
+  './exam_drill.js',
   './app.js',
   './manifest.json',
   './icon.svg'
