@@ -1450,6 +1450,125 @@ html, body {
   margin-top: 4px;
 }
 
+/* Priority Tiers & Hot Type Badges (v6) */
+.priority-card {
+  margin-bottom: 12px;
+}
+
+.priority-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.priority-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 10px 6px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  text-align: center;
+}
+
+.priority-btn:active {
+  transform: scale(0.97);
+}
+
+.priority-btn.p1 {
+  background: linear-gradient(180deg, #FFF5F2 0%, #FFEAE4 100%);
+  border-color: #E8A69A;
+}
+
+.priority-btn.p2 {
+  background: linear-gradient(180deg, #FFFBF0 0%, #FDF3D8 100%);
+  border-color: #E3C988;
+}
+
+.priority-btn.p3 {
+  background: linear-gradient(180deg, #F7F8FA 0%, #EEF0F4 100%);
+  border-color: #D2D7E0;
+}
+
+.p-stars {
+  font-size: 13px;
+  line-height: 1.1;
+}
+
+.p-name {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.p-sub {
+  font-size: 11px;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.bg-type {
+  background: #EDE9FE;
+  color: #5B21B6;
+}
+
+.tag-p1 {
+  background: #FEE2E2;
+  color: #991B1B;
+  border: 1px solid #FCA5A5;
+  font-weight: 800;
+}
+
+.tag-p2 {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FCD34D;
+  font-weight: 700;
+}
+
+.tag-p3 {
+  background: #F1F5F9;
+  color: #475569;
+  border: 1px solid #CBD5E1;
+  font-weight: 600;
+}
+
+.tag-hottype {
+  background: #EDE9FE;
+  color: #5B21B6;
+  border: 1px solid #C4B5FD;
+  font-weight: 700;
+}
+
+.chip-p1 {
+  border-color: #FCA5A5;
+  color: #991B1B;
+  background: #FEF2F2;
+}
+
+.chip-p1.active {
+  background: #B91C1C;
+  border-color: #B91C1C;
+  color: #fff;
+}
+
+.chip-hottype {
+  border-color: #C4B5FD;
+  color: #5B21B6;
+  background: #F5F3FF;
+}
+
+.chip-hottype.active {
+  background: #6D28D9;
+  border-color: #6D28D9;
+  color: #fff;
+}
+
 .hidden {
   display: none !important;
 }

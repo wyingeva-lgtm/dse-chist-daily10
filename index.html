@@ -42,7 +42,7 @@
             <span class="hero-count" id="dailyProgressText">0 / 10 題</span>
           </div>
           <h2 class="hero-title">每日十題打卡</h2>
-          <p class="hero-desc" id="dailyHeroDesc">涵蓋西周春秋、秦漢、隋唐、明清至晚清、民國、新中國全時期考點，每日 3 分鐘保持手感。</p>
+          <p class="hero-desc" id="dailyHeroDesc">完整涵蓋甲部（西周至明清）及乙部（晚清至新中國及對外關係）共 14 大時期考點，每日 3 分鐘保持手感。</p>
           <div class="progress-track hero-progress">
             <div class="progress-fill" id="dailyProgressBar" style="width: 0%"></div>
           </div>
@@ -73,22 +73,47 @@
           <div class="week-strip" id="weekStrip"></div>
         </div>
 
+        <!-- 2027 Revision Priority Tiers -->
+        <div class="card priority-card">
+          <div class="card-head">
+            <h3>應溫重要程度速練</h3>
+            <span class="muted-text">按梯隊重點突破</span>
+          </div>
+          <div class="priority-grid">
+            <button class="priority-btn p1" id="btnPriority1">
+              <span class="p-stars">⭐⭐⭐</span>
+              <span class="p-name">第一梯隊・必溫</span>
+              <span class="p-sub" id="p1Sub">0 題</span>
+            </button>
+            <button class="priority-btn p2" id="btnPriority2">
+              <span class="p-stars">⭐⭐</span>
+              <span class="p-name">第二梯隊・保險</span>
+              <span class="p-sub" id="p2Sub">0 題</span>
+            </button>
+            <button class="priority-btn p3" id="btnPriority3">
+              <span class="p-stars">⭐</span>
+              <span class="p-name">第三梯隊・冷卻</span>
+              <span class="p-sub" id="p3Sub">0 題</span>
+            </button>
+          </div>
+        </div>
+
         <!-- Quick Practice Shortcuts (2x2 Grid) -->
         <div class="quick-grid">
           <button class="quick-btn" id="btnQuickHot">
             <span class="quick-icon bg-hot">🔥</span>
-            <span class="quick-label">大熱必考特訓</span>
-            <span class="quick-sub" id="quickHotSub">0 題高頻考點</span>
+            <span class="quick-label">大熱課題特訓</span>
+            <span class="quick-sub" id="quickHotSub">0 題大熱課題</span>
+          </button>
+          <button class="quick-btn" id="btnQuickHotType">
+            <span class="quick-icon bg-type">🎯</span>
+            <span class="quick-label">大熱題型特訓</span>
+            <span class="quick-sub" id="quickHotTypeSub">0 題高頻題型</span>
           </button>
           <button class="quick-btn" id="btnQuickRapid">
             <span class="quick-icon bg-gold">⚡</span>
             <span class="quick-label">最少字快答</span>
             <span class="quick-sub" id="quickRapidSub">Point 名・史例速測</span>
-          </button>
-          <button class="quick-btn" id="btnQuickExamples">
-            <span class="quick-icon bg-blue">📊</span>
-            <span class="quick-label">史例數據快測</span>
-            <span class="quick-sub" id="quickExSub">史實・數據・人物</span>
           </button>
           <button class="quick-btn" id="btnQuickMistakes">
             <span class="quick-icon bg-red">📕</span>
@@ -128,9 +153,11 @@
       <section class="tab-panel" id="tab-flashcards" data-tab="flashcards">
         <div class="filter-bar" id="fcKindFilter">
           <button class="chip active" data-fckind="all">全部閃卡</button>
+          <button class="chip chip-p1" data-fckind="p1">⭐⭐⭐ 必溫</button>
+          <button class="chip chip-hot" data-fckind="hotTopic">🔥 大熱課題</button>
+          <button class="chip chip-hottype" data-fckind="hotType">🎯 大熱題型</button>
           <button class="chip" data-fckind="point">🏷️ Point 名</button>
           <button class="chip" data-fckind="example">📌 史例數據</button>
-          <button class="chip chip-hot" data-fckind="hot">🔥 只看大熱</button>
           <button class="chip" data-fckind="unmastered">📖 未背熟</button>
         </div>
 
@@ -193,9 +220,11 @@
       <section class="tab-panel" id="tab-topics" data-tab="topics">
         <div class="filter-bar" id="topicTypeFilter">
           <button class="chip active" data-qtype="all">全部題目</button>
-          <button class="chip chip-hot" data-qtype="hot">🔥 只看大熱</button>
+          <button class="chip chip-p1" data-qtype="p1">⭐⭐⭐ 必溫</button>
+          <button class="chip" data-qtype="p2">⭐⭐ 保險</button>
+          <button class="chip chip-hot" data-qtype="hotTopic">🔥 大熱課題</button>
+          <button class="chip chip-hottype" data-qtype="hotType">🎯 大熱題型</button>
           <button class="chip" data-qtype="quick">⚡ 最少字快答</button>
-          <button class="chip" data-qtype="examples">📊 史例數據</button>
           <button class="chip" data-qtype="mc">選擇題</button>
           <button class="chip" data-qtype="tf">是非題</button>
           <button class="chip" data-qtype="match">配對題</button>
@@ -408,7 +437,9 @@
 
         <div class="quiz-body" id="quizQuestionView">
           <div class="q-tags">
-            <span class="tag tag-hot hidden" id="qHotTag">🔥 大熱</span>
+            <span class="tag tag-p1 hidden" id="qPriorityTag">⭐⭐⭐ 必溫</span>
+            <span class="tag tag-hot hidden" id="qHotTopicTag">🔥 大熱課題</span>
+            <span class="tag tag-hottype hidden" id="qHotTypeTag">🎯 大熱題型</span>
             <span class="tag tag-era" id="qEraTag">古代史：秦漢</span>
             <span class="tag tag-topic" id="qTopicTag">秦始皇統治政策</span>
             <span class="tag tag-type" id="qTypeTag">選擇題</span>

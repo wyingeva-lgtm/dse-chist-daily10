@@ -98,9 +98,11 @@
     const masteredSet = new Set(progress.masteredFlashcardIds || []);
     let list = flashcards.filter((c) => {
       if (fcEraFilter !== 'all' && c.era !== fcEraFilter) return false;
+      if (fcKindFilter === 'p1') return (c.priority || 3) === 1;
+      if (fcKindFilter === 'hotTopic') return Boolean(c.isHotTopic || c.isHot);
+      if (fcKindFilter === 'hotType') return Boolean(c.isHotType);
       if (fcKindFilter === 'point') return c.kind === 'point';
       if (fcKindFilter === 'example') return c.kind === 'example';
-      if (fcKindFilter === 'hot') return Boolean(c.isHot);
       if (fcKindFilter === 'unmastered') return !masteredSet.has(c.id);
       return true;
     });
@@ -275,7 +277,7 @@
       dailyTag.textContent = '今日挑戰';
       dailyProgText.textContent = `0 / ${Math.min(10, questions.length)} 題`;
       dailyProgBar.style.width = '0%';
-      dailyHeroDesc.textContent = '涵蓋西周春秋、秦漢、隋唐、明清至晚清、民國、新中國核心考點與必背史例，3 分鐘輕鬆溫習。';
+      dailyHeroDesc.textContent = '完整涵蓋甲部（西周至明清）及乙部（晚清至新中國及對外關係）共 14 大時期核心考點與必背史例，3 分鐘輕鬆溫習。';
       btnStartDaily.textContent = '開始今日十題';
     }
 
@@ -301,17 +303,23 @@
     const totalDays = Object.values(progress.dailyHistory).filter((x) => x && x.done).length;
     document.getElementById('totalDaysLabel').textContent = `累計 ${totalDays} 天`;
 
-    // Quick mode counts
-    const hotCount = questions.filter((q) => q.isHot).length;
+    // Quick mode & priority counts
+    const p1Count = questions.filter((q) => (q.priority || 3) === 1).length;
+    const p2Count = questions.filter((q) => (q.priority || 3) === 2).length;
+    const p3Count = questions.filter((q) => (q.priority || 3) === 3).length;
+    const hotTopicCount = questions.filter((q) => q.isHotTopic || q.isHot).length;
+    const hotTypeCount = questions.filter((q) => q.isHotType).length;
     const rapidCount = questions.filter((q) => q.isQuick).length;
-    const exCount = questions.filter((q) => q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度').length;
     const mistakeCount = Object.keys(progress.mistakes).filter((id) =>
       questions.some((q) => q.id === id)
     ).length;
 
-    document.getElementById('quickHotSub').textContent = `${hotCount} 題高頻考點`;
+    document.getElementById('p1Sub').textContent = `${p1Count} 題`;
+    document.getElementById('p2Sub').textContent = `${p2Count} 題`;
+    document.getElementById('p3Sub').textContent = `${p3Count} 題`;
+    document.getElementById('quickHotSub').textContent = `${hotTopicCount} 題大熱課題`;
+    document.getElementById('quickHotTypeSub').textContent = `${hotTypeCount} 題高頻題型`;
     document.getElementById('quickRapidSub').textContent = `${rapidCount} 題 Point名・史例`;
-    document.getElementById('quickExSub').textContent = `${exCount} 題史實・數據・人物`;
     document.getElementById('quickMistakeSub').textContent = `${mistakeCount} 題待重溫`;
 
     const fcMastered = (progress.masteredFlashcardIds || []).filter((id) =>
@@ -387,8 +395,14 @@
     document.getElementById('fcCounter').textContent = `第 ${fcIndex + 1} / ${fcDeck.length} 張${isMastered ? ' · ✓ 已背熟' : ''}`;
 
     const kindLabel = c.kind === 'point' ? '🏷️ Point 名' : '📌 史例數據';
+    const isHotTopic = Boolean(c.isHotTopic || c.isHot);
+    const hotTypeHtml = c.isHotType && c.examType
+      ? `<span class="tag tag-hottype">🎯 ${escapeHtml(c.examType)}</span>`
+      : (c.examType ? `<span class="tag tag-cat">${escapeHtml(c.examType)}</span>` : '');
     document.getElementById('fcFrontTags').innerHTML = `
-      ${c.isHot ? '<span class="tag tag-hot">🔥 大熱</span>' : ''}
+      ${priorityBadgeHtml(c.priority || 3)}
+      ${isHotTopic ? '<span class="tag tag-hot">🔥 大熱課題</span>' : ''}
+      ${hotTypeHtml}
       <span class="tag tag-cat">${kindLabel}</span>
       <span class="tag tag-era">${escapeHtml(c.topic)}</span>
     `;
@@ -416,11 +430,11 @@
     const container = document.getElementById('topicsContainer');
     const filtered = questions.filter((q) => {
       if (currentTopicFilter === 'all') return true;
-      if (currentTopicFilter === 'hot') return Boolean(q.isHot);
+      if (currentTopicFilter === 'p1') return (q.priority || 3) === 1;
+      if (currentTopicFilter === 'p2') return (q.priority || 3) === 2;
+      if (currentTopicFilter === 'hotTopic') return Boolean(q.isHotTopic || q.isHot);
+      if (currentTopicFilter === 'hotType') return Boolean(q.isHotType);
       if (currentTopicFilter === 'quick') return Boolean(q.isQuick);
-      if (currentTopicFilter === 'examples') {
-        return q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度';
-      }
       return q.type === currentTopicFilter;
     });
 
@@ -445,9 +459,10 @@
       const group = document.createElement('div');
       group.className = 'era-group';
 
+      const eraP1Count = eraQuestions.filter((q) => (q.priority || 3) === 1).length;
       const heading = document.createElement('div');
       heading.className = 'era-heading';
-      heading.innerHTML = `<h2>${escapeHtml(eraName)}</h2>`;
+      heading.innerHTML = `<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;"><h2>${escapeHtml(eraName)}</h2>${eraP1Count > 0 ? '<span class="tag tag-p1">⭐⭐⭐ 含必溫</span>' : ''}</div>`;
       const eraBtn = document.createElement('button');
       eraBtn.className = 'era-btn';
       eraBtn.textContent = `隨機練 ${Math.min(10, eraQuestions.length)} 題`;
@@ -460,7 +475,9 @@
       topicMap.forEach((qs, topicName) => {
         const mastered = qs.filter((q) => masteredSet.has(q.id)).length;
         const pct = Math.round((mastered / qs.length) * 100);
-        const hotCount = qs.filter((q) => q.isHot).length;
+        const topicPriority = Math.min(...qs.map((q) => q.priority || 3));
+        const hotTopicCount = qs.filter((q) => q.isHotTopic || q.isHot).length;
+        const hotTypeCount = qs.filter((q) => q.isHotType).length;
         const years = collectSortedYears(qs);
         const yearsHtml = years.length > 0
           ? `<div class="topic-years">📅 DSE 考年：${years.slice(0, 8).map(escapeHtml).join(' · ')}${years.length > 8 ? ' 等' : ''}</div>`
@@ -473,7 +490,9 @@
             <div>
               <div class="topic-title-row">
                 <span class="topic-name">${escapeHtml(topicName)}</span>
-                ${hotCount > 0 ? `<span class="tag tag-hot">🔥 大熱 ${hotCount} 題</span>` : ''}
+                ${priorityBadgeHtml(topicPriority)}
+                ${hotTopicCount > 0 ? '<span class="tag tag-hot">🔥 大熱課題</span>' : ''}
+                ${hotTypeCount > 0 ? `<span class="tag tag-hottype">🎯 大熱題型 ${hotTypeCount}</span>` : ''}
               </div>
               <div class="topic-meta">共 ${qs.length} 題 · 已掌握 ${mastered}/${qs.length}（${pct}%）</div>
               ${yearsHtml}
@@ -658,16 +677,30 @@
     document.getElementById('quizCounter').textContent = `${num} / ${total}`;
     document.getElementById('quizProgressBar').style.width = `${(num / total) * 100}%`;
 
-    const hotTag = document.getElementById('qHotTag');
-    hotTag.classList.toggle('hidden', !q.isHot);
+    const p = q.priority || 3;
+    const pTag = document.getElementById('qPriorityTag');
+    pTag.className = `tag tag-p${p}`;
+    pTag.textContent = priorityLabel(p);
+
+    const hotTopicTag = document.getElementById('qHotTopicTag');
+    hotTopicTag.classList.toggle('hidden', !(q.isHotTopic || q.isHot));
+
+    const hotTypeTag = document.getElementById('qHotTypeTag');
+    if (q.isHotType && q.examType) {
+      hotTypeTag.textContent = `🎯 大熱題型・${q.examType}`;
+      hotTypeTag.classList.remove('hidden');
+    } else {
+      hotTypeTag.classList.add('hidden');
+    }
 
     document.getElementById('qEraTag').textContent = q.era;
     document.getElementById('qTopicTag').textContent = q.topic;
     document.getElementById('qTypeTag').textContent = typeLabel(q.type);
 
     const catTag = document.getElementById('qCatTag');
-    if (q.category) {
-      catTag.textContent = q.category;
+    const secondaryCat = !q.isHotType && q.examType ? q.examType : q.category;
+    if (secondaryCat) {
+      catTag.textContent = secondaryCat;
       catTag.classList.remove('hidden');
     } else {
       catTag.classList.add('hidden');
@@ -1133,6 +1166,15 @@
   }
 
   // ---------- Helpers ----------
+  function priorityLabel(p) {
+    return p === 1 ? '⭐⭐⭐ 必溫' : p === 2 ? '⭐⭐ 保險' : '⭐ 冷卻';
+  }
+
+  function priorityBadgeHtml(p) {
+    const cls = p === 1 ? 'tag-p1' : p === 2 ? 'tag-p2' : 'tag-p3';
+    return `<span class="tag ${cls}">${priorityLabel(p)}</span>`;
+  }
+
   function typeLabel(t) {
     return t === 'mc' ? '選擇題' : t === 'tf' ? '是非題' : '配對題';
   }
@@ -1192,9 +1234,25 @@
     document.getElementById('btnStartRandom').addEventListener('click', () => {
       startQuiz(shuffle(questions).slice(0, 10), '隨機十題挑戰', false);
     });
+    document.getElementById('btnPriority1').addEventListener('click', () => {
+      const list = questions.filter((q) => (q.priority || 3) === 1);
+      startQuiz(shuffle(list).slice(0, 10), '⭐⭐⭐ 第一梯隊・必溫特訓', false);
+    });
+    document.getElementById('btnPriority2').addEventListener('click', () => {
+      const list = questions.filter((q) => (q.priority || 3) === 2);
+      startQuiz(shuffle(list).slice(0, 10), '⭐⭐ 第二梯隊・保險特訓', false);
+    });
+    document.getElementById('btnPriority3').addEventListener('click', () => {
+      const list = questions.filter((q) => (q.priority || 3) === 3);
+      startQuiz(shuffle(list).slice(0, 10), '⭐ 第三梯隊・冷卻速溫', false);
+    });
     document.getElementById('btnQuickHot').addEventListener('click', () => {
-      const hotList = questions.filter((q) => q.isHot);
-      startQuiz(shuffle(hotList).slice(0, 10), '🔥 大熱必考特訓', false);
+      const hotList = questions.filter((q) => q.isHotTopic || q.isHot);
+      startQuiz(shuffle(hotList).slice(0, 10), '🔥 大熱課題特訓', false);
+    });
+    document.getElementById('btnQuickHotType').addEventListener('click', () => {
+      const list = questions.filter((q) => q.isHotType);
+      startQuiz(shuffle(list).slice(0, 10), '🎯 大熱題型特訓', false);
     });
     document.getElementById('btnQuickRapid').addEventListener('click', () => {
       const rapidList = questions.filter((q) => q.isQuick);
@@ -1202,10 +1260,6 @@
     });
     document.getElementById('btnGoFlashcards').addEventListener('click', () => {
       document.querySelector('.nav-item[data-target="flashcards"]')?.click();
-    });
-    document.getElementById('btnQuickExamples').addEventListener('click', () => {
-      const exList = questions.filter((q) => q.category === '史實例子' || q.category === '關鍵數據' || q.category === '人物制度');
-      startQuiz(shuffle(exList).slice(0, 10), '📊 史例與數據快測', false);
     });
     document.getElementById('btnQuickMistakes').addEventListener('click', () => {
       const mList = questions.filter((q) => progress.mistakes[q.id]);

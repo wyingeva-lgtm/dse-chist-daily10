@@ -1,4 +1,4 @@
-// HKDSE 中國歷史每日十題內建題庫（8 大時期，共 370 題）
+// HKDSE 中國歷史每日十題內建題庫（14 大時期，共 516 題，含應溫重要程度、大熱課題及大熱題型標記）
 window.BUILTIN_QUESTIONS = [
   {
     "id": "zh-01",
@@ -6,7 +6,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -22,7 +22,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "周室僅藉「牧野之戰」取勝滅商，而商朝統治歷時六百多年，商人勢力集中於黃河中下游，殘餘反抗勢力強大；反觀周室初期勢力僅限於西面、黃河中游及渭水流域，直轄土地只有鎬京附近，姬姓族人僅約六萬人，勢力不足以令殷民臣服。",
-    "keyPoint": "商治600餘年 vs 周姬姓約6萬人，實力薄弱須分封屏藩"
+    "keyPoint": "商治600餘年 vs 周姬姓約6萬人，實力薄弱須分封屏藩",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "zh-02",
@@ -30,7 +34,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -45,7 +49,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "第一次分封時，周武王採取懷柔手段，封商紂王之子武庚於故都安陽（殷地）管治殷民，以示不絕商祀；同時採取高壓手段，在殷地附近分封「三監」（叔鮮於管、叔度於蔡、叔處於霍）上下監視殷民。其餘選項均屬第二次分封的安排。",
-    "keyPoint": "第一次分封治殷：武庚封殷（懷柔）＋管蔡霍三監（高壓）"
+    "keyPoint": "第一次分封治殷：武庚封殷（懷柔）＋管蔡霍三監（高壓）",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "zh-03",
@@ -53,7 +61,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -69,7 +77,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "周公在第二次分封採「分批處理、分而治之」策略：把未參與叛亂的殷商「良民」遷到商丘，封微子啟於宋（旁封曹、紀等姬姓國監視）；把曾叛變的「頑民」遷至東都洛邑瀍水以東，由八師嚴密監視並置九鼎震懾；又把舊殷地封予康叔建立衛國，成功分散殷民勢力。",
-    "keyPoint": "第二次分封「分而治之」：宋（良民）、洛邑八師（頑民）、衛（舊殷地）"
+    "keyPoint": "第二次分封「分而治之」：宋（良民）、洛邑八師（頑民）、衛（舊殷地）",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-04",
@@ -77,7 +89,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -92,7 +104,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "第一次分封古聖王後裔的正確配對為：神農氏之後封於焦、黃帝之後封於祝、堯帝之後封於薊、舜帝之後封於陳、禹帝之後封於杞。因此「舜帝之後封於杞」配對錯誤。",
-    "keyPoint": "古聖王後裔：神農焦、黃帝祝、堯薊、舜陳、禹杞"
+    "keyPoint": "古聖王後裔：神農焦、黃帝祝、堯薊、舜陳、禹杞",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-05",
@@ -100,7 +116,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -116,7 +132,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "鎬京偏西不便控制東方諸侯，周公遂營建東都洛邑（瀍水以西為都城）。政治上，洛邑位處天下之中，置九鼎並定期會盟諸侯；經濟上，有伊、洛、瀍、澗四水，資源豐富利農耕；軍事上，有黃河天險易守難攻，加上八師駐守，可防外敵及震懾殷民與東方部族。",
-    "keyPoint": "東都洛邑：政治（九鼎會盟）、經濟（伊洛瀍澗）、軍事（黃河天險＋八師）"
+    "keyPoint": "東都洛邑：政治（九鼎會盟）、經濟（伊洛瀍澗）、軍事（黃河天險＋八師）",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-06",
@@ -124,7 +144,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2016"
     ],
@@ -137,7 +157,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "西周封建制度按等級分配資源：天子享王畿1000里、6卿、6軍；公、侯享100里、3卿（全由天子任免）、3軍；伯享70里、3卿（2卿由天子任免）、2軍；子、男享50里、2卿（1卿由天子任免）、1軍（不足50里為「附庸」，每軍12500人）。天子資源遠超諸侯，地位定於一尊。",
-    "keyPoint": "天子1000里/6卿/6軍 vs 公侯100里/3卿/3軍（每軍12500人）"
+    "keyPoint": "天子1000里/6卿/6軍 vs 公侯100里/3卿/3軍（每軍12500人）",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "zh-07",
@@ -145,7 +169,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2016"
     ],
@@ -158,7 +182,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "宗法制度訂明「傳嫡不傳庶」，大宗永遠是小宗的領袖：天子為諸侯大宗，諸侯（對天子為小宗）為卿大夫大宗，卿大夫為士大宗，士之嫡長子繼承士位，庶子不再獲封成為平民。此制免除繼承紛爭，並兼重「親親」與「尊尊」精神。",
-    "keyPoint": "宗法傳嫡不傳庶，士之庶子為平民，兼重親親與尊尊"
+    "keyPoint": "宗法傳嫡不傳庶，士之庶子為平民，兼重親親與尊尊",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-08",
@@ -179,7 +207,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "西周禮樂按貴族等級區分：天子為9鼎、4列、8佾舞、駕崩；諸侯為7鼎、3列、6佾舞、薨；卿大夫為5鼎、2列、4佾舞、卒；士為1或3鼎、1列、2佾舞、不祿；平民逝世稱去世。此外宴客用樂亦有別，天子奏《肆夏》，諸侯奏《鹿鳴》。",
-    "keyPoint": "諸侯禮樂：7鼎、3列、6佾舞、薨、宴客《鹿鳴》"
+    "keyPoint": "諸侯禮樂：7鼎、3列、6佾舞、薨、宴客《鹿鳴》",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "zh-09",
@@ -187,7 +219,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2016"
     ],
@@ -200,7 +232,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "井田制把土地按「井」字分為9份（每份100畝），中間1塊「王田」屬公田，由平民合力耕作並將收穫交給貴族；其餘8塊屬私田分予平民自行耕作。平民男子20歲獲授田，但「普天之下，莫非王土」，土地歸天子所有不得轉賣，既發揮「為民制產」作用，又防止平民擁有資產而改變階級。",
-    "keyPoint": "井田制：1公8私（各100畝）、20歲授田、不得轉賣、為民制產"
+    "keyPoint": "井田制：1公8私（各100畝）、20歲授田、不得轉賣、為民制產",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-10",
@@ -221,7 +257,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "兩次分封把原本各自為政的部落納入周室管治範圍，並在夷戎聚居地區建立軍事據點（如晉、燕等國），使各族在血緣與日常生活文化上逐漸共處融和（如犬戎與晉交流、山戎與燕融和），各族界線漸消，豐富了華夏文化內涵。",
-    "keyPoint": "兩次分封促進血緣與文化融和：犬戎與晉交流、山戎與燕融和"
+    "keyPoint": "兩次分封促進血緣與文化融和：犬戎與晉交流、山戎與燕融和",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-11",
@@ -229,7 +269,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "封建秩序崩壞背景",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2020",
       "2014",
@@ -244,7 +284,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "平王東遷後，犬戎大肆佔據鎬京以西領土，周室直轄領土與軍力大減：王畿由西周1000里跌至春秋初期600里、晚期僅餘200里；軍隊亦由6軍減至3軍。周室自身難保，無力保衛中原諸侯（如鄭、衛、宋等國60年間與犬戎交戰30次）。",
-    "keyPoint": "王畿1000→600→200里，軍隊6軍→3軍，周室無力保衛諸侯"
+    "keyPoint": "王畿1000→600→200里，軍隊6軍→3軍，周室無力保衛諸侯",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-12",
@@ -252,7 +296,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -270,7 +314,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "春秋時期周天子王命雖不行（如桓王伐鄭中箭、頃王向魯求葬費），但仍具名義號召力：霸主仍打「尊王攘夷」旗號（齊桓公斥楚不納貢）、晉文公踐土會盟邀周天子列席、三家分晉仍須周天子承認其諸侯地位，且除楚、吳、越外大多數諸侯未敢稱王。",
-    "keyPoint": "春秋天子王命不行但仍為名義共主：尊王攘夷、踐土邀天子、冊立諸侯"
+    "keyPoint": "春秋天子王命不行但仍為名義共主：尊王攘夷、踐土邀天子、冊立諸侯",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "zh-13",
@@ -278,7 +326,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -294,7 +342,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "春秋諸侯攻伐只為爭霸，規模較小，由「士」主導、平民不講武，戰事多維持數天且講究「禮戰」形式；戰國以統一全國為目標，各國實行「編戶齊民」消除國野之別，並改行「軍功賜爵」，令平民成為戰爭主力，長年武力殺戮，如秦趙大戰死傷高達45萬人。",
-    "keyPoint": "春秋「士主導、數天、禮戰」vs 戰國「編戶齊民、長年、殺戮（秦趙死傷45萬）」"
+    "keyPoint": "春秋「士主導、數天、禮戰」vs 戰國「編戶齊民、長年、殺戮（秦趙死傷45萬）」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "zh-14",
@@ -302,7 +354,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -319,7 +371,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "齊桓公於葵丘會盟，斥楚不進貢，救被山戎入侵的燕、邢並平宋內亂；晉文公抑制楚國、救宋敗楚、踐土會盟並平定周室王子帶之亂。宋襄公對楚講仁義致敗，秦穆公改革稱霸西面吞併20多戎狄，楚莊王滅42國並問九鼎之重。",
-    "keyPoint": "齊桓葵丘救燕邢、晉文踐土平王帶、楚莊問鼎、秦穆霸西戎"
+    "keyPoint": "齊桓葵丘救燕邢、晉文踐土平王帶、楚莊問鼎、秦穆霸西戎",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "zh-15",
@@ -327,7 +383,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2016",
@@ -343,7 +399,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "戰國時期各國廢除世卿世祿制，擴大郡縣制：郡設郡守、縣設縣令，縣下設縣丞掌民政、縣尉掌軍事，官位不得世襲並由君主任免，且行「上計制度」定期匯報治績。中央則文武分職，文官之首為「相」、武官之首為「將」，另設「尉」掌軍事、「御史」掌監察。",
-    "keyPoint": "地方：郡守縣令、丞民尉軍、上計制；中央：文相武將、尉軍御史監察"
+    "keyPoint": "地方：郡守縣令、丞民尉軍、上計制；中央：文相武將、尉軍御史監察",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "zh-16",
@@ -351,7 +411,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2016",
@@ -366,7 +426,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "衛諸侯墓現9鼎、魯季孫氏八佾舞於庭、晉諸侯以《肆夏》待魯官員，均屬春秋諸侯及卿大夫「越禮」「僭禮」之例；而宋襄公待楚軍渡河列陣才進攻，反而是春秋時期雖越禮但「並非無禮」、戰爭仍講求「禮戰」的例證。",
-    "keyPoint": "春秋越禮：衛墓9鼎、季孫氏8佾舞、晉奏《肆夏》；宋襄公屬「禮戰」例"
+    "keyPoint": "春秋越禮：衛墓9鼎、季孫氏8佾舞、晉奏《肆夏》；宋襄公屬「禮戰」例",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-17",
@@ -374,7 +438,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2020",
@@ -391,7 +455,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "春秋時因井田制只收公田農獲限制諸侯收入，加上戰火破壞田地，諸侯遂廢井田鼓勵開墾私有土地，如魯國「初稅畝」按土地肥瘠徵稅；至戰國時期，秦國商鞅變法更明文承認百姓私有土地並可自由買賣，按畝徵稅，又主張「耕戰」，令土地私有化更為盛行。",
-    "keyPoint": "春秋魯「初稅畝」→ 戰國商鞅明文土地私有自由買賣＋「耕戰」"
+    "keyPoint": "春秋魯「初稅畝」→ 戰國商鞅明文土地私有自由買賣＋「耕戰」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "zh-18",
@@ -399,7 +467,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2020",
@@ -416,7 +484,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "戰國時期貴族對工商業的壟斷消失，大型市場「市」出現，各國大舉徵收「市稅」「廛稅」；城市規模遠超春秋（千邑），「萬家之縣」隨處可見，不少城市戶數逾5萬，如齊臨淄、趙邯鄲、秦咸陽，《戰國策》載臨淄「甚富而實」「揮汗成雨」；富商更染指政治，如呂不韋為秦相、烏氏倮被視為秦大臣。",
-    "keyPoint": "戰國「市」與「市稅」「廛稅」、萬家之縣逾5萬戶（臨淄揮汗成雨）、富商拜相"
+    "keyPoint": "戰國「市」與「市稅」「廛稅」、萬家之縣逾5萬戶（臨淄揮汗成雨）、富商拜相",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-19",
@@ -424,7 +496,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -433,7 +505,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "西周第一次分封時，周武王分封同姓宗親、異姓功臣姜尚及古聖王後裔，已成功徹底瓦解殷商殘餘勢力並懾服東方小國。",
     "answer": false,
     "explanation": "第一次分封成效失敗。周武王死後年幼的成王繼位，周公旦攝政，引發管叔、蔡叔不滿並散布謠言，聯同武庚及東部50多個小國（如奄、蒲姑、九夷）發動歷時3年的「三監之亂」，反映第一次分封未能屏藩周室，亦不足以懾服殷民與東方小國。",
-    "keyPoint": "第一次分封失敗→三監之亂（歷時3年、東夷50餘小國參與）"
+    "keyPoint": "第一次分封失敗→三監之亂（歷時3年、東夷50餘小國參與）",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-20",
@@ -448,7 +524,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "西周封建制度下，諸侯把封地分予卿大夫稱作「采邑」，可以世襲；卿大夫把土地分予士稱作「食田」，不可世襲。",
     "answer": true,
     "explanation": "正確。天子分封土地予諸侯後，諸侯再把封地分予卿大夫稱「采邑」，可世襲（世卿世祿）；卿大夫亦把土地分予士稱「食田」，不可世襲。",
-    "keyPoint": "卿大夫「采邑」可世襲；士「食田」不可世襲"
+    "keyPoint": "卿大夫「采邑」可世襲；士「食田」不可世襲",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-21",
@@ -456,7 +536,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "封建秩序崩壞背景",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2020",
       "2014",
@@ -465,7 +545,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "周幽王寵愛褒姒，廢掉申后及嫡長子宜臼而改立伯服為太子，反映周天子本人首先破壞了宗法制度的「傳嫡不傳庶」規矩。",
     "answer": true,
     "explanation": "正確。周幽王廢嫡立庶直接破壞宗法「傳嫡不傳庶」原則；隨後申侯不滿而聯合犬戎於驪山殺周幽王並擁立周平王，平王有弒父之嫌，令宗法「親親尊尊」精神蕩然無存，並衝擊天子至高無上的地位。",
-    "keyPoint": "周幽王廢嫡立庶→首先破壞宗法；平王弒父之嫌→親親尊尊蕩然無存"
+    "keyPoint": "周幽王廢嫡立庶→首先破壞宗法；平王弒父之嫌→親親尊尊蕩然無存",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "zh-22",
@@ -473,7 +557,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -483,7 +567,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "春秋時期晉、秦、楚等國已開始設置郡縣，意味當時各國已全面廢除世卿世祿制並普及中央集權的郡縣制。",
     "answer": false,
     "explanation": "錯誤。雖然春秋時期晉、秦、楚等國已於新得土地設置郡縣，但當時各國當權者仍以諸侯、卿大夫、士等貴族為主，屬「貴族政治」，官位多仍世襲，郡縣制只屬雛形尚未普及；直至戰國時期郡縣制與中央集權制才真正普及。",
-    "keyPoint": "春秋郡縣制只屬雛形（仍為貴族政治）；戰國方普及中央集權"
+    "keyPoint": "春秋郡縣制只屬雛形（仍為貴族政治）；戰國方普及中央集權",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "zh-23",
@@ -501,7 +589,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "戰國「百家爭鳴」的九流十家中以儒、道、墨、法影響最廣，其中法家因主張富國強兵、行霸政，最受當時國君接納。",
     "answer": true,
     "explanation": "正確。法家講求刑法、賞罰分明、富國強兵與「法、術、勢」，最切合戰國君主統一天下的需要，因而最受重用，如秦孝公重用商鞅、韓昭侯重用申不害。",
-    "keyPoint": "戰國最受重用學派：法家（秦孝公用商鞅、韓昭侯用申不害）"
+    "keyPoint": "戰國最受重用學派：法家（秦孝公用商鞅、韓昭侯用申不害）",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "zh-24",
@@ -519,7 +611,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "戰國時期秦國實行「軍功賜爵」，共分為十級爵位，旨在限制平民參與戰事以維護「士」階級的軍事專利。",
     "answer": false,
     "explanation": "錯誤。為擴大兵源，戰國各國不再以「士」為主要兵力，改行「軍功賜爵」鼓勵平民參戰。秦國「軍功賜爵」共分20級爵位，「殺敵首一級、賞爵一級」，使人民「勇於公戰、怯於私鬥」，平民（如甘茂）可憑軍功獲爵上流。",
-    "keyPoint": "秦國軍功賜爵共20級，「殺敵首一級、賞爵一級」，促平民上流"
+    "keyPoint": "秦國軍功賜爵共20級，「殺敵首一級、賞爵一級」，促平民上流",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "zh-25",
@@ -527,7 +623,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -554,7 +650,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "第二次分封中，周公封微子啟於宋安撫良民，封康叔於衛監視舊殷地頑民，封唐叔於晉屏藩周室並佔領戎狄聚居地，封伯禽於魯（代奄）及呂伋於齊（代蒲姑）以把勢力東移、鎮撫徐戎與淮夷。",
-    "keyPoint": "第二次分封四大名封：微子啟宋、康叔衛、唐叔晉、呂伋齊"
+    "keyPoint": "第二次分封四大名封：微子啟宋、康叔衛、唐叔晉、呂伋齊",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-26",
@@ -562,7 +662,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周封建與輔行制度",
     "type": "match",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2016"
     ],
@@ -586,7 +686,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "西周以封建制度為核心（資源懸殊、權責分明），配以宗法（血緣繼承、親親尊尊）、禮樂（教化、防僭禮越禮）及井田（貴族糧食、平民為民制產、不得轉賣）三大輔行制度，相輔相成鞏固統治。",
-    "keyPoint": "封建（權責資源）＋宗法（血緣）＋禮樂（教化）＋井田（經濟）"
+    "keyPoint": "封建（權責資源）＋宗法（血緣）＋禮樂（教化）＋井田（經濟）",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-27",
@@ -594,7 +698,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2022",
@@ -622,7 +726,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "春秋政治四大變動均有代表性史例：周室衰落（鄭莊公不朝、桓王中箭）；兼併不斷（春秋初百餘國減至十餘國，楚滅42、齊滅30、秦滅20、晉滅17）；國內篡弒（平均3-4年一次，中行偃刺厲公、衛甯殖逐獻公、魯三桓專政）；霸政興起（齊桓葵丘、晉文踐土）。",
-    "keyPoint": "春秋政治史例：桓王中箭、楚滅42國、魯三桓/中行偃、葵丘/踐土會盟"
+    "keyPoint": "春秋政治史例：桓王中箭、楚滅42國、魯三桓/中行偃、葵丘/踐土會盟",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-28",
@@ -630,7 +738,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2016",
@@ -657,7 +765,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "戰國各國為統一天下紛紛變法圖強：魏國李悝編《法經》、主張平民入仕；韓國申不害變法；楚國吳起打擊貴族、迫無功貴族遷荒地；秦國商鞅設大量肉刑、推行耕戰與20級軍功賜爵。",
-    "keyPoint": "戰國四大變法：魏李悝、韓申不害、楚吳起、秦商鞅"
+    "keyPoint": "戰國四大變法：魏李悝、韓申不害、楚吳起、秦商鞅",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "zh-29",
@@ -665,7 +777,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2020",
@@ -692,7 +804,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "九流十家中以儒、道、墨、法影響最廣：儒家主張仁政復禮；道家主張無為而治；墨家主張兼愛非攻節用；法家主張刑法賞罰與法、術、勢，最切合戰國君主富國強兵的需要。",
-    "keyPoint": "百家四大派：儒仁政復禮、道無為、墨兼愛非攻、法刑法富國強兵"
+    "keyPoint": "百家四大派：儒仁政復禮、道無為、墨兼愛非攻、法刑法富國強兵",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "zh-30",
@@ -700,7 +816,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2022",
       "2020",
@@ -728,7 +844,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "戰國階級劇烈變動，平民可循四大途徑上流：學成游說（蘇秦、張儀、吳起）、充當食客（齊稷下學宮、戰國四公子、呂不韋食客編《呂氏春秋》、信陵君食客編《魏公子兵法》）、建立軍功（甘茂、秦20級軍功爵）及經商致富（呂不韋、烏氏倮）。",
-    "keyPoint": "戰國平民上流四途徑：學成游說、門下食客、軍功賜爵、富商拜相"
+    "keyPoint": "戰國平民上流四途徑：學成游說、門下食客、軍功賜爵、富商拜相",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-q01",
@@ -736,7 +856,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -752,7 +872,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "第一次分封周武王封商紂王之子武庚於殷；微子啟（宋）、康叔（衛）、伯禽（魯）皆屬第二次分封。",
-    "keyPoint": "第一次分封封武庚於殷"
+    "keyPoint": "第一次分封封武庚於殷",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "zh-q02",
@@ -760,7 +884,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -777,7 +901,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "周公將殷商頑民遷至東都洛邑瀍水以東，派「八師」軍隊嚴密監視，並放置九鼎震懾。",
-    "keyPoint": "東都洛邑駐守「八師」並置九鼎"
+    "keyPoint": "東都洛邑駐守「八師」並置九鼎",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-q03",
@@ -799,7 +927,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "西周祭祀用鼎數按階級區分：天子9鼎、諸侯7鼎、卿大夫5鼎、士1或3鼎。",
-    "keyPoint": "祭祀鼎數：天子9、諸侯7、卿大夫5、士1或3"
+    "keyPoint": "祭祀鼎數：天子9、諸侯7、卿大夫5、士1或3",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-q04",
@@ -807,7 +939,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2022",
@@ -823,7 +955,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "韓、趙、魏「三家分晉」（周威烈王承認）及卿大夫田氏廢齊康公「田氏代齊」（周安王承認），標誌進入戰國時代。",
-    "keyPoint": "戰國開端標誌：三家分晉、田氏代齊"
+    "keyPoint": "戰國開端標誌：三家分晉、田氏代齊",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "zh-q05",
@@ -831,7 +967,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2022",
@@ -847,7 +983,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "春秋時期井田制敗壞，魯國率先實施「初稅畝」，按土地肥瘠徵收賦稅，加速土地私有化。",
-    "keyPoint": "魯國「初稅畝」按土地肥瘠徵稅"
+    "keyPoint": "魯國「初稅畝」按土地肥瘠徵稅",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "zh-q06",
@@ -855,7 +995,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2022",
@@ -872,7 +1012,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "戰國時期齊國設立「稷下學宮」，招攬百家名士出謀獻策，體現當時養士成風與百家爭鳴。",
-    "keyPoint": "齊國設稷下學宮招攬名士"
+    "keyPoint": "齊國設稷下學宮招攬名士",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "zh-q07",
@@ -880,7 +1024,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "西周兩次分封",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -908,7 +1052,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "微子啟封宋安撫良民，康叔封衛監視頑民，唐叔封晉屏藩東北要道，呂伋封齊取代蒲姑鎮撫徐戎淮夷。",
-    "keyPoint": "第二次分封四大封國速記：宋、衛、晉、齊"
+    "keyPoint": "第二次分封四大封國速記：宋、衛、晉、齊",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-q08",
@@ -941,7 +1089,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "西周禮樂按貴族等級由尊至卑遞減，藉此強化階級觀念，不得僭禮越禮。",
-    "keyPoint": "鼎數9/7/5/1或3；佾舞8/6/4/2；凶禮駕崩/薨/卒/不祿"
+    "keyPoint": "鼎數9/7/5/1或3；佾舞8/6/4/2；凶禮駕崩/薨/卒/不祿",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-q09",
@@ -949,7 +1101,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國政治變動",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -978,7 +1130,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "將答題重點與最具代表性的史實或數據配對，有助考場快速作答。",
-    "keyPoint": "政治變動核心史例速配"
+    "keyPoint": "政治變動核心史例速配",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "zh-q10",
@@ -986,7 +1142,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "春秋戰國社會變動",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2022",
@@ -1014,7 +1170,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "春秋戰國社會變動涵蓋禮樂、學術、城市與階級流動，熟記對應史例可大幅提升答題說服力。",
-    "keyPoint": "社會變動核心史例速配"
+    "keyPoint": "社會變動核心史例速配",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-01",
@@ -1038,7 +1198,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "戰國歷時近 200 年，秦滅六國過程殘酷，如秦趙長平之戰死傷 45 萬人，令六國遺民對故國歸屬感極強並伺機復國，故秦始皇以法家嚴刑峻法集權與統一思想。A 錯在國尉尉繚評始皇「缺少仁愛之心」，王翦評其「粗暴而不信人」；C 錯在秦孝公起用的是商鞅而非韓非；D 錯在《史記》該引文乃評價商鞅變法行之十年的成效。",
-    "keyPoint": "以法治國原因：六國遺民威脅與法家傳統"
+    "keyPoint": "以法治國原因：六國遺民威脅與法家傳統",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "qh-02",
@@ -1062,7 +1226,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "全國設三十六郡及推行「三公九卿制」乃秦始皇統一天下後的中央與地方政制措施。商鞅變法在地方推行的是縣制，並同時廢世卿世祿、行二十級軍功賜爵、什伍連坐、一夫一妻小家庭及廢井田開阡陌等。",
-    "keyPoint": "商鞅變法內容與秦始皇政制之別"
+    "keyPoint": "商鞅變法內容與秦始皇政制之別",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-03",
@@ -1070,7 +1238,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1088,7 +1256,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "秦代廢除「世卿世祿制」，官員由皇帝任免、每年考課。三公之中，丞相為三公之首掌政務、太尉掌軍事、御史大夫為丞相副手兼掌監察，三公互不統屬、互相牽制以確保皇權不墜；九卿則直轄於丞相，管理皇室與朝廷事務。",
-    "keyPoint": "中央政制：三公九卿制分權牽制"
+    "keyPoint": "中央政制：三公九卿制分權牽制",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-04",
@@ -1096,7 +1268,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1114,7 +1286,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "秦始皇依李斯建議廢封建、行郡縣，全國初設 36 郡，郡下設縣，並以「上計制度」定期匯報地方狀況；基層設鄉、亭、里（1 鄉管 10 亭、1 亭管 10 里、1 里管 100 家），並以 5 家為「伍」、10 家為「什」，發揮由上而下及互相監察之效。",
-    "keyPoint": "地方政制：郡縣制與鄉亭里什伍編制"
+    "keyPoint": "地方政制：郡縣制與鄉亭里什伍編制",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-05",
@@ -1122,7 +1298,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1140,7 +1316,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "「赭衣」指囚犯穿的紅褐色衣服，「囹圄」指監獄。「赭衣塞路，囹圄成市」形容穿囚服的人擠滿道路、監獄擁擠如市集，正反映秦始皇命李斯制定 18 種《秦律》、推行「事皆決於法」、輕罪重刑（大量肉刑與死刑）及「連坐法」所造成的高壓統治與民怨。",
-    "keyPoint": "地方監察：《秦律》嚴刑峻法與引文"
+    "keyPoint": "地方監察：《秦律》嚴刑峻法與引文",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-06",
@@ -1148,7 +1328,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1166,7 +1346,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "秦始皇推行土地私有化（名田制），頒令「使黔首自實田」，百姓自行申報佔田數量，田地可自由買賣以提升務農積極性。A 錯在秦代下幣為「半兩錢」（五銖錢為漢武帝所鑄）；C 錯在秦代將商人列為「市籍」，視同罪犯並發配邊疆充軍；D 錯在車軌闊度統一為「六尺」。",
-    "keyPoint": "經濟政策：名田制、抑商與統一貨幣車軌"
+    "keyPoint": "經濟政策：名田制、抑商與統一貨幣車軌",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-07",
@@ -1174,7 +1358,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1192,7 +1376,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "秦始皇統一後 11 年間，建驪山陵與阿房宮用 70 萬人、修長城 40 萬人、北伐匈奴 30 萬、南平百越 50 萬並發配 50 萬罪犯，前後動員逾 200 萬人（佔全國 1/10），致「力役 30 倍於古」、「賦稅 20 倍於古」、稅率達農穫 2/3、物價飛漲 100 倍（一石米 1 萬錢、一匹馬 100 萬錢），出現《漢書・食貨志》所言「男子力耕，不足糧餉；女子紡織，不足衣服」之慘況。",
-    "keyPoint": "經濟負面影響：耗用民力與重賦奇役數據"
+    "keyPoint": "經濟負面影響：耗用民力與重賦奇役數據",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-08",
@@ -1200,7 +1388,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1218,7 +1406,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "屠睢率 50 萬大軍南平百越，設象、桂林、南海三郡，發配 50 萬罪犯開荒實邊。A 錯在蒙恬北伐匈奴收復的是河套地區並設「九原郡」（河西四郡為漢武帝所設）；B 錯在常頞是征西南夷時開鑿「五尺道」；D 錯在秦長城是連接秦、趙、燕三國舊長城，「西起臨洮，東至遼東」。",
-    "keyPoint": "軍事政策：對外征戰、建郡與修築長城"
+    "keyPoint": "軍事政策：對外征戰、建郡與修築長城",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-09",
@@ -1226,7 +1418,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1244,7 +1436,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "焚書源於儒生淳于越建議復行封建，遭李斯反對並倡議焚書；坑儒則因方士侯生、盧生求長生藥未遂逃亡，批評始皇「專任酷吏」、「剛戾自用」、「貪於權勢」、「專以刑殺為威」，始皇盛怒下於咸陽活埋批評朝政的 460 多名方士、術士及儒生。B 錯在處罰顛倒（「私藏詩書」黥為城旦、「偶語詩書」棄市、「以古非今」族誅）。",
-    "keyPoint": "思想文化：焚書坑儒起因與處罰"
+    "keyPoint": "思想文化：焚書坑儒起因與處罰",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-10",
@@ -1252,7 +1448,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1270,7 +1466,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "秦始皇命李斯將秦國「大篆」化簡成「小篆」作為全國標準字體，獄吏程邈再整理筆劃化簡為「隸書」。C 錯在「以法為教、以吏為師」是禁止私學、百姓只能跟從三老與官吏學習法令（五經博士屬漢武帝）；D 錯在「書同文」破壞六國舊文化，六國遺民並未歸心，秦末舊韓貴族張良、舊楚貴族項羽及項梁等紛紛起兵反秦。",
-    "keyPoint": "思想文化：書同文與以吏為師"
+    "keyPoint": "思想文化：書同文與以吏為師",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-11",
@@ -1278,7 +1478,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦代速亡原因",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2015"
     ],
@@ -1291,7 +1491,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "秦始皇出巡急病死於沙丘，原詔長子扶蘇返都即位，但宦官趙高與丞相李斯合謀矯詔賜死扶蘇，立少子胡亥為秦二世。秦二世昏庸殘暴，封死驪山陵工匠、聽信趙高讒言賜死李斯、任趙高為丞相「指鹿為馬」，繼位短短 3 年「賦斂愈重，戍徭無已」，終激起民變致秦速亡。",
-    "keyPoint": "秦代速亡：沙丘之謀與秦二世昏庸無能"
+    "keyPoint": "秦代速亡：沙丘之謀與秦二世昏庸無能",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-12",
@@ -1299,7 +1503,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦代速亡原因",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2015"
     ],
@@ -1312,7 +1516,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "針對「秦始皇暴政導致秦亡」的觀點，常見有效駁論包括：（1）修長城、直道、靈渠等部分工程確具軍事防禦與補給需要；（2）始皇未全毀典籍，不少六國史書藏於阿房宮，後因項羽火燒阿房宮才被焚毀；（3）始皇在位時民變未起，至秦二世昏庸殘暴、朝政日非才爆發陳勝、吳廣起義。A 錯在大澤鄉起義發生於秦二世時期；B 錯在郡縣與三公九卿制是權力過度集中於皇帝而非分散。",
-    "keyPoint": "秦代速亡原因：正反駁論論證"
+    "keyPoint": "秦代速亡原因：正反駁論論證",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-13",
@@ -1320,7 +1528,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1332,7 +1540,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "秦始皇推行「焚書」政策時，下令將全國所有書籍一律燒毀，包括博士官藏書及醫藥、占卜、植樹等實用工具書。",
     "answer": false,
     "explanation": "錯誤。秦始皇依李斯建議頒令焚書，焚毀的是民間書籍、六國史書及非博士官所掌的《詩》《書》百家語；博士官藏書、秦國史書以及醫藥、占卜、植樹等實用工具書均獲保留。",
-    "keyPoint": "焚書政策：保留書籍範圍辨析"
+    "keyPoint": "焚書政策：保留書籍範圍辨析",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-14",
@@ -1340,7 +1552,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1352,7 +1564,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "秦始皇廢「封建制」、行「郡縣制」雖然成功將地方治權收歸中央，但亦令地方缺乏宗室屏藩拱衛皇室，民亂爆發時秦室孤立無援。",
     "answer": true,
     "explanation": "正確。郡縣制使政令層層下達、加強中央集權，但摒棄封建制後地方沒有宗室藩屏拱衛中央，秦末舊燕、齊、楚等地反秦情緒高漲、民變爆發時，秦室孤立無援，亂事一發不可收拾。",
-    "keyPoint": "郡縣制利弊：集權與無宗室屏藩"
+    "keyPoint": "郡縣制利弊：集權與無宗室屏藩",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-15",
@@ -1360,7 +1576,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1372,7 +1588,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "在秦代中央「三公九卿制」中，太尉負責監察百官，御史大夫則負責掌管全國軍事。",
     "answer": false,
     "explanation": "錯誤。兩者職掌顛倒：太尉掌管全國軍事，御史大夫則是丞相副手並兼掌監察。",
-    "keyPoint": "三公職掌：太尉與御史大夫辨析"
+    "keyPoint": "三公職掌：太尉與御史大夫辨析",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-16",
@@ -1380,14 +1600,18 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦代速亡原因",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2015"
     ],
     "question": "秦代國祚僅 15 年，除秦始皇暴政與集權制度弊端外，秦二世胡亥昏庸無能、妄殺宗室大臣及「賦斂愈重，戍徭無已」，亦是導致秦室迅速崩潰的重要原因。",
     "answer": true,
     "explanation": "正確。中央集權制將大權集於皇帝一身，遇昏君即易大亂；秦二世繼位後全無始皇威嚴，寵信趙高、賜死李斯、妄殺宗室將軍，且比始皇更殘暴，終致民怨沸騰、陳勝吳廣大澤鄉起義爆發後一發不可收拾。",
-    "keyPoint": "秦代速亡：集權弊端與秦二世責任"
+    "keyPoint": "秦代速亡：集權弊端與秦二世責任",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-17",
@@ -1422,7 +1646,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "法家思想集合多家主張：商鞅重法、耕戰及強兵好戰；申不害重權術以監控臣民；慎到重君主威勢；韓非則集大成，強調以吏為師、不任知識分子、以法家為唯一價值標準。",
-    "keyPoint": "法家核心主張與代表人物"
+    "keyPoint": "法家核心主張與代表人物",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-18",
@@ -1430,7 +1658,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1459,7 +1687,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "秦代陸路馳道與直道兼具經濟運輸、監察全國及北伐運兵補給之效；水路北方鴻溝與南方靈渠則貫通各大水系，便利物資運送、南征軍需補給與農田灌溉。",
-    "keyPoint": "秦代陸路與水路交通水利建設"
+    "keyPoint": "秦代陸路與水路交通水利建設",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "qh-19",
@@ -1467,7 +1699,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1496,7 +1728,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "秦代郡設郡守（民政）、郡尉（軍政）、郡監（監察）；基層鄉、亭、里則設三老掌教化、游徼巡查盜賊、嗇夫聽訟與收稅，構成嚴密的地方管治與監察網。",
-    "keyPoint": "秦代地方郡縣與基層組織職掌"
+    "keyPoint": "秦代地方郡縣與基層組織職掌",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-20",
@@ -1504,7 +1740,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2022",
@@ -1533,7 +1769,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "秦始皇在政治、文化與經濟領域全面推行統一標準：確立皇帝制度彰顯君尊臣卑，以「書同文」、統一貨幣（半兩錢）及「車同軌」（六尺）促進政令通行與全國經濟文化交流。",
-    "keyPoint": "秦始皇各項統一標準措施"
+    "keyPoint": "秦始皇各項統一標準措施",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-21",
@@ -1541,7 +1781,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治背景",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1559,7 +1799,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "漢初無為而治衍生四大問題：（1）諸侯跋扈：高祖行郡國制與「白馬之盟」，吳國橫跨 3 郡 53 城，景帝用晁錯削藩引發歷時 3 個月的「吳楚七國之亂」；（2）外戚勢大：呂后干政 15 年、武帝初年竇太后干政迫死儒生趙綰與王臧；（3）匈奴威脅：高祖「白登之圍」被圍平城，文景和親仍難止侵擾；（4）商賈豪強：土地兼併嚴重（「富者田連阡陌，貧者無立錐之地」）。",
-    "keyPoint": "漢武帝背景：漢初無為而治四大問題"
+    "keyPoint": "漢武帝背景：漢初無為而治四大問題",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "qh-22",
@@ -1567,7 +1811,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治背景",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1585,7 +1829,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "竇太后死後翌年，董仲舒上書《天人三策》，以孔孟儒學為本，揉合法家尊君與大一統觀念及陰陽家「五德終始說」，提倡天人合一、天人感應、君權神授、正名與三綱五常，為漢武帝強化君權與中央集權提供理論依據。",
-    "keyPoint": "董仲舒改造儒學：《天人三策》與儒表法裏"
+    "keyPoint": "董仲舒改造儒學：《天人三策》與儒表法裏",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "qh-23",
@@ -1593,7 +1841,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1611,7 +1859,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "漢武帝刻意提拔親信與資淺士人任侍中、大將軍、太傅等內廷職銜組成「內朝」，晚年更須兼「領尚書事」始能預聞機要，又改太尉為「大司馬大將軍」成內朝領袖，令外朝丞相只辦文書（武帝一朝 11 位丞相中 9 位被廢黜或處死）。衛青、霍去病、桑弘羊、主父偃均屬內朝重用人才。",
-    "keyPoint": "中央政制：內朝架空外朝與大司馬大將軍"
+    "keyPoint": "中央政制：內朝架空外朝與大司馬大將軍",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-24",
@@ -1619,7 +1871,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1637,7 +1889,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "內朝親信唯命是從，令君權無人箝制，致武帝晚年出現窮兵黷武、與民爭利、窮奢極侈（建 70 座離宮）及迷信多疑（釀「巫蠱之禍」，逼死太子劉據與衛子夫，誅連數萬人）四大弊端；同時外戚憑出入宮禁優勢壟斷「大司馬大將軍領尚書事」（如霍光輔 10 歲昭帝專政 20 年，西漢末王鳳、王莽相繼掌權），終致王莽篡漢。",
-    "keyPoint": "內朝流弊：晚年四弊、巫蠱之禍與外戚篡漢"
+    "keyPoint": "內朝流弊：晚年四弊、巫蠱之禍與外戚篡漢",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-25",
@@ -1645,7 +1901,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1663,7 +1919,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "漢武帝依董仲舒議設「太學」與五經博士（《詩》《書》《禮》《易》《春秋》），依公孫弘議設博士弟子員 50 人（通一經任中央郎官），並設察舉制（每年舉孝子、廉吏各 1 人）、察選賢良（皇帝策問）及郡學、縣校、鄉庠、村序。此舉將儒學與仕途結合，打破「非封侯不拜相」慣例（昭帝至平帝 20 位丞相中 10 位為士人出身），惟亦令學術趨狹隘且察舉有助長任人唯親之隱憂。公孫弘乃通《春秋》入仕。",
-    "keyPoint": "用人態度：太學、察舉制與士人政府"
+    "keyPoint": "用人態度：太學、察舉制與士人政府",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-26",
@@ -1671,7 +1931,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1689,7 +1949,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "主父偃獻「推恩令」，准諸侯王分封諸子，新封國直轄於郡且禁封土連接，使大國僅餘 10 餘城、小國數十里；又藉祭祀所獻酎金成色不足行「酎金奪爵」，削 106 個列侯僅餘 5 位王侯，配合「左官之律」、「附益之法」（禁官員效力王侯）及賦稅上繳，手段溫和未遇阻力，此後西漢一朝再無諸侯叛亂。",
-    "keyPoint": "地方削藩：推恩令與酎金奪爵"
+    "keyPoint": "地方削藩：推恩令與酎金奪爵",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "qh-27",
@@ -1697,7 +1961,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1715,7 +1979,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "漢武帝設 13 個州部監察區，每州設刺史 1 人，每年 8 月以「六條問事」巡查地方官吏與豪強，京師附近 7 郡設司隸校尉，並 3 次遷徙豪強、滅族處死豪強郭解；法制上命張湯、趙禹參照韓非學說將《漢律》由漢初 9 章增至 359 章、死刑 409 條（見《漢書・刑法志》），定「見知法」（見知故縱），並重用義縱、王溫舒等酷吏。",
-    "keyPoint": "地方監察與法制：十三州部刺史與增補漢律"
+    "keyPoint": "地方監察與法制：十三州部刺史與增補漢律",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-28",
@@ -1723,7 +1991,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1741,7 +2009,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "平準法於京師設平準官「賤時買、貴時賣」調節供求，故《漢書・食貨志》讚其令富商大賈無所牟暴利、物價不致騰踴。A 錯在「民不益賦而天下用饒」是桑弘羊讚揚均輸法免加雜稅而國用豐足；B、D 兩句《鹽鐵論》引文皆屬正面肯定鹽鐵專賣與均輸法能籌措軍費、賑濟饑民。",
-    "keyPoint": "新經濟政策正面效用與經典引文"
+    "keyPoint": "新經濟政策正面效用與經典引文",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-29",
@@ -1749,7 +2021,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1767,7 +2039,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "鹽鐵酒專賣由原為商人的東郭咸陽、孔僅主理，出現官商勾結與與民爭利，官鹽鐵質劣價高且強令民買，故《鹽鐵論》批「器苦惡，價貴，或強令民買之」。A 錯在該句乃批評均輸官索取非當地土產逼民賤賣高買；B 錯在該句乃批評平準官與商人勾結囤積居奇；C 錯在「商賈中家以上大率破」出自《史記・平準書》，乃記算緡、告緡令重創富商之果。",
-    "keyPoint": "新經濟政策流弊：《鹽鐵論》批評與鹽鐵會議"
+    "keyPoint": "新經濟政策流弊：《鹽鐵論》批評與鹽鐵會議",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-30",
@@ -1775,7 +2051,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1793,7 +2069,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "算緡令命商人、高利貸者每 2,000 錢納一算（120 錢），手工業者每 4,000 錢一算，瞞報者戍邊一年並充公全產；告緡令由酷吏楊可主持，舉報瞞稅屬實者可得其一半財產，令「商賈中家以上大率破」。C 錯在「算賦」才是成年人頭稅（年 120 錢），「口錢」為未成年稅（由 20 增至 23 錢）；D 錯在私營鹽鐵違者處「鈦左趾」（左腳掛 6 斤鐵鎖）並沒收器具。",
-    "keyPoint": "新經濟政策：算緡告緡令與賦稅數據"
+    "keyPoint": "新經濟政策：算緡告緡令與賦稅數據",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-31",
@@ -1801,7 +2081,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1819,7 +2099,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "漢武帝下《輪台之詔》罪己並停止征戰後，致力重農安民：命趙過於北方推行「代田法」及牛耕、耦犁、耬車；於南方設 17 郡徙民屯田；開鑿「關中六渠」（漕渠、白渠、六輔渠、龍首渠、靈軹渠、成國渠，《史記・河渠書》稱「皆穿渠為溉田，各萬餘頃」）及疏通黃河、淮河；並維持文景時期「三十稅一」低稅率。",
-    "keyPoint": "晚年重農：輪台之詔、代田法與關中六渠"
+    "keyPoint": "晚年重農：輪台之詔、代田法與關中六渠",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-32",
@@ -1827,7 +2111,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1845,7 +2129,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "漢武帝對外征戰逾 40 年，衛青、霍去病先後 3 次深入北伐匈奴（元狩二年斬獲 4 萬；元狩四年衛青斬 2 萬、霍去病斬 7 萬），每次軍費近 10 億、戰後黃金賞賜達 10 萬斤，伐匈奴兵將傷亡近 10 萬；攻大宛更純為求汗血寶馬，致邊地「七十餘萬口，衣食皆仰給予縣官」（《史記・匈奴列傳》）及全國「海內虛耗，戶口減半」（《漢書》）。",
-    "keyPoint": "對外征戰：軍費傷亡數據與窮兵黷武後果"
+    "keyPoint": "對外征戰：軍費傷亡數據與窮兵黷武後果",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-33",
@@ -1853,7 +2141,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治背景",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1865,7 +2153,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "漢武帝劉徹是西漢開國君主，他吸取秦亡教訓，即位後即推行道家黃老「無為而治」近七十年。",
     "answer": false,
     "explanation": "錯誤。西漢開國君主是漢高祖劉邦（世系為高祖→惠帝→文帝→景帝→武帝）。漢初高祖至景帝行黃老「無為而治」60 至 70 年，至第五任皇帝漢武帝即位後，才改行「獨尊儒術」的積極有為政策。",
-    "keyPoint": "西漢帝王世系與治國思想轉折"
+    "keyPoint": "西漢帝王世系與治國思想轉折",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "qh-34",
@@ -1873,7 +2165,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1885,7 +2177,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "漢武帝在全國設 13 州部「刺史」以「六條問事」監察地方官吏與豪強，原意加強中央集權，但日後刺史權力日大，終在東漢末年釀成「州牧割據」之局。",
     "answer": true,
     "explanation": "正確。刺史原屬位卑權重的監察官，按「六條問事」巡查地方，有助中央監控地方官與豪強；但後來刺史職權不斷擴張、遠超六條問事原則，至東漢時演變為掌軍政大權的州牧，終致東漢末年「州牧割據」。",
-    "keyPoint": "刺史制度成敗：監察地方與州牧割據"
+    "keyPoint": "刺史制度成敗：監察地方與州牧割據",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-35",
@@ -1893,7 +2189,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1905,7 +2201,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "漢武帝推行「獨尊儒術」後，徹底摒棄法家的嚴刑峻法，並維持漢初「約法省禁」的九章律令。",
     "answer": false,
     "explanation": "錯誤。漢武帝治國實為「陽儒陰法」（儒表法裏）：他命御史大夫張湯、趙禹參照韓非學說大幅增補《漢律》，由漢初 9 章增至 359 章、死刑 409 條，定「見知法」並重用義縱、王溫舒等酷吏，惟律令多針對貪官污吏與豪強，平民絕少動刑。",
-    "keyPoint": "陽儒陰法：增補漢律與重用酷吏"
+    "keyPoint": "陽儒陰法：增補漢律與重用酷吏",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-36",
@@ -1913,7 +2213,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1925,7 +2225,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "漢武帝推行鹽鐵酒專賣原為打擊商賈壟斷民生必需品，但部分受創商人轉而投資農村土地，反而加劇了當時的土地兼併問題。",
     "answer": true,
     "explanation": "正確。鹽鐵酒專賣雖大增國庫收入補貼軍費，卻衍生三大流弊：官商勾結（原為商人的鹽鐵官以官僚身份斂財）、與民爭利（質劣價貴強迫購買）以及與商爭利（受創商賈轉投農村購買土地，令土地兼併與「貧者無立錐之地」更趨嚴重）。",
-    "keyPoint": "鹽鐵酒專賣流弊：加劇土地兼併"
+    "keyPoint": "鹽鐵酒專賣流弊：加劇土地兼併",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "qh-37",
@@ -1933,7 +2237,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治背景",
     "type": "match",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1962,7 +2266,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "儒家學說經董仲舒改造後，正好針對漢初無為而治留下的四大難題提供統治理據：以正名削藩抑外戚、以義戰伐匈奴、以四民論抑商賈，並以天人感應與大一統強化君權。",
-    "keyPoint": "以儒治國背景：對症下藥解決漢初四弊"
+    "keyPoint": "以儒治國背景：對症下藥解決漢初四弊",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "qh-38",
@@ -1970,7 +2278,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -1999,7 +2307,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "漢武帝重用內朝與各領域專才：主父偃獻「推恩令」解決王國威脅；公孫弘以「布衣卿相」入仕並議設博士弟子員；桑弘羊主理新經濟政策籌措軍費；趙過則於武帝晚年推行「代田法」改善農業生產。",
-    "keyPoint": "漢武帝重要人物與政策配對"
+    "keyPoint": "漢武帝重要人物與政策配對",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-39",
@@ -2007,7 +2319,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -2036,7 +2348,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "漢武帝四方開拓大幅擴展版圖：北逐匈奴至漠北設河西四郡（敦煌、酒泉、張掖、武威）與朔方五原郡；南平南越設南海九郡；東擊朝鮮設漢四郡；西平西羌設護羌校尉，納入中央管治並促民族交流。",
-    "keyPoint": "漢武帝四方征戰與邊郡建置"
+    "keyPoint": "漢武帝四方征戰與邊郡建置",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "qh-40",
@@ -2044,7 +2360,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2025",
@@ -2073,7 +2389,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "漢武帝新經濟政策多管齊下以抑制商賈並籌措軍費：均輸法省運費兼賺差價、平準法調控物價、算緡告緡重創瞞稅富商、統一鑄造「五銖錢」則穩定幣制並將銅材收歸國有。",
-    "keyPoint": "漢武帝新經濟政策各項措施辨析"
+    "keyPoint": "漢武帝新經濟政策各項措施辨析",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "qh-q01",
@@ -2081,7 +2401,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -2097,7 +2417,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "秦始皇廢封建行郡縣，初設36郡，後隨開拓增至40餘郡。",
-    "keyPoint": "初設36郡"
+    "keyPoint": "初設36郡",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-q02",
@@ -2105,7 +2429,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -2121,7 +2445,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "形容囚犯擠滿道路、監獄如市集，反映《秦律》輕罪重刑之酷。",
-    "keyPoint": "秦律嚴刑峻法"
+    "keyPoint": "秦律嚴刑峻法",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-q03",
@@ -2129,7 +2457,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦代速亡原因",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2015"
@@ -2143,7 +2471,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "秦朝自前221年統一至前206年滅亡，國祚僅15年。",
-    "keyPoint": "秦代國祚15年"
+    "keyPoint": "秦代國祚15年",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "qh-q04",
@@ -2151,7 +2483,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -2167,7 +2499,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "漢武帝藉祭祀酎金成色不足，一口氣削奪106位列侯爵位。",
-    "keyPoint": "酎金奪爵削106侯"
+    "keyPoint": "酎金奪爵削106侯",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-q05",
@@ -2175,7 +2511,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -2191,7 +2527,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "張湯、趙禹把《漢律》由9章增至359章、死刑409條，體現陽儒陰法。",
-    "keyPoint": "張湯趙禹增補漢律"
+    "keyPoint": "張湯趙禹增補漢律",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-q06",
@@ -2199,7 +2539,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -2215,7 +2555,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "《鹽鐵論》以此句狠批官營鹽鐵質劣價高、與民爭利。",
-    "keyPoint": "鹽鐵專賣與民爭利"
+    "keyPoint": "鹽鐵專賣與民爭利",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-q07",
@@ -2223,7 +2567,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -2250,7 +2594,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "秦始皇政、經、軍、文四大範疇各配精準史例，長答最易取高分。",
-    "keyPoint": "秦始皇政策與史例"
+    "keyPoint": "秦始皇政策與史例",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "qh-q08",
@@ -2258,7 +2606,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -2285,7 +2633,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "漢武帝政治集權成敗須兼顧即時集權成效與西漢後期外戚流弊。",
-    "keyPoint": "漢武帝政治與史例"
+    "keyPoint": "漢武帝政治與史例",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "qh-q09",
@@ -2293,7 +2645,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -2320,7 +2672,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "熟記桑弘羊、楊可、五銖錢與趙過，可迅速區分武帝前中期抑商與晚年重農。",
-    "keyPoint": "漢武帝經濟人物數據"
+    "keyPoint": "漢武帝經濟人物數據",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "qh-q10",
@@ -2328,7 +2684,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -2355,7 +2711,1520 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "跨朝比較秦始皇與漢武帝時，精準舉出核心輔臣與將領事蹟極為關鍵。",
-    "keyPoint": "秦漢關鍵人物配對"
+    "keyPoint": "秦漢關鍵人物配對",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
+  },
+  {
+    "id": "wm-01",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "人物制度",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "漢武帝為加強皇權、削弱外朝三公權力，在制度上作出哪項改動，間接為西漢外戚專政埋下伏筆？",
+    "options": [
+      "廢太尉設大司馬，重臣兼領尚書事出入內朝議政",
+      "設尚書台總理全國政務，形成「雖置三公，事歸台閣」",
+      "廢除丞相並設中常侍與小黃門分掌內廷文書",
+      "規定外戚須兼任地方州牧方可參與中央決策"
+    ],
+    "answer": 0,
+    "explanation": "漢武帝廢太尉設大司馬，把議政遷至內朝，重臣須兼領尚書事、侍中等職方可入內廷，親近皇帝的外戚遂壟斷內朝（如霍光專政20年）。「事歸台閣」為東漢光武帝制度。",
+    "keyPoint": "內朝制度確立導致外戚勢大",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "wm-02",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "關鍵數據",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "西漢成、哀年間土地兼併極為嚴重，以下哪項有關權貴聚斂與民生的史實數據最為準確？",
+    "options": [
+      "丞相張禹買田2000頃，哀帝賜董賢田400頃",
+      "董賢被抄家時家財達3300萬錢，鮑宣指民有「五亡五死」",
+      "丞相張禹買田400頃，董賢獲賜田2000頃且抄家家財達43萬萬錢",
+      "元帝發罪己詔12次、成帝13次，引發大規模農民起義"
+    ],
+    "answer": 2,
+    "explanation": "成帝丞相張禹買田400頃；哀帝一次性賜董賢田2000頃，家奴獲賜10萬錢，抄家時家財達43萬萬錢；諫官鮑宣上書指「民有七亡而無一得，民有七死而無一生」。",
+    "keyPoint": "張禹400頃、董賢2000頃與43萬萬錢",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-03",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "史實例子",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "王莽在社會經濟層面積極爭取百姓與名士支持，以下哪項屬於其平帝年間賑災安民的具體舉措？",
+    "options": [
+      "賣掉個人車馬接濟窮人，並逼殺奴之子王獲自殺",
+      "捐錢100萬、獻地30頃，建屋200座並撤呼池苑設「安民縣」",
+      "假借周公輔成王名義，將俸祿轉封予200名宗室功臣後代",
+      "將3300萬錢全數用於擴建京師太學及郡國學校"
+    ],
+    "answer": 1,
+    "explanation": "平帝時郡國旱災，王莽捐錢100萬、獻地30頃、建屋200座安置貧民，並撤銷皇室呼池苑改設「安民縣」招撫流民，又素食以示與民同憂。",
+    "keyPoint": "賑災安民：捐100萬、獻30頃、設安民縣",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-04",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "概念辨析",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "在「五德終始說」盛行的思想背景下，以下哪項史實屬於王莽篡漢的「天時因素」而非「個人因素」？",
+    "options": [
+      "武功縣長開井得白石，刻「告安漢公莽為皇帝」",
+      "哀章身穿黃衣於高帝廟留下銅盒符命，促王莽稱帝",
+      "王莽立2歲孺子嬰後，先後自稱「攝皇帝」與「假皇帝」",
+      "方士甘忠可指漢室氣運已絕，哀帝改號「陳聖劉太平皇帝」"
+    ],
+    "answer": 3,
+    "explanation": "甘忠可及其弟子提出漢運已絕、當更受命，哀帝因而改號形式讓賢，反映當時「五德終始說盛行」的客觀思想環境（天時）；其餘三項均為王莽「假托天命」的個人手段。",
+    "keyPoint": "區分五德終始說（天時）與假托天命（個人）",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "wm-05",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "史實例子",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "王莽能於哀帝死後迅速復任大司馬並最終篡漢，與王氏家族的政治根基密不可分。以下哪項描述符合史實？",
+    "options": [
+      "姑母王政君長壽且傅、丁兩太后先死，王氏曾出九侯、五大司馬",
+      "哀帝在位6年且子嗣眾多，王莽遂廢太子而立9歲平帝",
+      "伯父王鳳與叔父王商均反對王莽掌權，王莽遂借名士奪位",
+      "王莽初任黃門郎即晉位「安漢公」，官拜宰衡並毒殺成帝"
+    ],
+    "answer": 0,
+    "explanation": "元帝皇后王政君長壽，王氏曾出九侯、五大司馬（王鳳專權，五侯當朝）；哀帝死時傅、丁兩太后已先死，王太后再度掌權並復任王莽為大司馬。哀、平二帝均無子嗣。",
+    "keyPoint": "王政君長壽、王氏九侯五大司馬",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "wm-06",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "關鍵數據",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "東漢中後期「幼主即位與早亡」形成戚宦輪流亂政循環。以下哪項有關和帝以後君主的數據完全正確？",
+    "options": [
+      "全在18歲以下即位，9位君主中5位年壽在33歲以下",
+      "全在12歲以下即位，其中7位君主完全沒有子嗣",
+      "全在15歲或以下即位，9位君主中7位年壽在33歲以下且5位無子",
+      "僅殤帝、沖帝與質帝年幼即位，其餘君主均於成年後親政"
+    ],
+    "answer": 2,
+    "explanation": "和帝以後諸帝均在15歲或以下即位（如和帝10歲、殤帝百餘日、沖帝2歲、桓帝15歲）；9位君主中7位年壽在33歲以下，4位僅1–2子、5位無子，遂不斷重演太后臨朝循環。",
+    "keyPoint": "15歲或以下即位、7位33歲以下亡、5位無子",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-07",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "人物制度",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "東漢君主長大後往往依靠宦官剷除外戚，以下哪組「君主—宦官—被除外戚」配對完全正確？",
+    "options": [
+      "和帝—鄭眾—鄧騭；安帝—單超—梁冀",
+      "和帝—鄭眾—竇氏；安帝—李閏、江京—鄧氏；桓帝—單超—梁氏",
+      "順帝—孫程—梁冀；桓帝—曹節—竇武",
+      "安帝—鄭眾—竇憲；靈帝—單超—何進"
+    ],
+    "answer": 1,
+    "explanation": "和帝聯合鄭眾除竇憲，鄭眾封鄚鄉侯；安帝聯合李閏、江京除鄧氏，分別封雍鄉侯、都鄉侯；桓帝聯合單超除梁冀，單超封侯並掌黃門北寺獄。",
+    "keyPoint": "和帝鄭眾除竇、安帝李江除鄧、桓帝單超除梁",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "wm-08",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "因果影響",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "關於東漢桓、靈年間爆發的兩次「黨錮之禍」，以下哪項敘述最為準確？",
+    "options": [
+      "第一次於靈帝時由曹節發動，北寺獄捕李膺及200多名太學生",
+      "第二次於桓帝時由單超發動，外戚竇武求情無果後遭免職",
+      "兩次黨錮均因朝臣反對征西羌而起，最終令宦官勢力瓦解",
+      "第一次陳蕃免職、200多太學生被捕；第二次竇武自殺、過千太學生被捕，曹節提拔「十常侍」"
+    ],
+    "answer": 3,
+    "explanation": "第一次黨錮（桓帝）北寺獄捕李膺及200多名太學生，陳蕃免職；第二次（靈帝）竇武、李膺、陳蕃密謀敗露，竇武自殺、曹節殺陳蕃並捕過千太學生，後提拔張讓、趙忠等為「十常侍」。",
+    "keyPoint": "兩次黨錮致賢良盡去、十常侍把持朝政",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "wm-09",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "關鍵數據",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "東漢後期民不聊生終釀成「黃巾之亂」，以下哪項有關其背景與規模的數據完全正確？",
+    "options": [
+      "3次征羌歷70年、前2次軍費達320億；太平道吸眾30–40萬，席捲8州近20年",
+      "梁冀專權30多年家財達天下賦稅三成；黃巾起事席捲10州歷時10年",
+      "戚宦相爭近200年；張角於益州創太平道，吸引20萬民眾追隨",
+      "前2次征羌軍費達43萬萬錢；黃巾之亂僅限青、冀二州爆發"
+    ],
+    "answer": 0,
+    "explanation": "戚宦相爭近100年，梁冀專權20多年家財達天下賦稅之半；3次征西羌持續70年，前2次軍費達320億轉嫁百姓；張角創太平道吸眾30–40萬，席捲青、徐、幽等8州近20年。",
+    "keyPoint": "征羌320億、太平道30–40萬、席捲8州近20年",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-10",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "因果影響",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "東漢後期從「黃巾之亂」演變為「州牧割據／軍閥稱兵」，以下哪項因果過程符合史實？",
+    "options": [
+      "桓帝升刺史為州牧授兵權，董卓於兗州收降青州黃巾30萬精兵",
+      "何進成功誅殺十常侍，其後袁紹入京廢少帝另立獻帝",
+      "靈帝升刺史為州牧授兵權平亂；十常侍之亂後袁紹誅宦官2000人，董卓廢立，曹操迎獻帝至許縣",
+      "曹操於冀州擁兵自重並盡誅宦官，最終結束戚宦相爭局面"
+    ],
+    "answer": 2,
+    "explanation": "靈帝因黃巾之亂升刺史為州牧授兵權，促成董卓（涼州）、曹操（兗州納青州兵30萬）、袁紹（冀州）崛起；少帝時何進被十常侍殺，袁紹誅宦官2000人，董卓廢少帝立獻帝，後曹操迎獻帝至許縣挾天子以令諸侯。",
+    "keyPoint": "州牧平亂崛起→十常侍之亂→軍閥割據",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "wm-11",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "tf",
+    "category": "概念辨析",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "西漢哀帝時期，外戚王氏一直獨攬朝政未曾中斷，直至王莽順勢取代平帝稱帝。",
+    "answer": false,
+    "explanation": "哀帝時外戚傅氏、丁氏（傅喜、丁明）得勢，王氏家族一度失勢；直至哀帝死後因傅、丁兩太后已先死，王太后再度掌權，王莽才復任大司馬。",
+    "keyPoint": "哀帝時傅丁得勢，王氏曾一度失勢",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "wm-12",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "tf",
+    "category": "史實例子",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "王莽將女兒嫁予漢平帝後拒受金田，並將3300萬錢分予中貧者，獲48萬官民上書擁戴，同時擴充太學建1萬間儒生宿舍。",
+    "answer": true,
+    "explanation": "史實正確，此屬王莽在社會／經濟層面「爭取百姓與名士支持」的代表性個人手段。",
+    "keyPoint": "分3300萬錢、48萬人上書、1萬間宿舍",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-13",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "tf",
+    "category": "人物制度",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "東漢光武帝為防止外戚干政，將決策權交回外朝三公，形成「雖置台閣，事歸三公」的體制。",
+    "answer": false,
+    "explanation": "恰好相反。光武帝為鞏固君權，把大權集中於內朝尚書台，形成「雖置三公，事歸台閣」，使出入宮禁的外戚與宦官得以乘間干政。",
+    "keyPoint": "光武帝「雖置三公，事歸台閣」致內朝權重",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "wm-14",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "match",
+    "category": "Point名速記",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2015",
+      "2014SP"
+    ],
+    "question": "配對王莽篡漢各層面的核心論點與對應史例：",
+    "pairs": [
+      {
+        "left": "外戚勢大（制度）",
+        "right": "霍光領尚書事專政20年"
+      },
+      {
+        "left": "積極籠絡叔伯姑母",
+        "right": "逼子王獲自殺、王商讓封"
+      },
+      {
+        "left": "社會危機日重",
+        "right": "鮑宣指民有「七亡七死」"
+      },
+      {
+        "left": "假托天命",
+        "right": "武功白石與哀章銅盒符命"
+      }
+    ],
+    "explanation": "貫通政治、社經、思想三層面的「天時 vs 個人」論點與對應史例，是解答王莽篡漢題的核心。",
+    "keyPoint": "天時 vs 個人三層面論點配史例",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
+  },
+  {
+    "id": "wm-15",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "match",
+    "category": "人物制度",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "配對東漢中後期關鍵戚宦人物及其核心史事：",
+    "pairs": [
+      {
+        "left": "竇憲",
+        "right": "和帝時任大將軍，後為鄭眾所除"
+      },
+      {
+        "left": "梁冀",
+        "right": "專權跨順沖質桓4朝，家財賦稅之半"
+      },
+      {
+        "left": "單超",
+        "right": "助桓帝除梁氏，掌「黃門北寺獄」"
+      },
+      {
+        "left": "曹節",
+        "right": "靈帝時殺陳蕃，提拔「十常侍」"
+      }
+    ],
+    "explanation": "竇憲、梁冀為東漢外戚專權代表；單超、曹節分別與第一次、第二次黨錮之禍及宦官專政密切相關。",
+    "keyPoint": "東漢代表外戚（竇憲、梁冀）與宦官（單超、曹節）",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "wm-16",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "match",
+    "category": "因果影響",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "配對東漢戚宦相爭的三大影響及其代表史事：",
+    "pairs": [
+      {
+        "left": "黨錮之禍（政治）",
+        "right": "清議抨擊宦官，過千太學生被捕"
+      },
+      {
+        "left": "黃巾之亂（社經）",
+        "right": "張角創太平道，口號「蒼天已死」"
+      },
+      {
+        "left": "州牧崛起（平亂）",
+        "right": "刺史升州牧，曹操納青州兵30萬"
+      },
+      {
+        "left": "軍閥稱兵（割據）",
+        "right": "十常侍之亂、董卓廢立、挾天子"
+      }
+    ],
+    "explanation": "戚宦相爭依序在政治、社經、軍事三層面引發黨錮之禍、黃巾之亂與州牧割據，終致東漢名存實亡。",
+    "keyPoint": "戚宦相爭三大影響：黨錮、黃巾、州牧割據",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "wm-q01",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "關鍵數據",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2015"
+    ],
+    "question": "哀帝賜董賢田地多少頃？",
+    "options": [
+      "400頃",
+      "2000頃",
+      "30頃",
+      "1000頃"
+    ],
+    "answer": 1,
+    "explanation": "哀帝一次性賜董賢田2000頃（張禹買田400頃；王莽賑災獻地30頃）。",
+    "keyPoint": "董賢獲賜田2000頃",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-q02",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "史實例子",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2015"
+    ],
+    "question": "誰在哀帝時上書指民有「七亡七死」？",
+    "options": [
+      "鮑宣",
+      "甘忠可",
+      "董仲舒",
+      "張禹"
+    ],
+    "answer": 0,
+    "explanation": "哀帝時諫官鮑宣上書：「民有七亡而無一得，民有七死而無一生。」",
+    "keyPoint": "鮑宣「七亡七死」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "wm-q03",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "mc",
+    "category": "人物制度",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2015"
+    ],
+    "question": "誰穿黃衣於高帝廟留銅盒助王莽稱帝？",
+    "options": [
+      "王鳳",
+      "王商",
+      "王獲",
+      "哀章"
+    ],
+    "answer": 3,
+    "explanation": "哀章穿黃衣於高帝廟留下銅盒符命，王莽藉此即真天子位，改國號新。",
+    "keyPoint": "哀章高帝廟銅盒符命",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "wm-q04",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "關鍵數據",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "和帝後東漢諸帝均在幾歲或以下即位？",
+    "options": [
+      "10歲",
+      "12歲",
+      "15歲",
+      "18歲"
+    ],
+    "answer": 2,
+    "explanation": "和帝以後所有君主即位時均在15歲或以下，遂屢由太后臨朝、外戚輔政。",
+    "keyPoint": "和帝後全在15歲或以下即位",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-q05",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "mc",
+    "category": "史實例子",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "誰入宮盡誅宦官二千人結束戚宦相爭？",
+    "options": [
+      "何進",
+      "袁紹",
+      "董卓",
+      "曹操"
+    ],
+    "answer": 1,
+    "explanation": "何進被十常侍殺害後，袁紹入宮盡誅宦官2000人，結束戚宦相爭。",
+    "keyPoint": "袁紹誅宦官2000人",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "wm-q06",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "王莽篡漢",
+    "type": "match",
+    "category": "關鍵數據",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2015"
+    ],
+    "question": "速配王莽篡漢關鍵數據：",
+    "pairs": [
+      {
+        "left": "霍光專政",
+        "right": "20年"
+      },
+      {
+        "left": "張禹買田",
+        "right": "400頃"
+      },
+      {
+        "left": "上書擁莽",
+        "right": "48萬人"
+      },
+      {
+        "left": "太學宿舍",
+        "right": "1萬間"
+      }
+    ],
+    "explanation": "牢記霍光專政20年、張禹買田400頃、48萬人上書及1萬間儒生宿舍等高頻數據。",
+    "keyPoint": "王莽篡漢高頻數據速記",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wm-q07",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "match",
+    "category": "人物制度",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "速配東漢君主與除戚宦官：",
+    "pairs": [
+      {
+        "left": "漢和帝",
+        "right": "鄭眾"
+      },
+      {
+        "left": "漢安帝",
+        "right": "李閏、江京"
+      },
+      {
+        "left": "漢桓帝",
+        "right": "單超"
+      },
+      {
+        "left": "漢靈帝",
+        "right": "曹節"
+      }
+    ],
+    "explanation": "和帝靠鄭眾、安帝靠李閏與江京、桓帝靠單超除戚；靈帝任曹節領尚書事。",
+    "keyPoint": "東漢四帝對應宦官",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "wm-q08",
+    "era": "古代史：王莽與東漢戚宦",
+    "topic": "東漢戚宦相爭",
+    "type": "match",
+    "category": "史實例子",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2018"
+    ],
+    "question": "速配東漢末年州牧與據地：",
+    "pairs": [
+      {
+        "left": "董卓",
+        "right": "涼州"
+      },
+      {
+        "left": "曹操",
+        "right": "兗州"
+      },
+      {
+        "left": "袁紹",
+        "right": "冀州"
+      },
+      {
+        "left": "張角起事",
+        "right": "太平道"
+      }
+    ],
+    "explanation": "黃巾起事（太平道）後，涼州董卓、兗州曹操、冀州袁紹擁兵割據。",
+    "keyPoint": "涼董、兗曹、冀袁",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "wj-01",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化背景",
+    "isHot": true,
+    "dseYears": [
+      "2019",
+      "2013",
+      "2011"
+    ],
+    "question": "北魏初年默許漢族大戶與鮮卑貴族實行「宗主督護制」，此制對朝廷造成甚麼嚴重弊端，促使孝文帝推行漢化改革？",
+    "options": [
+      "宗主自築塢堡、自組部曲威脅政權，且毋須申報田畝蔭戶致稅收流失",
+      "宗主壟斷科舉取士途徑，令鮮卑皇室子弟無法出任朝廷要職",
+      "宗主拒絕參與南征戰事，導致北魏在對南朝作戰中屢戰屢敗",
+      "宗主強迫鮮卑牧民改穿漢服，引發北方塞北六鎮將士全面起兵"
+    ],
+    "answer": 0,
+    "explanation": "宗主督護制下，豪強在莊園庇蔭奴婢佃農，政治上自築「塢堡」、自組「部曲」威脅中央；經濟上隱匿田畝與蔭戶令朝廷難以徵稅，故孝文帝推行均田、三長、租調制瓦解宗主勢力。",
+    "keyPoint": "宗主督護制威脅政權並削弱稅收",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "wj-02",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化背景",
+    "isHot": true,
+    "dseYears": [
+      "2019",
+      "2013",
+      "2011"
+    ],
+    "question": "西漢至北朝期間的漢胡融和環境為孝文帝漢化奠定基礎。下列哪項史實準確描述該時期的胡人內徙與文化交流？",
+    "options": [
+      "西晉對胡人採取嚴厲排斥政策，嚴禁胡人進入關中定居",
+      "西晉時關中近一半人口為胡人，匈奴君主劉淵熟讀五經、劉聰善於書法",
+      "東漢光武帝拒絕南匈奴歸順，致五胡未能遷入河西一帶",
+      "漢胡文化交流僅屬單向胡人漢化，中原漢人未有吸收胡床、胡服等習俗"
+    ],
+    "answer": 1,
+    "explanation": "西晉採「放任政策」，致關中近半人口為胡人，八王之亂後發生304年劉淵起兵及311年永嘉之亂。長居雜處促成雙向融合：胡人如劉淵熟讀五經、劉聰善書法；漢人亦吸收胡床（垂足而坐）、胡服、奶酪、胡餅等。",
+    "keyPoint": "胡漢雙向融和消弭文化隔閡",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-03",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021",
+      "2019",
+      "2017",
+      "2015",
+      "2013"
+    ],
+    "question": "太和十七年，孝文帝以南征為由迫使大臣同意遷都洛陽。下列哪項關於遷都洛陽及其後果的敘述正確？",
+    "options": [
+      "平城氣候溫和且有伊、洛、瀍、澗四水之利，唯距南方過遠故遷都",
+      "遷都後全體鮮卑貴族一致擁護，未有爆發任何反對遷都的政治事件",
+      "太和二十年太子元恂偷返平城被賜死，太和二十一年陸叡、穆泰在平城謀反",
+      "遷都後塞北六鎮將領獲提拔為「清品」，與洛陽貴族差距大為收窄"
+    ],
+    "answer": 2,
+    "explanation": "平城氣候嚴寒且近「塞北六鎮」保守勢力，洛陽方有四水之利與中原正統地位。遷都雖落實漢化，卻分裂出「遷都派」與「代北派」，引發太子元恂被賜死、陸叡與穆泰謀反，並令六鎮將士淪為「代北寒人／濁流」，種下六鎮之亂。",
+    "keyPoint": "遷都洛陽促漢化卻激發還都之爭與六鎮之亂",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-04",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021",
+      "2017",
+      "2015",
+      "2013"
+    ],
+    "question": "孝文帝在政治制度方面推行「班祿制」及「更定官制」，下列哪項屬於相關措施的具體內容？",
+    "options": [
+      "保留鮮卑以動物命名官職的傳統，如繼續以「白鷺」作情報官員稱號",
+      "在地方推行「分部制」，把全國土地分予八個部落首領自治",
+      "規定官員貪贓達十匹帛以上方判處死刑，以寬待鮮卑貴族",
+      "命王肅頒布「職員令」，中央行三公九卿制、地方行州郡縣制，貪贓逾一匹帛處死"
+    ],
+    "answer": 3,
+    "explanation": "孝文帝行「班祿制」，按職級發固定俸祿，貪贓逾1匹帛即處死刑，成功澄清吏治；又命王肅更定官制，廢「分部制」及胡漢混用官名，頒「職員令」，仿魏晉南朝行三公九卿制與州郡縣制，加強中央集權。",
+    "keyPoint": "班祿制澄吏治，王肅定官制強集權",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
+  },
+  {
+    "id": "wj-05",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021",
+      "2019",
+      "2017",
+      "2015",
+      "2013"
+    ],
+    "question": "孝文帝在經濟方面相繼推行均田制、三長制及租調制。下列哪組制度細節與實施成效完全正確？",
+    "options": [
+      "太和九年採李安世議行均田，丁男授露田40畝、桑田20畝；孝明帝時戶數逾500萬戶",
+      "均田制規定露田可世代傳予子孫不用歸還，桑田則於70歲或死後歸還政府",
+      "太和十年採李沖議行三長制，以10家為鄰、10鄰為里、10里為黨整理戶籍",
+      "租調制以個人為徵稅單位，每名壯丁每年繳納田租粟5石、戶調帛2匹"
+    ],
+    "answer": 0,
+    "explanation": "太和9年採李安世議行均田制（丁男15歲以上露田40畝、桑田20畝；婦女露田20畝；露田70歲或死後歸還、桑田可世傳）；太和10年採李沖議行三長制（5家鄰、5鄰里、5里黨）及租調制（一夫一婦每年粟2石、帛1匹）。三制相輔相成，孝明帝時戶數逾500萬戶，比西晉太康多1倍。",
+    "keyPoint": "均田・三長・租調相輔相成促農業戶稅大增",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "wj-06",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021",
+      "2017",
+      "2015",
+      "2013"
+    ],
+    "question": "孝文帝推行定門第、倡通婚及崇儒興學等政策，其成效與弊端兼具。下列哪項史實反映其政策所帶來的負面影響？",
+    "options": [
+      "孝文帝時期漢人官員已佔整體官員的70%，盧同、崔亮先後制定勳簿制與停年格",
+      "高陽王元雍與河間王元琛鬥富、北海王元詳花費千萬擴建池苑，元暉與元壽興不堪戎役",
+      "隋代元善、元壽及唐代元行沖、元稹皆為鮮卑後裔，對漢文化貢獻良多",
+      "隋文帝元配獨孤皇后及唐太宗生母均屬鮮卑人，胡漢血統密不可分"
+    ],
+    "answer": 1,
+    "explanation": "定門第與文教雖籠絡漢人士族並提升鮮卑文化水平，卻令鮮卑貴族漸染華風、失去勇武風氣，如宣武帝沉迷佛經、元雍與元琛鬥富、元詳花千萬建池苑，元暉與元壽興「未經戎役」，令北魏國力衰弱。",
+    "keyPoint": "門第與文教致鮮卑貴族奢侈腐化、尚武漸失",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "wj-07",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "士族萌芽",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2017"
+    ],
+    "question": "兩漢至魏晉時期士族勢力逐步萌芽並累積政經實力。下列哪項制度或史實的描述有誤？",
+    "options": [
+      "東漢汝南袁氏自袁安起「四世三公」、弘農楊氏自楊震起「四世太尉」，屬經學世家",
+      "西漢漢哀帝佞臣董賢佔田13萬頃，東漢末年袁紹、司馬懿等家族自建莊園並蓄養部曲",
+      "曹魏魏文帝採陳群之議行「九品中正制」，中正官評選人才時只重才德、不問家世",
+      "西晉頒「占田制」准一品官員佔田50頃，又行「蔭戶制」准一、二品官員蔭庇50戶"
+    ],
+    "answer": 2,
+    "explanation": "九品中正制下，中正官多為士族出身，「狀」的評定流於主觀，評選時演變為「只問家世，不問才德」，形成「上品無寒門，下品無世族」的門閥政治。",
+    "keyPoint": "經學世家、莊園部曲、九品中正與占田蔭戶奠士族基礎",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
+  },
+  {
+    "id": "wj-08",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "東晉士族興起",
+    "isHot": true,
+    "dseYears": [
+      "2023",
+      "2021",
+      "2017",
+      "2014"
+    ],
+    "question": "晉室南渡之初政治根基未穩，江東士族不願歸附。丞相王導採取多項策略穩固政權，下列哪項不屬於王導之舉措？",
+    "options": [
+      "安排晉元帝出巡並讓北方士族騎馬緊隨其後，以建立皇室威名",
+      "親學吳語並登門拜訪江東士族，成功邀請聲望最隆的顧榮、賀循出仕",
+      "實行「僑寄州郡」安置南渡士族並予免稅免役，同時禁止其侵佔太湖、吳興田舍",
+      "大規模實行「義熙土斷」，徹底廢除僑州僑郡並取消南渡士族免稅特權"
+    ],
+    "answer": 3,
+    "explanation": "「義熙土斷」乃東晉末年晉安帝時期由劉裕主持，非王導所為。王導透過出巡立威、堂兄王敦坐鎮荊江揚討伐華軼、學吳語訪顧榮賀循、禁侵江東田地及行僑寄法，促成南北士族結合支持東晉。",
+    "keyPoint": "王導兼顧南北士族利益促成「王與馬，共天下」",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-09",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "東晉士族政治利弊",
+    "isHot": true,
+    "dseYears": [],
+    "question": "東晉士族政治在軍事與經濟方面均有利弊。下列哪項關於東晉士族軍事及經濟表現的敘述正確？",
+    "options": [
+      "謝安派8萬北府兵於淝水擊敗前秦苻堅80萬大軍，桓溫亦曾出巨資築荊江大堤初段「金堤」",
+      "祖逖北伐收復黃河以南大片土地時，獲朝中王氏一族全力增兵支援而終成統一大業",
+      "桓溫三次北伐均獲朝廷高度信任，第二次收復洛陽後朝廷立即批准遷都洛陽",
+      "士族在荊州、揚州及太湖「圍湖造田」並向朝廷全數繳納蔭戶賦稅，大增國庫收入"
+    ],
+    "answer": 0,
+    "explanation": "謝安淝水大捷、桓溫收復洛陽與修築「金堤」屬士族政治之利；然王氏曾阻撓祖逖北伐、孫綽上疏「捨安樂之國，適習亂之鄉」，朝廷猜忌桓溫（先派書生殷浩北伐、拒遷都洛陽），且士族壟斷山澤免稅損朝廷收入。",
+    "keyPoint": "東晉士族兼具抵禦北方、開發江南之利與私利誤國之弊",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "wj-10",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "南朝士族沒落",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2019",
+      "2014"
+    ],
+    "question": "南朝宋、齊、梁、陳開國君主多出身寒門，致力壓制士族。下列哪項措施與對應朝代君主完全脗合？",
+    "options": [
+      "劉宋劉裕廢除寒門子弟30歲方可為官的規定，並廣收寒門為博士弟子員",
+      "南梁蕭衍復建太學、設五經博士，凡通一經即授官，「寒品後門，並隨才試吏」",
+      "南齊蕭道成大規模實行土斷法，把荊州、揚州重鎮交由北方士族掌控",
+      "南陳陳霸先恢復九品中正制特權，將全國80%以上兵力交予士族統領"
+    ],
+    "answer": 1,
+    "explanation": "劉裕重用中書舍人、地方典籤並大規模行土斷法，荊揚改由宗親寒門掌控；南齊蕭道成亦重用中書舍人至「不可違舍人命」；南梁蕭衍革新選仕、廢30歲限制、設五經博士，士族兵力跌至僅佔全國20%。",
+    "keyPoint": "南朝寒門君主以重用寒門、開放仕途、土斷與收兵權壓制士族",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-11",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "南朝士族沒落",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2019",
+      "2014"
+    ],
+    "question": "除君主壓制外，南朝士族自身不思進取亦是沒落關鍵。下列哪項史實屬於南朝士族自身腐化或見識淺薄的表現？",
+    "options": [
+      "南朝士族子弟積極投身北府軍，憑軍功長期把持荊州、揚州兵權",
+      "吳興沈氏雖出身將門，其子弟仍以從軍衛國為榮，屢立戰功",
+      "南梁建康令王復「指馬為虎」，士族子弟搽粉塗紅不諳軍務，吳興沈氏以將門為恥",
+      "王導六世孫主動交出80頃田地予國家，以響應朝廷抑制兼併政策"
+    ],
+    "answer": 2,
+    "explanation": "南朝士族醉心清談三玄（《老子》《莊子》《周易》），如建康令王復「指馬為虎」；體格柔弱「搽粉塗紅」，鄙視武職（如吳興沈氏以將門為恥、東晉王氏拒桓溫聯婚）；且仰賴祖業奢侈（王導六世孫佔80頃田），終在侯景之亂遭重創。",
+    "keyPoint": "清談空疏、奢靡體弱、鄙視武職令士族自取沒落",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-12",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "士庶分野",
+    "isHot": true,
+    "dseYears": [
+      "2021"
+    ],
+    "question": "東晉時期士族與寒門（庶族）階級分野森嚴。下列哪項關於士庶在政治、經濟與社會待遇的對比正確？",
+    "options": [
+      "士族滿30歲方能出仕任濁官，寒門則可憑祖蔭滿20歲出任清官",
+      "僑寄州郡內的庶族一經「注籍」，即可與士族同等享有免稅免役特權",
+      "士族雖壟斷高官，但在日常社交與婚姻上不忌諱與寒門往來聯婚",
+      "士族滿20歲任「清官」且免租稅力役，日常「士寒不同坐」，禁與寒門通婚免「婚宦失類」"
+    ],
+    "answer": 3,
+    "explanation": "東晉士族憑祖蔭20歲任品秩高、實務少的「清官」（「平流進取，坐至公卿」），享占田蔭戶與僑寄免稅免役；寒門須滿30歲才可任「濁官」或投軍，並負擔主要賦役。社會上「士寒不同坐」，通婚則被視為「婚宦失類」。",
+    "keyPoint": "政經社三重壁壘固化東晉士庶分野",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
+  },
+  {
+    "id": "wj-13",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "tf",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021"
+    ],
+    "question": "北魏孝文帝推行「斷北語」政策時，規定全國所有年齡層的鮮卑人均須即時改說漢語，且各項漢化措施均成功全面推及全國所有地區。",
+    "answer": false,
+    "explanation": "錯誤。斷北語規定30歲以下鮮卑人須改說漢語，30歲以上容許慢慢適應；且漢化覆蓋性具局限，地域上多集中洛陽中原、對象多集中貴族，加上孝文帝遷都後數年即駕崩，未能徹底推及全國。",
+    "keyPoint": "斷北語分30歲界線，漢化覆蓋性具地域與對象局限",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "wj-14",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "tf",
+    "category": "漢化背景",
+    "isHot": true,
+    "dseYears": [
+      "2019",
+      "2013",
+      "2011"
+    ],
+    "question": "北魏歷代執政者早有漢化傳統：太武帝曾起用崔浩、高允、盧玄等漢人高門並尊孔崇儒；馮太后亦曾推行班祿制、均田制及三長制等具漢化色彩的政策。",
+    "answer": true,
+    "explanation": "正確。道武帝稱拓跋氏為黃帝後裔並發展農業、明元帝優禮儒士、太武帝用漢人高門與建太學祭孔子、馮太后行多項漢化制度，過往成功經驗促使孝文帝親政後沿用漢化國策。",
+    "keyPoint": "北魏歷代漢化成功經驗為孝文帝提供基礎",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-15",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "tf",
+    "category": "南朝士族沒落",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2019"
+    ],
+    "question": "南朝時期士族雖然失去軍政實權，但五品以上官位仍有逾60%為世族出身，且王氏、謝氏等仍主持君主即位的封禪大典與奉璽儀式。",
+    "answer": true,
+    "explanation": "正確。南朝五品以上官位世族比例較東晉僅下跌約5%（仍逾60%），士族保留清閒虛名與政治聲望（如王延之等坐視蕭道成篡宋建齊以保家勢），唯實權已落入寒門手中。",
+    "keyPoint": "南朝士族淪為政治花瓶，保虛名而失實權",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-16",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "tf",
+    "category": "東晉士族政治利弊",
+    "isHot": true,
+    "dseYears": [],
+    "question": "東晉時期為增加朝廷稅收而實行「土斷政策」，其中晉哀帝時期由劉裕主持的土斷史稱「庚戌土斷」，晉安帝時期由桓溫主持的則史稱「義熙土斷」。",
+    "answer": false,
+    "explanation": "錯誤。兩者人物對調：晉哀帝時期由大司馬桓溫主持、把大批士族蔭戶列入戶籍者為「庚戌土斷」；晉安帝時期由劉裕主持、清查戶籍並廢置僑州僑郡者方為「義熙土斷」。",
+    "keyPoint": "桓溫行庚戌土斷，劉裕行義熙土斷",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-17",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "match",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021",
+      "2019",
+      "2017",
+      "2015",
+      "2013"
+    ],
+    "question": "將北魏孝文帝的政經制度與其核心規定配對：",
+    "pairs": [
+      {
+        "left": "均田制",
+        "right": "丁男露田40畝桑田20畝"
+      },
+      {
+        "left": "三長制",
+        "right": "5家為鄰・5鄰為里・5里為黨"
+      },
+      {
+        "left": "租調制",
+        "right": "一戶歲納粟2石・帛1匹"
+      },
+      {
+        "left": "班祿制",
+        "right": "按職授俸・貪逾1匹帛處死"
+      }
+    ],
+    "explanation": "均田、三長、租調三制互相配合，促進農業、戶籍與稅收大增；班祿制則發放固定俸祿並嚴懲貪污，澄清吏治。",
+    "keyPoint": "北魏四大政經改革核心標準",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
+  },
+  {
+    "id": "wj-18",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "match",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021"
+    ],
+    "question": "將北魏漢化及後續改革的關鍵人物與其貢獻配對：",
+    "pairs": [
+      {
+        "left": "王肅",
+        "right": "更定官制並頒布職員令"
+      },
+      {
+        "left": "李安世",
+        "right": "太和9年建議推行均田制"
+      },
+      {
+        "left": "李沖",
+        "right": "太和10年建議廢宗主行三長"
+      },
+      {
+        "left": "盧同、崔亮",
+        "right": "孝明帝時定勳簿制與停年格"
+      }
+    ],
+    "explanation": "孝文帝重用漢族儒生王肅、李安世、李沖制定官制與重農良法；其後孝明帝時漢人官員盧同定「勳簿制」防竊冒軍功、崔亮定「停年格」按年資升遷。",
+    "keyPoint": "北魏漢人儒臣推動制度建設",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
+  },
+  {
+    "id": "wj-19",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "match",
+    "category": "東晉士族興起",
+    "isHot": true,
+    "dseYears": [
+      "2023",
+      "2021",
+      "2017",
+      "2014"
+    ],
+    "question": "將東晉先後執掌軍政大權的「四大家族」與代表重臣配對：",
+    "pairs": [
+      {
+        "left": "琅邪王氏",
+        "right": "晉元帝時王導、王敦"
+      },
+      {
+        "left": "潁川庾氏",
+        "right": "晉成帝、康帝時庾亮"
+      },
+      {
+        "left": "譙國桓氏",
+        "right": "晉穆帝、簡文帝時桓溫"
+      },
+      {
+        "left": "陳郡謝氏",
+        "right": "晉孝武帝時謝安"
+      }
+    ],
+    "explanation": "東晉初年至末年，王、庾、桓、謝四大家族相繼把持朝中軍政大權並控制荊、揚重鎮，進一步強化「上品無寒門，下品無世族」局面。",
+    "keyPoint": "東晉四大家族相繼掌權",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-20",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "match",
+    "category": "南朝士族沒落",
+    "isHot": true,
+    "dseYears": [
+      "2025",
+      "2019",
+      "2014"
+    ],
+    "question": "將南朝四代開國君主與其出身或壓制士族之舉配對：",
+    "pairs": [
+      {
+        "left": "劉宋・劉裕",
+        "right": "貧民入北府軍・重用典籤行土斷"
+      },
+      {
+        "left": "南齊・蕭道成",
+        "right": "自稱布衣素族・不可違舍人命"
+      },
+      {
+        "left": "南梁・蕭衍",
+        "right": "僑人寒門・廢30歲限設五經博士"
+      },
+      {
+        "left": "南陳・陳霸先",
+        "right": "家貧平亂掌權・沿用嚴謹考核"
+      }
+    ],
+    "explanation": "宋齊梁陳四朝開國君主皆出身寒門，即位後藉重用寒門、革新選仕及土斷法等手段削弱士族權勢。",
+    "keyPoint": "南朝四代寒門君主持續壓制士族",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q01",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2021"
+    ],
+    "question": "北魏均田制中丁男授露田多少畝？",
+    "options": [
+      "40畝",
+      "20畝",
+      "50畝",
+      "80畝"
+    ],
+    "answer": 0,
+    "explanation": "均田制規定15歲以上丁男授露田40畝、桑田20畝，婦女授露田20畝。",
+    "keyPoint": "丁男露田40畝、桑田20畝",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q02",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2021",
+      "2017"
+    ],
+    "question": "孝文帝規定幾歲以下鮮卑人須說漢語？",
+    "options": [
+      "20歲",
+      "30歲",
+      "40歲",
+      "50歲"
+    ],
+    "answer": 1,
+    "explanation": "「斷北語」規定30歲以下鮮卑人須改說漢語，30歲以上容許慢慢適應。",
+    "keyPoint": "斷北語以30歲為界",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q03",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "mc",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2023",
+      "2015"
+    ],
+    "question": "北魏班祿制下官員貪贓逾多少處死？",
+    "options": [
+      "半匹帛",
+      "兩匹帛",
+      "一匹帛",
+      "十匹帛"
+    ],
+    "answer": 2,
+    "explanation": "班祿制嚴禁貪污，凡貪贓超過一匹帛者判處死刑。",
+    "keyPoint": "貪贓逾一匹帛處死",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q04",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "士族萌芽",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2017"
+    ],
+    "question": "西晉占田制准一品官員佔田多少頃？",
+    "options": [
+      "20頃",
+      "30頃",
+      "40頃",
+      "50頃"
+    ],
+    "answer": 3,
+    "explanation": "西晉占田令准一品官員佔田50頃，每品遞減5頃。",
+    "keyPoint": "占田制一品佔田50頃",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q05",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "mc",
+    "category": "士庶分野",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2021",
+      "2014"
+    ],
+    "question": "東晉士族子弟滿幾歲即可出任清官？",
+    "options": [
+      "15歲",
+      "20歲",
+      "25歲",
+      "30歲"
+    ],
+    "answer": 1,
+    "explanation": "東晉士族憑祖蔭20歲可任清官，寒門須滿30歲方可任濁官或投軍。",
+    "keyPoint": "士族20歲任清官，寒門30歲任濁官",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q06",
+    "era": "古代史：魏晉南北朝",
+    "topic": "北魏孝文帝漢化",
+    "type": "match",
+    "category": "漢化政策與成敗",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2023",
+      "2019"
+    ],
+    "question": "配對孝文帝改漢姓前後的鮮卑姓氏：",
+    "pairs": [
+      {
+        "left": "拓跋氏",
+        "right": "元氏"
+      },
+      {
+        "left": "獨孤氏",
+        "right": "劉氏"
+      },
+      {
+        "left": "尉遲氏",
+        "right": "尉氏"
+      },
+      {
+        "left": "步六孤氏",
+        "right": "陸氏"
+      }
+    ],
+    "explanation": "孝文帝下令將全國118個鮮卑複姓改為漢姓單字，促鮮卑融入漢族。",
+    "keyPoint": "118鮮卑複姓改漢姓",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q07",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "match",
+    "category": "東晉士族興起",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2023",
+      "2021",
+      "2014"
+    ],
+    "question": "配對東晉南朝士族與文化專稱：",
+    "pairs": [
+      {
+        "left": "四大僑姓",
+        "right": "王謝袁蕭"
+      },
+      {
+        "left": "江東四大士族",
+        "right": "朱張顧陸"
+      },
+      {
+        "left": "東晉四大家族",
+        "right": "王謝桓庾"
+      },
+      {
+        "left": "南朝清談三玄",
+        "right": "老莊周易"
+      }
+    ],
+    "explanation": "王導撮合四大僑姓與江東四大士族；四大家族掌東晉軍政；南朝士族則醉心三玄清談。",
+    "keyPoint": "東晉南朝士族與文化關鍵組合",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
+  },
+  {
+    "id": "wj-q08",
+    "era": "古代史：魏晉南北朝",
+    "topic": "東晉南朝士族寒門",
+    "type": "match",
+    "category": "東晉士族政治利弊",
+    "isHot": true,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2019"
+    ],
+    "question": "配對魏晉南北朝關鍵事件與主導人物：",
+    "pairs": [
+      {
+        "left": "永嘉之亂",
+        "right": "西晉懷帝被擄"
+      },
+      {
+        "left": "庚戌土斷",
+        "right": "晉哀帝時桓溫"
+      },
+      {
+        "left": "義熙土斷",
+        "right": "晉安帝時劉裕"
+      },
+      {
+        "left": "侯景之亂",
+        "right": "東魏降將侯景"
+      }
+    ],
+    "explanation": "永嘉之亂致西晉覆亡；桓溫與劉裕分主庚戌、義熙土斷；侯景之亂重創南朝士族莊園。",
+    "keyPoint": "魏晉南北朝四大轉折事件",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "st-01",
@@ -2380,7 +4249,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "隋代三省分別為內史省（起草詔令，長官內史令）、門下省（審核詔令，長官納言）及尚書省（執行詔令，長官尚書令，下置吏、民、禮、兵、刑、工六部）。中書省、侍中、戶部及政事堂均為唐代名稱與制度。",
-    "keyPoint": "隋代設內史省（內史令）、門下省（納言）、尚書省（尚書令，下置吏民禮兵刑工六部），並合稱三省長官為宰相以互相制衡。"
+    "keyPoint": "隋代設內史省（內史令）、門下省（納言）、尚書省（尚書令，下置吏民禮兵刑工六部），並合稱三省長官為宰相以互相制衡。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-02",
@@ -2404,7 +4277,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "開皇三年，隋文帝採納楊尚希建議，廢除「州郡縣三級制」，廢置 500 多個郡，裁減 1/3 地方官員，改行「州縣二級制」，全國設約 190 州（長官刺史）、1200 縣（長官縣令），精簡架構並減省官費。",
-    "keyPoint": "楊尚希建議改行州縣二級制：廢 500 多郡、裁減 1/3 地方官、設約 190 州及 1200 縣。"
+    "keyPoint": "楊尚希建議改行州縣二級制：廢 500 多郡、裁減 1/3 地方官、設約 190 州及 1200 縣。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "st-03",
@@ -2428,7 +4305,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "隋文帝推行「大索貌閱」（當面對照相貌核實戶口）及大開「相糾之科」，又採納高熲建議行「輸籍法」，按資產編定戶等，每年正月五日重查戶口，清查出 164 萬逃亡人口（當中 44 萬壯丁），全國編戶由開皇初年 350 萬戶增至煬帝時 890 萬戶。",
-    "keyPoint": "大索貌閱＋高熲「輸籍法」清查出 164 萬逃亡人口（44 萬壯丁），編戶由 350 萬增至 890 萬戶。"
+    "keyPoint": "大索貌閱＋高熲「輸籍法」清查出 164 萬逃亡人口（44 萬壯丁），編戶由 350 萬增至 890 萬戶。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-04",
@@ -2436,7 +4317,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "開皇之治",
     "type": "mc",
     "category": "人物制度",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2022",
       "2020",
@@ -2451,7 +4332,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "官倉（如太倉、河陽倉、黎陽倉、常平倉）設於首都及關中一帶，儲備稅糧供朝廷之需；義倉又稱社倉，設於基層鄉村，按「輸籍法」戶等捐納（上戶不過一石、中戶七斗、下戶四斗）以備荒年。開皇後期全國儲糧達數百萬至逾千萬石，足用 50 至 60 年。",
-    "keyPoint": "孫平建議設官倉（供朝廷）與義倉／社倉（按戶等捐糧備荒），儲糧足用 50 至 60 年。"
+    "keyPoint": "孫平建議設官倉（供朝廷）與義倉／社倉（按戶等捐糧備荒），儲糧足用 50 至 60 年。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-05",
@@ -2475,7 +4360,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "隋文帝廢除魏晉以來的「九品中正制」，開皇七年行「貢舉」，令各州每年保舉「文章華美」的 3 名貢士到中央考秀才、明經科，開皇十八年又以「志行修謹」「清平幹濟」取仕，平抑門第，是為「科舉制」的雛形（正式確立在唐太宗時期）。",
-    "keyPoint": "隋文帝廢九品中正制、行貢舉開科取仕，屬「科舉制雛形」，打破世族壟斷。"
+    "keyPoint": "隋文帝廢九品中正制、行貢舉開科取仕，屬「科舉制雛形」，打破世族壟斷。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-06",
@@ -2483,7 +4372,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "開皇之治",
     "type": "mc",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2022",
       "2020",
@@ -2498,7 +4387,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "隋文帝命柳彧巡查河北 52 州，罷免貪官 200 人，並表揚廉官公孫景茂、房恭懿等；開皇三年命蘇威、牛弘把 1800 條罪名減省至 12 篇 500 條成《開皇律》，廢除梟首、車裂、宮刑等酷刑，只留笞、杖、徒、流、死五刑。",
-    "keyPoint": "柳彧巡查河北 52 州罷貪官 200 人；蘇威、牛弘修《開皇律》減至 12 篇 500 條、定五刑。"
+    "keyPoint": "柳彧巡查河北 52 州罷貪官 200 人；蘇威、牛弘修《開皇律》減至 12 篇 500 條、定五刑。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-07",
@@ -2524,7 +4417,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "唐太宗於門下省增設「政事堂」，讓宰相在中書省起草詔令前先合議，並設「廊下食」讓宰相會後共食，能集思廣益、提升政令質素、增加溝通以減少封駁衝突及提升施政效率。同時擴大宰相集團，凡帶「同中書門下平章事」等銜者皆可入議。",
-    "keyPoint": "貞觀增設政事堂與「廊下食」，兼具集思廣益、減少封駁衝突及提升效率三大效能。"
+    "keyPoint": "貞觀增設政事堂與「廊下食」，兼具集思廣益、減少封駁衝突及提升效率三大效能。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-08",
@@ -2548,7 +4445,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "貞觀均田制不授田予女子以減輕朝廷壓力，丁男 18 歲授口分田 80 畝（60 歲或死後歸還）及永業田 20 畝，另授田予篤疾、廢疾（40 畝）及寡妻妾（30 畝），並以寬鄉遙授狹鄉。租庸調制田租降為粟 2 石（比隋少 1 石），稅率僅 40 稅 1；損免制度為災損 4/10 免租、6/10 免租調、7/10 免租庸調。",
-    "keyPoint": "貞觀田稅改良：不授女子田、口分田 60 歲歸還、田租粟 2 石（40 稅 1）、災損 4/6/7 成減免。"
+    "keyPoint": "貞觀田稅改良：不授女子田、口分田 60 歲歸還、田租粟 2 石（40 稅 1）、災損 4/6/7 成減免。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-09",
@@ -2572,7 +4473,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "唐太宗在全國十道設 634 個折衝府，最鼎盛時有 40 至 60 萬府兵，奉行「關中本位」政策，把全國 80% 折衝府、40% 府兵集中於關中（如關內道有 285 個，江南道僅 5 個），形成「居重馭輕」「舉天下不敵關中」的內重外輕格局，並沿襲兵農合一與兵將分離原則。",
-    "keyPoint": "貞觀府兵制設 634 個折衝府，80% 折衝府與 40% 府兵集中關中（關內 285 vs 江南 5），達致「居重馭輕」。"
+    "keyPoint": "貞觀府兵制設 634 個折衝府，80% 折衝府與 40% 府兵集中關中（關內 285 vs 江南 5），達致「居重馭輕」。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "st-10",
@@ -2597,7 +4502,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "唐太宗命顏師古編《五經定本》、孔穎達編《五經正義》為科舉指定讀本；科舉設明經（經典義理）、進士（詩詞歌賦）兩科，均考「時務策」，授官前須通過「吏部試」考核「身言書判」。又命高士廉編《氏族志》（收 293 姓，李氏第一等）平抑門第；設弘文館藏書 20 萬餘卷，並允外國留學生應考「賓貢進士」及留唐任官。",
-    "keyPoint": "貞觀確立科舉（五經正義、吏部試身言書判）、編《氏族志》平抑門第、允外國留學生考賓貢進士。"
+    "keyPoint": "貞觀確立科舉（五經正義、吏部試身言書判）、編《氏族志》平抑門第、允外國留學生考賓貢進士。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-11",
@@ -2620,7 +4529,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "武后時大肆賣官（交 30 萬即任斜封官），京官由太宗時 643 人暴增至 17000 多人，員外官亦有 2000 餘人，且廢除吏部試。玄宗即位後罷免斜封官、親自考課罷免 200 多名縣令、開元四年令縣令加考「策試」；依張九齡議實行京官與地方官互調；重設吏部試並規定明經、進士科每年及第不得超過 100 人。",
-    "keyPoint": "開元整頓吏治與科舉：罷斜封官、縣令加考策試、張九齡議京外互調、重設吏部試並限及第 100 人。"
+    "keyPoint": "開元整頓吏治與科舉：罷斜封官、縣令加考策試、張九齡議京外互調、重設吏部試並限及第 100 人。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-12",
@@ -2643,7 +4556,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "玄宗命宇文融清查土地與戶口（重新附籍免 6 年賦稅），收編 80 多萬逃戶使全國編戶增至 840 萬戶；命裴耀卿行「漕運分段法」（藉永濟渠 3 年運 700 萬石至關中，三門峽改陸運 18 里）；命韋堅修廣運潭；又禁教節用，勒令 12000 名僧尼還俗納入課稅戶。",
-    "keyPoint": "開元經濟三柱：宇文融括戶（收編 80 多萬逃戶）、裴耀卿漕運分段法＋韋堅廣運潭、裁汰 12000 僧尼還俗。"
+    "keyPoint": "開元經濟三柱：宇文融括戶（收編 80 多萬逃戶）、裴耀卿漕運分段法＋韋堅廣運潭、裁汰 12000 僧尼還俗。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-13",
@@ -2655,8 +4572,8 @@ window.BUILTIN_QUESTIONS = [
     "dseYears": [
       "2022",
       "2020",
-      "2014",
       "2014 SP",
+      "2014",
       "2011 SP"
     ],
     "question": "比較隋文帝、唐太宗與唐玄宗三帝的晚年失政及其後果，下列哪項評價最為公允？",
@@ -2668,7 +4585,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "隋文帝晚年疑心漸重，貶殺高熲、賀若弼、史萬歲等功臣，建仁壽宮，廢太學並減國子監生至 70 人，刑法嚴苛，更聽信楊素改立楊廣而埋亡國之禍；唐玄宗晚年寵信李林甫、楊國忠，沉迷女色、窮兵黷武，釀成安史之亂；惟唐太宗晚年能及時自省，撰《帝範》十二篇（含〈崇儉〉〈閱武〉）告誡太子，未致大錯。",
-    "keyPoint": "三帝晚年失政比較：文帝立楊廣致速亡、玄宗釀安史之亂，唯太宗能自省撰《帝範》十二篇未致大錯。"
+    "keyPoint": "三帝晚年失政比較：文帝立楊廣致速亡、玄宗釀安史之亂，唯太宗能自省撰《帝範》十二篇未致大錯。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "st-14",
@@ -2676,7 +4597,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂背景",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2021",
@@ -2693,7 +4614,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "開元十一年唐玄宗採張說議改行募兵制，原募 12/13 萬彍騎駐京並設十大兵鎮募長征健兒。至天寶年間，中央彍騎減至約 8 萬且缺乏訓練，而邊鎮兵力高達 48 萬（為中央 6 倍），當中安祿山一人兼領平盧、范陽、河東三鎮節度使，擁兵 18 萬，兵力凌駕中央。",
-    "keyPoint": "天寶兵力失衡：中央彍騎減至約 8 萬 vs 邊鎮 48 萬（6 倍），安祿山兼平盧、范陽、河東三鎮擁兵 18 萬。"
+    "keyPoint": "天寶兵力失衡：中央彍騎減至約 8 萬 vs 邊鎮 48 萬（6 倍），安祿山兼平盧、范陽、河東三鎮擁兵 18 萬。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "st-15",
@@ -2701,7 +4626,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂背景",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2021",
@@ -2718,7 +4643,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "李林甫自開元 22 年起任相 19 年，為鞏固相位、杜絕邊將入相，建議任用不識文字的胡將為節度使並稱許安祿山，促成胡將勢大（惟其天寶 11 年遭逐時亂事未起，屬催化作用）。楊國忠憑楊貴妃寵愛任相，身兼 40 餘職、兩伐南詔損兵 20 萬，又屢控安祿山謀反並抄其私宅，造成「將相不和」，安祿山遂以「討楊國忠」為名於范陽起兵。",
-    "keyPoint": "李林甫用胡將以絕「出將入相」、推舉安祿山；楊國忠與安祿山「將相不和」激起天寶 14 年范陽之變。"
+    "keyPoint": "李林甫用胡將以絕「出將入相」、推舉安祿山；楊國忠與安祿山「將相不和」激起天寶 14 年范陽之變。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "st-16",
@@ -2726,7 +4655,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂影響與唐代衰亡",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2021",
@@ -2744,7 +4673,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "唐室姑息招降安史餘部，冊封李懷仙（盧龍）、田承嗣（魏博）、李寶臣（成德）為「河北三鎮」，屬「河朔割據型」，自設「留後」父死子繼，終唐 57 人中僅 4 人朝廷委任、作亂 65 次。其餘三類為「中原防遏型」（宣武、昭義、河東等）、「邊疆御邊型」（鳳翔、朔方、安南、西川等）及「東南財源型」（浙東、浙西、荊南等）。",
-    "keyPoint": "四類藩鎮：河朔割據型（河北三鎮，57 人僅 4 人朝廷委任）、中原防遏型、邊疆御邊型、東南財源型。"
+    "keyPoint": "四類藩鎮：河朔割據型（河北三鎮，57 人僅 4 人朝廷委任）、中原防遏型、邊疆御邊型、東南財源型。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "st-17",
@@ -2752,7 +4685,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂影響與唐代衰亡",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2017",
@@ -2769,7 +4702,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "肅宗命李輔國掌禁軍開宦官掌兵先例，代宗命魚朝恩掌神策軍並任樞密使；代宗至唐亡 12 帝中 8 帝為宦官擁立，憲宗、敬宗被弒；順宗「永貞革新」被俱文珍逼迫「永貞內禪」，文宗「甘露之變」敗於仇士良。牛李黨爭（歷憲、穆、武、宣四朝近 40 年）：牛黨（牛僧孺、李宗閔，寒門主和，勾結王守澄）vs 李黨（李德裕，高門主戰，拉攏吐突承璀）。",
-    "keyPoint": "宦官擁立 8 帝（永貞內禪、甘露之變）；牛黨寒門主和（王守澄）vs 李黨高門主戰（吐突承璀），歷近 40 年。"
+    "keyPoint": "宦官擁立 8 帝（永貞內禪、甘露之變）；牛黨寒門主和（王守澄）vs 李黨高門主戰（吐突承璀），歷近 40 年。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "st-18",
@@ -2777,7 +4714,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "唐代延祚原因",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2011 SP"
@@ -2791,7 +4728,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "德宗採楊炎議行「兩稅法」（夏秋兩季徵稅、以「量出為入」為原則、按居所資產定戶等），使課稅戶由 120 萬增至 300 萬，年收入由 1200 萬貫增至 3000 多萬貫。代宗命劉晏改漕運（改徵夫為僱傭、武官押運，年轉粟 110 萬石、儲糧 300 萬斛）及改鹽法（鹽利增 10 多倍，大曆年間鹽利佔全國 1200 萬貫收入大半）。",
-    "keyPoint": "楊炎「兩稅法」（量出為入）：課稅戶 120 萬→300 萬、收入 1200 萬貫→3000 多萬貫；劉晏改漕運及鹽法。"
+    "keyPoint": "楊炎「兩稅法」（量出為入）：課稅戶 120 萬→300 萬、收入 1200 萬貫→3000 多萬貫；劉晏改漕運及鹽法。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "st-19",
@@ -2808,7 +4749,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "隋代「南北大運河」全線五段——廣通渠、永濟渠、通濟渠、山陽瀆（邗溝）及江南河，均是由隋文帝在開皇年間先後開鑿完成的。",
     "answer": false,
     "explanation": "錯誤。隋文帝僅修建引渭水至潼關的「廣通渠」以改善首都大興水利及運糧；其餘四段（永濟渠、通濟渠、山陽瀆、江南河）均由隋煬帝在廣通渠基礎上修建，最終貫穿南北形成大運河。",
-    "keyPoint": "隋文帝只修廣通渠；永濟渠、通濟渠、山陽瀆、江南河為隋煬帝所建。"
+    "keyPoint": "隋文帝只修廣通渠；永濟渠、通濟渠、山陽瀆、江南河為隋煬帝所建。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-20",
@@ -2826,7 +4771,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "唐太宗命房玄齡、杜如晦、長孫無忌等以《開皇律》為藍本修訂《貞觀律》，規定中央死刑執行前須經「五覆奏」，地方死刑則須「三覆奏」，貞觀四年全國死刑人數僅 29 人。",
     "answer": true,
     "explanation": "正確。《貞觀律》共 12 篇 500 條，廢除隋末鞭背、斷趾等肉刑，把 92 條斬首改流刑、71 條流刑改徒刑，並確立中央「五覆奏」、地方「三覆奏」制度，體現仁恩慎刑原則，貞觀四年死刑僅 29 人，社會「夜不閉門」。",
-    "keyPoint": "《貞觀律》採中央五覆奏、地方三覆奏，廢隋末酷刑，貞觀四年死刑僅 29 人。"
+    "keyPoint": "《貞觀律》採中央五覆奏、地方三覆奏，廢隋末酷刑，貞觀四年死刑僅 29 人。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-21",
@@ -2834,7 +4783,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "開元之治",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2025",
       "2021",
@@ -2843,7 +4792,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "唐玄宗開元年間沿襲唐太宗擴大宰相集團的做法，廣泛向朝臣授予「同中書門下平章事」及「參知政事」等職銜，以進一步增加政事堂議事人數。",
     "answer": false,
     "explanation": "錯誤。擴大宰相集團是唐太宗的做法；唐玄宗開元年間反而「限制宰相人數」，規定只有中書令、侍中、尚書令三位三省長官為宰相，把宰相人數限於 3 人之內，以提升施政效率。",
-    "keyPoint": "宰相人數演變：文帝確立三省長官為相 → 太宗擴大宰相集團 → 玄宗限制宰相於 3 人之內。"
+    "keyPoint": "宰相人數演變：文帝確立三省長官為相 → 太宗擴大宰相集團 → 玄宗限制宰相於 3 人之內。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "st-22",
@@ -2851,7 +4804,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂背景",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2021",
@@ -2861,7 +4814,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "唐玄宗初設十大兵鎮時，節度使任命原奉行「不久任、不兼統、不遙領」原則且只掌軍權；後來制度變質致鎮將權重，實與唐玄宗晚年怠政放任有莫大關係。",
     "answer": true,
     "explanation": "正確。開元初年設節度使本為保衛邊境、應對府兵制敗壞，且嚴守「不久任、不兼統、不遙領」原則，不兼民政財政。惟玄宗晚年怠政，漠視彍騎素質下降，並打破原則容許安祿山兼領三鎮且兼理民政財政司法，終致制度變質。",
-    "keyPoint": "節度使原守「不久任、不兼統、不遙領」，制度變質與玄宗晚年怠政放任密不可分。"
+    "keyPoint": "節度使原守「不久任、不兼統、不遙領」，制度變質與玄宗晚年怠政放任密不可分。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "st-23",
@@ -2869,7 +4826,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂影響與唐代衰亡",
     "type": "tf",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2021",
@@ -2879,7 +4836,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "安史之亂雖重創北方農村，但因唐室迅速恢復戶籍清查，全國編戶僅由天寶十四年的 891 萬戶微跌至代宗年間的 700 萬戶，租庸調制得以如常運作。",
     "answer": false,
     "explanation": "錯誤。安史亂後戶籍散失嚴重，全國總戶數由天寶十四年的 891 萬戶（5200 萬人）暴跌 600 萬戶至代宗年間僅餘 293 萬戶（1600 萬人，人口大跌 3600 萬），均田制與租庸調制全面崩潰，國庫空虛。",
-    "keyPoint": "安史之亂致全國戶數由 891 萬暴跌至 293 萬（人口 5200 萬→1600 萬），均田與租庸調崩潰。"
+    "keyPoint": "安史之亂致全國戶數由 891 萬暴跌至 293 萬（人口 5200 萬→1600 萬），均田與租庸調崩潰。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-24",
@@ -2887,7 +4848,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "唐代延祚原因",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2011 SP"
@@ -2895,7 +4856,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "安史亂後唐朝仍能延祚百餘年，除了藩鎮之間形成「以藩制藩」的互相牽制局面外，亦有賴張巡、許遠堅守睢陽保全江淮財源，以及憲宗「元和中興」、宣宗「大中暫治」等君主銳意圖強。",
     "answer": true,
     "explanation": "正確。唐代延祚百年乃多因促成：軍事上中原防遏型與邊疆御邊型牽制河朔割據型（「以藩制藩」）；政治上有憲宗「元和中興」與宣宗「大中暫治」；經濟上有張巡、許遠守睢陽及魯炅守南陽保住江南財源（韓愈稱「賦出天下，而江南居十九」），再配合兩稅法、劉晏改革及莊園經濟救濟社會。",
-    "keyPoint": "唐代延祚四大支柱：藩鎮互制、君主圖強（元和中興／大中暫治）、江南經濟支持、經濟改革奏效。"
+    "keyPoint": "唐代延祚四大支柱：藩鎮互制、君主圖強（元和中興／大中暫治）、江南經濟支持、經濟改革奏效。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "st-25",
@@ -2930,7 +4895,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "隋文帝唯才是用：高熲助滅陳並倡輸籍法；長孫晟以遠交近攻、離強合弱計分化突厥為東西突厥；牛弘修《開皇律》、《五禮》、議定雅樂及倡徵集圖書（獻書一卷賞縑一匹）；柳彧巡查河北 52 州罷貪官 200 人。",
-    "keyPoint": "開皇四大名臣：高熲（輸籍法）、長孫晟（分化突厥）、牛弘（律法禮樂圖書）、柳彧（澄清吏治）。"
+    "keyPoint": "開皇四大名臣：高熲（輸籍法）、長孫晟（分化突厥）、牛弘（律法禮樂圖書）、柳彧（澄清吏治）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-26",
@@ -2966,7 +4935,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "唐太宗不問出身唯才是用：魏徵為李建成舊部，直諫 200 多次並被譽為「人鏡」；房玄齡與杜如晦並稱「房謀杜斷」，裁汰冗員至 643 人並修《晉書》；李靖任黜陟大使並率軍降東突厥、平吐谷渾；侯君集滅高昌設安西都護府。",
-    "keyPoint": "貞觀名臣分工明確：魏徵（納諫）、房玄齡（裁冗員／修史）、李靖（黜陟／征突厥）、侯君集（滅高昌）。"
+    "keyPoint": "貞觀名臣分工明確：魏徵（納諫）、房玄齡（裁冗員／修史）、李靖（黜陟／征突厥）、侯君集（滅高昌）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-27",
@@ -3000,7 +4973,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "開元名臣各展所長：張九齡（嶺南書生）倡京外互調打破「重京官、輕外任」並識破安祿山；張說於開元 11 年倡改募兵制，並修《唐六典》與《開元禮》；宇文融清查田戶收編 80 多萬逃戶；裴耀卿行漕運分段法大幅提升運糧量。",
-    "keyPoint": "開元四大骨幹：張九齡（京外互調／直諫）、張說（募兵制／唐六典）、宇文融（括戶）、裴耀卿（漕運分段法）。"
+    "keyPoint": "開元四大骨幹：張九齡（京外互調／直諫）、張說（募兵制／唐六典）、宇文融（括戶）、裴耀卿（漕運分段法）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-28",
@@ -3034,7 +5011,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "三朝制度一脈相承：地方由州縣二級制發展至十道（巡察使）與十五道（採訪使）；兵制由府兵制、關中本位演變為募兵制與十大兵鎮；考試由開科取仕雛形至確立科舉再到整頓限額；藏書亦由徵書三萬卷、弘文館二十萬卷發展至集賢院四萬八千卷。",
-    "keyPoint": "溫習隋唐治世宜按政、經、軍、文教四大範疇橫向對比開皇、貞觀、開元三朝的承襲與革新。"
+    "keyPoint": "溫習隋唐治世宜按政、經、軍、文教四大範疇橫向對比開皇、貞觀、開元三朝的承襲與革新。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "st-29",
@@ -3042,7 +5023,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂影響與唐代衰亡",
     "type": "match",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2021",
@@ -3070,7 +5051,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "四類藩鎮中，僅「河朔割據型」長期割據對抗中央；「中原防遏型」雖曾作亂 52 次（大體效忠）但肩負防驕藩、護漕運之責；「邊疆御邊型」前身為十大兵鎮，駐兵抗外患（亦曾作亂 42 次如涇原兵變）；「東南財源型」則為唐室提供核心財源（僅作亂 12 次）。",
-    "keyPoint": "四類藩鎮各具功能與影響，既造成割據與軍費負擔，同時亦構成「以藩制藩」的延祚結構。"
+    "keyPoint": "四類藩鎮各具功能與影響，既造成割據與軍費負擔，同時亦構成「以藩制藩」的延祚結構。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "st-30",
@@ -3104,7 +5089,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "德宗採楊炎議行兩稅法；代宗命劉晏改漕運及鹽法；憲宗採杜黃裳議討伐跋扈藩鎮成「元和中興」；唐末黃巢之亂後，舊部朱溫降唐受封宣武節度使，趁亂兼併他鎮並應宰相崔胤之召入京誅宦官，最終篡唐滅亡。",
-    "keyPoint": "中晚唐延祚靠楊炎、劉晏、杜黃裳（憲宗）及宣宗；唐室最終因黃巢之亂打破藩鎮互制、死於強藩朱溫之手。"
+    "keyPoint": "中晚唐延祚靠楊炎、劉晏、杜黃裳（憲宗）及宣宗；唐室最終因黃巢之亂打破藩鎮互制、死於強藩朱溫之手。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "st-q01",
@@ -3128,7 +5117,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "隋文帝採納高熲建議行「輸籍法」，按資產編定戶等並每年正月五日重查戶口。",
-    "keyPoint": "高熲倡「輸籍法」，清查隱戶增加國庫收入。"
+    "keyPoint": "高熲倡「輸籍法」，清查隱戶增加國庫收入。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "st-q02",
@@ -3152,7 +5145,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "唐太宗命房玄齡裁汰中央冗員，只保留 643 位官員，確保吏治清明。",
-    "keyPoint": "房玄齡裁中央冗員，僅保留 643 位官員。"
+    "keyPoint": "房玄齡裁中央冗員，僅保留 643 位官員。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-q03",
@@ -3160,7 +5157,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "貞觀之治",
     "type": "mc",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "isQuick": true,
     "dseYears": [
       "2020",
@@ -3175,7 +5172,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "貞觀 15 年唐太宗派文成公主嫁予吐蕃國王松贊干布，兩國自此交好。",
-    "keyPoint": "貞觀 15 年文成公主和親吐蕃松贊干布。"
+    "keyPoint": "貞觀 15 年文成公主和親吐蕃松贊干布。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-q04",
@@ -3199,7 +5200,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "張九齡曾戒玄宗勿重用李林甫並指安祿山「貌有反相」，惟開元 24 年反遭罷相。",
-    "keyPoint": "張九齡識破安祿山「貌有反相」，開元 24 年被罷相。"
+    "keyPoint": "張九齡識破安祿山「貌有反相」，開元 24 年被罷相。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-q05",
@@ -3207,7 +5212,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂背景",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -3223,7 +5228,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "安祿山兼領平盧、范陽、河東三鎮節度使，擁兵 18 萬，兵力凌駕中央。",
-    "keyPoint": "安祿山兼領平盧、范陽、河東三鎮，擁兵 18 萬。"
+    "keyPoint": "安祿山兼領平盧、范陽、河東三鎮，擁兵 18 萬。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-q06",
@@ -3231,7 +5240,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂影響與唐代衰亡",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -3247,7 +5256,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "安史期間太子李亨在靈武由李輔國擁立為肅宗，命其掌禁軍，開宦官掌兵先例。",
-    "keyPoint": "肅宗命宦官李輔國掌禁軍，開唐代宦官掌兵先例。"
+    "keyPoint": "肅宗命宦官李輔國掌禁軍，開唐代宦官掌兵先例。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "st-q07",
@@ -3282,7 +5295,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "開皇四大核心史例分別對應楊尚希、高熲輸籍法、孫平糧倉及蘇威牛弘《開皇律》。",
-    "keyPoint": "記熟「政策 Point ↔ 人名／制度」可快速應對必答及比較題。"
+    "keyPoint": "記熟「政策 Point ↔ 人名／制度」可快速應對必答及比較題。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "st-q08",
@@ -3317,7 +5334,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "貞觀之治於政、軍、文教與納諫皆有鮮明代表史例。",
-    "keyPoint": "貞觀必背史例：政事堂、634 折衝府、五經正義與吏部試、魏徵直諫。"
+    "keyPoint": "貞觀必背史例：政事堂、634 折衝府、五經正義與吏部試、魏徵直諫。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-q09",
@@ -3325,7 +5346,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "安史之亂影響與唐代衰亡",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -3352,7 +5373,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "安史亂後四大禍患分別由河北三鎮、永貞／甘露之變、牛李黨爭及回紇吐蕃印證。",
-    "keyPoint": "晚唐衰亡四線索：藩鎮、宦官、黨爭、外患（再加黃巢民變）。"
+    "keyPoint": "晚唐衰亡四線索：藩鎮、宦官、黨爭、外患（再加黃巢民變）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "st-q10",
@@ -3360,7 +5385,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "唐代延祚原因",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -3386,7 +5411,1428 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "唐代延祚百餘年有賴君主中興、兩稅法、劉晏改革及江南財源支撐。",
-    "keyPoint": "延祚必背史例：元和中興／大中暫治、楊炎兩稅法、劉晏改革、東南八鎮 3000 萬緡。"
+    "keyPoint": "延祚必背史例：元和中興／大中暫治、楊炎兩稅法、劉晏改革、東南八鎮 3000 萬緡。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "sg-01",
+    "era": "古代史：兩宋",
+    "topic": "宋代集權背景",
+    "type": "mc",
+    "category": "背景",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2019",
+      "2012PP",
+      "2012",
+      "2010SP"
+    ],
+    "question": "歐陽修於《新五代史》評馮道「其可謂無廉恥者矣」，主要反映五代時期哪項政治弊病？",
+    "options": [
+      "地方場院盈利不上貢中央",
+      "文臣忠君精神淪喪，政局君弱臣強",
+      "台諫官員恣意彈劾宰相",
+      "宦官長期監軍導致軍心渙散"
+    ],
+    "answer": 1,
+    "explanation": "五代54年間歷經8姓13君，馮道曾侍奉「5朝8姓11君」並自號「長樂老」，反映文臣失節、君弱臣強，促使宋太祖立國後削弱臣權。",
+    "keyPoint": "五代君弱臣強：54年8姓13君、馮道侍5朝8姓11君",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-02",
+    "era": "古代史：兩宋",
+    "topic": "宋代集權背景",
+    "type": "mc",
+    "category": "背景",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2019",
+      "2012",
+      "2010SP"
+    ],
+    "question": "下列哪項最能說明北宋初年面臨「方鎮太重」與「財政獨立」的歷史背景？",
+    "options": [
+      "宋太祖僅花兩年便平定南方十國",
+      "安史之亂後地方賦稅悉數上繳中央",
+      "十國割據近百年且設「場院」自留利潤",
+      "十國國祚最長者僅十二年，軍力微弱"
+    ],
+    "answer": 2,
+    "explanation": "十國多為唐末藩鎮，吳越國祚長達71年（閩國最短亦12年），北宋耗時近20年始滅十國；且安史後200年賦稅留州，十國「場院」利潤亦不上貢中央。",
+    "keyPoint": "方鎮太重（十國割據）與財政獨立（賦稅留州、場院自留利潤）",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-03",
+    "era": "古代史：兩宋",
+    "topic": "宋代集權背景",
+    "type": "match",
+    "category": "背景",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2012PP"
+    ],
+    "question": "配對下列五代及北宋開國君主與其奪位經過：",
+    "pairs": [
+      {
+        "left": "後梁・朱溫",
+        "right": "唐末強藩，篡唐自立"
+      },
+      {
+        "left": "後晉・石敬瑭",
+        "right": "向契丹借兵推翻後唐"
+      },
+      {
+        "left": "後周・郭威",
+        "right": "後漢部將，被親信擁立稱帝"
+      },
+      {
+        "left": "北宋・趙匡胤",
+        "right": "960年陳橋兵變黃袍加身"
+      }
+    ],
+    "explanation": "五代武將屢憑軍力或部下擁立奪位，趙匡胤亦藉陳橋兵變迫周恭帝禪位，故立國後決意壓抑武將、實行中央集權。",
+    "keyPoint": "五代武將頻頻篡位與960年陳橋兵變",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-04",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017",
+      "2012PP"
+    ],
+    "question": "宋仁宗諫官范鎮言：「今中書主民，樞密院主兵，三司主財，各不相知。故財已匱而樞密院益兵不已，民已困而三司取財不已。」此語旨在批評北宋哪項弊端？",
+    "options": [
+      "二府三司互不統屬，政出多門而害民",
+      "宰相兼掌政軍財三權，權勢威脅皇權",
+      "地方通判與知州爭權，導致行政癱瘓",
+      "差遣官員任期過短，聽任胥吏擺布"
+    ],
+    "answer": 0,
+    "explanation": "北宋實行二府三司制分割中央職權，雖提升皇權，但各部門互不統屬、政情無法溝通，結果出現財政匱乏仍增兵、民困仍取財的擾民之策。",
+    "keyPoint": "二府三司制反面影響：政出多門、各不相知、害民擾民",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "sg-05",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017"
+    ],
+    "question": "與唐代三省六部制相比，下列哪項正確描述北宋宰相（同平章事）權力被削弱的情況？",
+    "options": [
+      "宰相仍統轄兵部，可隨意調動禁軍北伐",
+      "宰相統轄三司使，直接向皇帝呈報全國財政",
+      "宰相統轄門下省諫官，藉其糾繩天子過失",
+      "宰相須透過劄子「面取進止」，實只剩顧問權"
+    ],
+    "answer": 3,
+    "explanation": "北宋宰相「面取進止」僅剩顧問權；軍政歸樞密院（太宗命曹彬北伐而宰相李昉不知情）；財政歸「計相」三司使；台諫直屬天子反監察宰相。",
+    "keyPoint": "唐宋六大相權對比：削決策、軍政、財政、司法、用人、諫諍權",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
+  },
+  {
+    "id": "sg-06",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017",
+      "2011SP"
+    ],
+    "question": "關於北宋削弱相權與「官職差遣」制度的史實，下列哪項正確？",
+    "options": [
+      "宋太祖恢復「坐論之禮」，提高宰相議事地位",
+      "宋太祖設「參知政事」任薛居正、呂餘慶以分趙普之權",
+      "王安石變法時撤銷制置三司條例司以削弱相權",
+      "「差遣」屬終身久任制，讓地方官員熟悉政務"
+    ],
+    "answer": 1,
+    "explanation": "宋太祖廢「坐論之禮」改站對議事，設參知政事分趙普權；王安石則特設「制置三司條例司」收財權歸宰相；「差遣」多則3年、小則數月，常調反致官員聽任胥吏。",
+    "keyPoint": "參知政事分權、站對議事與官職差遣常調之弊",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-07",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017",
+      "2012PP"
+    ],
+    "question": "北宋台諫彈劾成風，對朝政造成深遠負面影響。下列哪項史例與其影響配對有誤？",
+    "options": [
+      "歐陽修等文臣彈劾罷免狄青——浪費軍事人才",
+      "范仲淹「慶曆新政」僅1年告終——不利推行改革",
+      "宋仁宗朝23位宰相全數被處死——朝廷無人可用",
+      "王安石「熙寧變法」引發近50年新舊黨爭——政風日壞"
+    ],
+    "answer": 2,
+    "explanation": "宋仁宗朝23位宰相中有13人被台諫彈劾下台，而非全數處死；且宋太祖立碑「不殺言官」，加上「辱台錢」與以彈劾論升遷，令彈劾成風。",
+    "keyPoint": "台諫三因（不殺言官、辱台錢、彈劾升遷）與反面影響",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "sg-08",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "tf",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017"
+    ],
+    "question": "北宋負責調動禁軍的「樞密使」大多由戰功赫赫的武將出任，以確保中央軍力強盛。",
+    "answer": false,
+    "explanation": "北宋實行「以文制武」，全朝73位樞密使中僅18人為武將出身，宋英宗後更無一人為武將。",
+    "keyPoint": "以文制武：73位樞密使僅18位武將，英宗後無武將",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-09",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017",
+      "2012PP"
+    ],
+    "question": "下列哪項最能說明北宋「壓抑武將、以文制武」政策導致軍事積弱？",
+    "options": [
+      "文臣范仲淹、韓琦禦西夏僅能議和，名將狄青任樞密使4年即被罷",
+      "宋太祖保留「殿前都點檢」一職，令石守信等宿將擁兵自重",
+      "北宋朝廷重用武將統軍，導致多宗禁軍將領發動兵變",
+      "宋仁宗破例取消宦官監軍，令狄青於廣西戰役慘敗"
+    ],
+    "answer": 0,
+    "explanation": "文人出身科舉、缺乏實戰經驗，故范仲淹、韓琦對西夏僅能議和，狄青亦遭文臣排擠罷免；太祖實已撤「殿前都點檢」；狄青平廣西因取消宦官監軍反而獲勝。",
+    "keyPoint": "以文制武致積弱：范仲淹韓琦議和、狄青被罷",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-10",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017"
+    ],
+    "question": "宋太宗年間曹彬「雍熙北伐」敗於遼軍，史載「將從中御，兵無選鋒，必敗」及「元戎不知將校之能否，將校不知三軍之勇怯」。此敗仗主要反映哪兩項措施之弊？",
+    "options": [
+      "解除宿將兵權、廂兵留守地方",
+      "四監司互察、州設通判副署",
+      "轉運使收財、鹽茶酒專賣",
+      "皇帝預授陣圖遙控作戰、更戍法致兵將不相知"
+    ],
+    "answer": 3,
+    "explanation": "「將從中御」令前線無法按實況應變而貽誤戰機；「更戍法」每3年一遷、兵調將不調，致兵將不相知且難積戰場經驗（西夏亦趁換防入侵「大喜決勝而去」）。",
+    "keyPoint": "將從中御與更戍法之弊：雍熙北伐敗績、西夏乘虛入侵",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-11",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017"
+    ],
+    "question": "配對下列北宋中央機構與其主要職掌：",
+    "pairs": [
+      {
+        "left": "中書門下",
+        "right": "掌全國政務，長官同平章事"
+      },
+      {
+        "left": "樞密院",
+        "right": "最高軍事決策，掌兵符調兵"
+      },
+      {
+        "left": "三衙",
+        "right": "分掌禁軍日常統轄與訓練"
+      },
+      {
+        "left": "審刑院",
+        "right": "直屬天子，負責司法終審"
+      }
+    ],
+    "explanation": "北宋將中央政、軍、財、司、用五權分立，各機構互不統屬並直接對皇帝負責，以牽制臣權。",
+    "keyPoint": "北宋中央五權分立機構職掌",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-12",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "tf",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2011SP"
+    ],
+    "question": "北宋將禁軍的調兵（樞密院）、練兵（三衙）與領兵（臨時委派）權一分為三，戰後「兵歸三衙，將歸於朝」，有效防止將領擁兵自重。",
+    "answer": true,
+    "explanation": "禁軍三權分立令各部互相牽制，將領無從長期掌控固定軍隊，綜觀北宋一朝確無將領擁兵謀叛。",
+    "keyPoint": "禁軍三權分立：調兵樞密院、練兵三衙、領兵臨時委派",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-13",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019",
+      "2012"
+    ],
+    "question": "歐陽修《歸田錄》載：「諸州通判……常與知州爭權。……至今州郡往往與通判不和。」此現象源於北宋「通判」具備哪項制度設計？",
+    "options": [
+      "由地方土豪世襲出任，把持地方軍隊",
+      "由皇帝委派京官出任，具副署權並可直報彈劾知州",
+      "只掌地方義倉賑災，卻越權干預中央財政",
+      "同時兼任四監司長官，直接罷免宰相"
+    ],
+    "answer": 1,
+    "explanation": "通判必由京官出任，與知州共掌州政，知州命令須通判副署方生效，並可直接向皇帝匯報彈劾，雖防地方專權，卻致知州受掣肘、因循苟且。",
+    "keyPoint": "州設通判：京官出任、副署權、直報皇帝與弊端",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "sg-14",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019",
+      "2012"
+    ],
+    "question": "配對北宋「路」級四監司與其監察職掌：",
+    "pairs": [
+      {
+        "left": "帥司（經略安撫司）",
+        "right": "軍政、民政"
+      },
+      {
+        "left": "憲司（提點刑獄司）",
+        "right": "刑政"
+      },
+      {
+        "left": "漕司（轉運司）",
+        "right": "財政"
+      },
+      {
+        "left": "倉司（提舉常平司）",
+        "right": "義倉"
+      }
+    ],
+    "explanation": "四監司互不統屬且互相監察，向中央匯報知州表現，令地方軍、政、財、刑權收歸中央。",
+    "keyPoint": "路設四監司：帥、憲、漕、倉互不統屬",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-15",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019",
+      "2012",
+      "2010SP"
+    ],
+    "question": "北宋「強幹弱枝」收全國精兵為禁軍，中葉卻陷入「積貧積弱」。下列哪項數據或史實不能印證此弊？",
+    "options": [
+      "不設退役制度，年滿60歲仍降充「剩員」領半俸",
+      "養兵費平均佔歲入5/6，宋英宗年入1億1,600萬卻支出1億2,000萬",
+      "宋真宗訂立「澶淵之盟」後大幅裁撤禁軍，軍費驟減",
+      "宋仁宗時期每3年一次郊賞已耗費1,200萬緡"
+    ],
+    "answer": 2,
+    "explanation": "「澶淵之盟」後朝廷安於以歲幣換和平，禁軍訓練疏懶而更羸弱，並未裁減軍費；加上無退役制度及厚賞，終釀財政赤字與積貧積弱。",
+    "keyPoint": "禁軍積貧積弱數據：剩員、郊賞1,200萬緡、佔歲入5/6、英宗赤字",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "sg-16",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019",
+      "2012"
+    ],
+    "question": "北宋末年金兵南下，洛陽、鄭州迅速失陷，金兵長驅直入圍困開封並擄走徽、欽二宗（靖康之禍）。此事最直接暴露北宋哪項軍事制度之弊？",
+    "options": [
+      "地方「廂兵」由老弱飢民充任且無訓練，有兵之名無兵之實",
+      "地方節度使擁兵過重，拒絕出兵救援京師",
+      "全國禁軍全數長駐邊疆，京師毫無兵力防守",
+      "宋太祖親點「兵樣」標準過低，令禁軍無人可用"
+    ],
+    "answer": 0,
+    "explanation": "廂兵來源蕪雜（飢民、罪犯、老弱）且平日只作營建不訓練，面對外敵迅速瓦解；仁宗時廂兵多達50萬人、節慶補貼1,500萬緡，兼劇積貧。",
+    "keyPoint": "廂兵留地方之弊：50萬人、有兵無實、靖康之禍",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "sg-17",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "tf",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2019",
+      "2012"
+    ],
+    "question": "北宋在各州分設「司法參軍」負責審問案情，「司理參軍」負責議法斷刑，且地方死刑案件由知州直接核准執行。",
+    "answer": false,
+    "explanation": "兩者職掌剛好相反：司法參軍負責議法斷刑，司理參軍負責審問案情；且各州判處死刑必須奏報中央，待刑部覆審後方可執行。",
+    "keyPoint": "收束地方司法權：司法參軍斷刑、司理參軍審案、死刑報刑部",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-18",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "match",
+    "category": "影響",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019",
+      "2012"
+    ],
+    "question": "配對下列北宋集權措施與最相應的歷史史例：",
+    "pairs": [
+      {
+        "left": "轉運使收繳餘財",
+        "right": "王安石農田水利法、蘇軾「公帑窘迫」"
+      },
+      {
+        "left": "以文制武",
+        "right": "范仲淹、韓琦禦西夏僅能議和"
+      },
+      {
+        "left": "台諫彈劾成風",
+        "right": "仁宗朝23宰相中13人被彈劾下台"
+      },
+      {
+        "left": "更戍法",
+        "right": "西夏趁換防入侵「大喜決勝而去」"
+      }
+    ],
+    "explanation": "轉運使悉運地方餘財入京，致地方財政枯竭、水利敗壞，蘇軾知杭州亦見「浙民飢歉，公帑窘迫」；其餘三項則分別體現君主集權於政治與軍事之流弊。",
+    "keyPoint": "集權措施與核心史例對應",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q01",
+    "era": "古代史：兩宋",
+    "topic": "宋代集權背景",
+    "type": "mc",
+    "category": "概念",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2012"
+    ],
+    "question": "北宋開國君主及首都分別為何？",
+    "options": [
+      "趙匡胤、洛陽",
+      "趙匡胤、汴京",
+      "趙光義、汴京",
+      "郭威、開封"
+    ],
+    "answer": 1,
+    "explanation": "960年宋太祖趙匡胤建立北宋，定都汴京（今開封）。",
+    "keyPoint": "北宋開國君主趙匡胤、首都汴京",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q02",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017"
+    ],
+    "question": "御史每月未彈劾官員須繳哪項罰款？",
+    "options": [
+      "青苗錢",
+      "免役錢",
+      "辱台錢",
+      "歲幣"
+    ],
+    "answer": 2,
+    "explanation": "朝廷強制御史每月須彈劾一名官員、奏彈一件朝政，否則罰繳「辱台錢」。",
+    "keyPoint": "台諫「辱台錢」制度",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q03",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2017"
+    ],
+    "question": "北宋「計相」是指哪個職位？",
+    "options": [
+      "三司使",
+      "樞密使",
+      "同平章事",
+      "參知政事"
+    ],
+    "answer": 0,
+    "explanation": "三司使掌全國財政，獨立於中書門下並直向皇帝負責，人稱「計相」。",
+    "keyPoint": "三司使稱「計相」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q04",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019",
+      "2012"
+    ],
+    "question": "北宋養兵費平均佔朝廷年收入多少？",
+    "options": [
+      "三分之一",
+      "二分之一",
+      "三分之二",
+      "六分之五"
+    ],
+    "answer": 3,
+    "explanation": "北宋不設退役制且賞賜繁重，養兵費平均佔朝廷歲入5/6，導致積貧。",
+    "keyPoint": "養兵費佔歲入5/6",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q05",
+    "era": "古代史：兩宋",
+    "topic": "北宋中央集權",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2023",
+      "2019"
+    ],
+    "question": "北宋禁軍年滿60歲會降充為何？",
+    "options": [
+      "廂兵",
+      "剩員",
+      "鄉兵",
+      "藩兵"
+    ],
+    "answer": 1,
+    "explanation": "禁軍無退役制，年滿60歲仍降充「剩員」承擔雜役並領取一半軍俸。",
+    "keyPoint": "禁軍60歲降充「剩員」領半俸",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q06",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2023",
+      "2017"
+    ],
+    "question": "配對北宋中央用人與財政機構",
+    "pairs": [
+      {
+        "left": "審官院",
+        "right": "在京文臣"
+      },
+      {
+        "left": "考課院",
+        "right": "地方官吏"
+      },
+      {
+        "left": "三班院",
+        "right": "低級武官"
+      },
+      {
+        "left": "三司",
+        "right": "全國財政"
+      }
+    ],
+    "explanation": "審官院、考課院、三班院直屬皇帝分掌用人權，三司分掌戶口、開支、鹽鐵商稅。",
+    "keyPoint": "用人三院與三司分工",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q07",
+    "era": "古代史：兩宋",
+    "topic": "北宋君主集權",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2023",
+      "2019"
+    ],
+    "question": "配對官職差遣與通判含義",
+    "pairs": [
+      {
+        "left": "官",
+        "right": "官階與俸祿"
+      },
+      {
+        "left": "職",
+        "right": "榮譽頭銜"
+      },
+      {
+        "left": "差遣",
+        "right": "實際職務"
+      },
+      {
+        "left": "通判",
+        "right": "州級副署監官"
+      }
+    ],
+    "explanation": "「官職差遣」使名實分離，君主靈活用人；州設「通判」具副署權監察知州。",
+    "keyPoint": "官職差遣與通判職能",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "sg-q08",
+    "era": "古代史：兩宋",
+    "topic": "宋代集權背景",
+    "type": "match",
+    "category": "背景",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2019",
+      "2012"
+    ],
+    "question": "配對集權背景與對應措施",
+    "pairs": [
+      {
+        "left": "君弱臣強",
+        "right": "稍奪其權"
+      },
+      {
+        "left": "方鎮太重",
+        "right": "收其精兵"
+      },
+      {
+        "left": "財政獨立",
+        "right": "制其錢穀"
+      },
+      {
+        "left": "鹽茶酒",
+        "right": "專賣上繳盈利"
+      }
+    ],
+    "explanation": "宋太祖針對五代十國三大積弊推行「強幹弱枝」，從政、軍、經全面收權。",
+    "keyPoint": "三大背景與強幹弱枝對應",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-01",
+    "era": "古代史：元代",
+    "topic": "元代中央集權背景",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [],
+    "question": "元代創立「行中書省」制度時，其組織雛形與下屬地方架構分別承襲或參照自哪些前朝政制？",
+    "options": [
+      "承襲遼朝「南北面官」制，下設唐代道、州、縣三級",
+      "承襲金朝「行尚書省」舊制，下設漢人前朝「路、州／府、縣」",
+      "承襲北宋「四監司」制度，下設秦漢郡、縣二級",
+      "承襲唐代「節度使」制度，下設宋代路、軍、監三級"
+    ],
+    "answer": 1,
+    "explanation": "金末朝廷為抗蒙廣設「行尚書省」，蒙古滅金後承襲此制；元世祖建元後於中央設中書省、地方設行中書省，並參照漢人前朝政制下設路、州／府、縣。",
+    "keyPoint": "承襲金朝行尚書省雛形，揉合漢制路州府縣",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-02",
+    "era": "古代史：元代",
+    "topic": "元代中央集權背景",
+    "type": "mc",
+    "category": "社會",
+    "isHot": false,
+    "dseYears": [],
+    "question": "元朝統一全國後亟需推行中央集權，以下哪項正確反映當時疆域與四等人人口比例的管治難題？",
+    "options": [
+      "全國約7,000萬人中，蒙古與色目人合計近3%，原南宋南人高達80–82%",
+      "版圖雖不及漢唐，但蒙古族人口約1,000萬，與原金朝漢人數量相若",
+      "全國人口以原金朝漢人最多（佔80%），南人與色目人合計僅佔約15%",
+      "疆域北至長城、南至長江，因交通不便而須分封漢族世侯自治"
+    ],
+    "answer": 0,
+    "explanation": "元代版圖遠超漢唐（北至西伯利亞、南至南海、東北至外興安嶺、西南至西藏、西北至新疆），全國約7,000萬人中蒙古族僅約100萬，蒙色合計近3%，漢人佔15–17%，南人約6,000萬（80–82%），比例極度懸殊。",
+    "keyPoint": "疆域遼闊且蒙色近3%對南人80–82%，須嚴密控管",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "yn-03",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "魏源《聖武記》稱元代「合河南、河北為一，黃河之險失；合江南、江北為一，長江之險失」。這反映元代行省劃分採用何種原則及史例？",
+    "options": [
+      "「山川形便」原則，把秦嶺劃歸四川行省以利盆地防禦",
+      "「內重外輕」原則，把江南經濟重鎮悉數併入「腹裏」直轄",
+      "「犬牙交錯」原則，將四川盆地北面屏障秦嶺劃歸陝西行省",
+      "「分而治之」原則，按自然河道將南北兩岸分設獨立行省"
+    ],
+    "answer": 2,
+    "explanation": "元代一改秦漢「山川形便」傳統，改採「犬牙交錯」、以北制南的人為劃界，如四川行省僅有盆地優勢，北面屏障秦嶺卻歸陝西行省，令各省門戶洞開，難以憑險割據。",
+    "keyPoint": "犬牙交錯、秦嶺歸陝西，防止憑險割據並為明清省制奠基",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-04",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "錢穆《中國歷代政治得失》形容元代行中書省為「行動的中央政府，宰相府的派出所」。關於其組織架構，以下哪項描述正確？",
+    "options": [
+      "行省屬獨立於中書省之外的地方自治機構，長官終身世襲",
+      "每省常設左、右丞相為最高實權長官，不設平章政事",
+      "全國僅設行省與縣二級行政層級，以精簡政令傳達流程",
+      "行省仿照中書省設官，丞相例不常置，由2位平章政事任實際長官"
+    ],
+    "answer": 3,
+    "explanation": "行省本為中央中書省派駐地方的分署，除元初外丞相例不常置，由2位平章政事任實際長官，免長官驕橫；下轄路、州／府、縣共四級地方架構。",
+    "keyPoint": "行省為流動中央政府，丞相不常置，2位平章政事掌實權",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-05",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "社會",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "據李治安《行省制度研究》統計，元代行省丞相92.8%、平章政事82.5%由蒙古人與色目人出任。此類民族用人政策帶來甚麼負面影響？",
+    "options": [
+      "蒙古貴族因人數眾多而無法在路、州、縣出任「達魯花赤」",
+      "漢人多任副官並受不通文墨的蒙古長官抑壓，加深漢蒙矛盾",
+      "因完全禁止漢人及南人進入行省任官，導致地方文官系統癱瘓",
+      "色目人藉此壟斷中書省大權，架空蒙古皇室的統治地位"
+    ],
+    "answer": 1,
+    "explanation": "元代雖實行四族交參任用，但行省要職與路、州／府、縣正長官「達魯花赤」多由蒙古、色目人出任，漢人多任副官（總管、尹），具濃厚種族歧視色彩，令漢人仕途受限、加深漢蒙矛盾，不利民族融合。",
+    "keyPoint": "蒙色掌要職與達魯花赤，漢任副官，加深漢蒙矛盾",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "yn-06",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "宋濂《元史・百官志》載行省「凡錢糧、兵甲、屯種、漕運、軍國重事，無不領之」。朝廷如何在行政與用人層面體現「權力大而不專」？",
+    "options": [
+      "行6–7人「群官負責制」並議；世祖末期收緊用人權，須與中書省、吏部共選官吏",
+      "行省長官一人獨決行政事務，但每年須輪調至另一行省任職",
+      "行省擁有全部地方官員的任免與調動權，但不得過問邊境軍務",
+      "由地方路官選舉產生行省官員，再報請中央御史台批准"
+    ],
+    "answer": 0,
+    "explanation": "行省雖總攬軍國庶務，但在行政上實行「群官負責制」（6–7位群官並議互相牽制）；用人方面，元世祖末期規定長官須與中書省、吏部使者一同銓選，行省沒有任官權與調動權。",
+    "keyPoint": "群官負責制（6–7人並議）＋世祖末無任官調動權",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-07",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "元惠宗時行省能迅速調兵鎮壓河南白蓮教起事及廣西瑤族叛亂，但平時卻難以憑兵割據。這主要歸功於哪項軍事限制？",
+    "options": [
+      "行省不設常備軍隊，遇亂須臨時徵召漢人鄉勇",
+      "行省軍隊完全歸肅政廉訪使司直接指揮，行省長官無權過問",
+      "行省只准駐守嶺北、遼陽、甘肅三省，內地一律不駐軍",
+      "行省無銓選與處罰軍官權，且未獲樞密院授予「虎符」不得調兵"
+    ],
+    "answer": 3,
+    "explanation": "行省雖具統兵與調兵權（戰時可藉兵符迅速平亂），但沒有銓選軍官權，亦不能隨意役使、處罰軍官，且未獲中央樞密院「虎符」則不能調動兵馬，重大軍政須經中央核准。",
+    "keyPoint": "軍事權受制：無銓選軍官權、無樞密院虎符不得調兵",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "yn-08",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "經濟",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "關於元代行省的財政職權、限制及其歷史影響，以下哪項說法最為準確？",
+    "options": [
+      "行省可將全部歲入留作地方建設，無須向朝廷提供額外錢糧",
+      "行省須將90%歲入上供中央，致地方毫無財力，重蹈宋代積弱覆轍",
+      "行省須上供70%歲入且大額開支須中書省審批，但仍保留部分財權以解宋代地方無力建設之弊",
+      "江浙、湖廣、江西三省財政全數供養蒙古諸王，不納入朝廷歲入"
+    ],
+    "answer": 2,
+    "explanation": "行省掌屯種、漕運並搜刮財賦（江浙、湖廣、江西「土賦居天下十六七」），須將70%歲入上供中央、經費只能小額撥款；同時因保留部分權力予地方，成功解決宋代地方無力建設之弊。",
+    "keyPoint": "70%歲入上供、小額撥款，兼顧地方建設解宋代之弊",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "yn-09",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "元朝大臣曹元用指出「方伯不敢專決大政，咨中書而後行」，中書省亦曾斥責行省「作疑咨稟，以致文繁事弊」。這揭示行省制的哪項弊端？",
+    "options": [
+      "朝廷對行省行權限制繁多，長官為免越權事事請示，嚴重拖低行政效率",
+      "行省長官目無中央，凡事擅自專決而拒絕向中書省稟報",
+      "中書省人手嚴重不足，主動將全國軍政要務下放予地方自治",
+      "行省官員大多不通漢文，無法批閱路、州、縣呈交的公文"
+    ],
+    "answer": 0,
+    "explanation": "朝廷對行省制約繁多，地方長官唯恐被指越權，遂不分輕重事事請示朝廷（中書省甚至下令把「不應咨而咨者」治罪），造成文繁事弊、行政效率低落。",
+    "keyPoint": "制約過多致事事請示，曹元用與中書省批評印證效率低落",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "yn-10",
+    "era": "古代史：元代",
+    "topic": "地方監察制度",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "以下哪項正確描述元代地方監察系統的架構與演變？",
+    "options": [
+      "全國分為兩大監察區，監察官由行省長官兼任以加強行政配合",
+      "全國分三大監察區分領22道肅政廉訪使司，世祖末年廉訪使司亦監察行省官員",
+      "御史台只監察中央百官，地方行省及路州縣全歸中書省自行考核",
+      "肅政廉訪使司只具「刷卷」查核文件之權，無權「奏劾」或「按問」行省官員"
+    ],
+    "answer": 1,
+    "explanation": "元代監察官由朝廷直任，全國分三大監察區（御史台、江南行御史台、陝西行御史台），分領22道肅政廉訪使司；世祖末年廉訪使司擴權，與御史台同監行省，具奏劾、按問、刷卷三大職能。",
+    "keyPoint": "三大監察區分領22道廉訪使司，世祖末擴監行省",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-11",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "tf",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "元代將中書省直轄的大都及河北、山東、山西劃為「腹裏」，並在其餘地區承襲秦漢「山川形便」原則劃分全國行省。",
+    "answer": false,
+    "explanation": "「腹裏」由中書省直轄正確，但行省劃分一改秦漢「山川形便」傳統，刻意採用「犬牙交錯」人為交錯劃界，以防地方憑險割據。",
+    "keyPoint": "腹裏由中書省直轄；行省棄「山川形便」改行「犬牙交錯」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-12",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "tf",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "元代在路、州／府、縣三級之上加設行省，雖有助中央如臂使指控制地方，卻因政令與撥款須經四層架構，導致架床疊屋、冗員充斥及開支大增。",
+    "answer": true,
+    "explanation": "四級地方制彌補了以往中央與地方聯繫不足之弊，但也令架構複雜、財政撥款層層轉達，加上官員繁多、事權分割，降低行政效率並增加開支。",
+    "keyPoint": "四級地方制兼具加強聯繫與架床疊屋、冗員增支的雙面影響",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-13",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "tf",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "元代行省長官總攬地方司法大權，不僅可審理地方案件，還可自行結案並直接處決重犯，無須上報朝廷。",
+    "answer": false,
+    "explanation": "行省長官雖掌地方司法權，但重大案件須經朝廷審查，不能擅自結案或自行誅殺，體現「權力大而不專」。",
+    "keyPoint": "司法權受限：重大案件須朝廷審查，不得擅殺",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-14",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "match",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "將元代各行政區域與其主要軍事或財政戰略作用正確配對：",
+    "pairs": [
+      {
+        "left": "腹裏（大都、河北等）",
+        "right": "中書省直轄拱衛京師"
+      },
+      {
+        "left": "江浙、湖廣、江西3省",
+        "right": "南宋故土，鎮壓並搜刮財賦"
+      },
+      {
+        "left": "陝西、四川、雲南、河南4省",
+        "right": "戰略要地，駐蒙古軍團戒備"
+      },
+      {
+        "left": "嶺北、遼陽、甘肅3省",
+        "right": "王侯封地，防範並供養諸王"
+      }
+    ],
+    "explanation": "元朝按戰略需要劃設行省：南宋故土3省「土賦居天下十六七」並防反抗；中原西南4省駐重兵戒備；北部王侯封地3省防範並供養蒙古諸王。",
+    "keyPoint": "行省軍事與財政分區部署",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-15",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "將以下經典引文出處或人物與其論證的元代政制特點正確配對：",
+    "pairs": [
+      {
+        "left": "魏源《聖武記》",
+        "right": "犬牙交錯，各省失山川之險"
+      },
+      {
+        "left": "錢穆《中國歷代政治得失》",
+        "right": "行動中央政府，宰相府派出所"
+      },
+      {
+        "left": "宋濂《元史・百官志》",
+        "right": "行省總攬錢糧兵甲軍國重事"
+      },
+      {
+        "left": "元朝大臣曹元用",
+        "right": "方伯不敢專決，咨中書而後行"
+      }
+    ],
+    "explanation": "四條引文分別印證行省劃界（犬牙交錯）、組織性質（中央派出分署）、職權龐大（無不領之）及制約過多之弊（不敢專決）。",
+    "keyPoint": "四大經典引文與對應論點",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-16",
+    "era": "古代史：元代",
+    "topic": "地方監察制度",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "question": "將元代地方監察職能及關鍵官職與其正確含義配對：",
+    "pairs": [
+      {
+        "left": "奏劾",
+        "right": "向朝廷上報行省官員過失"
+      },
+      {
+        "left": "按問",
+        "right": "審問行省官員的罪行"
+      },
+      {
+        "left": "刷卷",
+        "right": "查驗日常出納文件評定優劣"
+      },
+      {
+        "left": "達魯花赤",
+        "right": "蒙古人任路州縣正長官監漢官"
+      }
+    ],
+    "explanation": "元代監察系統透過奏劾、按問、刷卷三大職能嚴密監控行省，地方路、州／府、縣則設蒙古人「達魯花赤」為正長官以蒙制漢。",
+    "keyPoint": "三大監察職能（奏劾、按問、刷卷）與達魯花赤",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-q01",
+    "era": "古代史：元代",
+    "topic": "元代中央集權背景",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [],
+    "isQuick": true,
+    "question": "元代行省制承襲自哪一前朝舊制？",
+    "options": [
+      "北宋通判制",
+      "唐代節度使",
+      "金朝行尚書省",
+      "遼朝南北面官"
+    ],
+    "answer": 2,
+    "explanation": "蒙古滅金後承襲金朝「行尚書省」舊制，建元後定為「行中書省」。",
+    "keyPoint": "行省雛形源自金朝行尚書省",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-q02",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "isQuick": true,
+    "question": "四川行省北面屏障秦嶺歸屬哪省？",
+    "options": [
+      "陝西行省",
+      "河南行省",
+      "雲南行省",
+      "甘肅行省"
+    ],
+    "answer": 0,
+    "explanation": "元代採犬牙交錯原則，將秦嶺劃歸陝西行省，令川陝均難憑險割據。",
+    "keyPoint": "犬牙交錯史例：秦嶺歸陝西行省",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-q03",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "經濟",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "isQuick": true,
+    "question": "元代行省須將幾成歲入上供中央？",
+    "options": [
+      "三成（30%）",
+      "五成（50%）",
+      "六成（60%）",
+      "七成（70%）"
+    ],
+    "answer": 3,
+    "explanation": "行省財政受嚴格限制，須將70%歲入上供中央，並義務提供額外錢糧。",
+    "keyPoint": "行省須將70%歲入上供中央",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "yn-q04",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "mc",
+    "category": "軍事",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "isQuick": true,
+    "question": "元代行省調動兵馬須獲何種憑證？",
+    "options": [
+      "中書省印信",
+      "樞密院虎符",
+      "御史台敕令",
+      "吏部任官狀"
+    ],
+    "answer": 1,
+    "explanation": "行省未獲中央樞密院授予「虎符」，不得擅自調動兵馬。",
+    "keyPoint": "無樞密院虎符不得調兵",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-q05",
+    "era": "古代史：元代",
+    "topic": "元代中央集權背景",
+    "type": "match",
+    "category": "社會",
+    "isHot": false,
+    "dseYears": [],
+    "isQuick": true,
+    "question": "配對元代四等人比例",
+    "pairs": [
+      {
+        "left": "蒙古人＋色目人",
+        "right": "合計近3%"
+      },
+      {
+        "left": "蒙古族人口",
+        "right": "僅約100萬"
+      },
+      {
+        "left": "漢人（原金民）",
+        "right": "佔15–17%"
+      },
+      {
+        "left": "南人（原南宋民）",
+        "right": "佔80–82%"
+      }
+    ],
+    "explanation": "全國約7,000萬人中，蒙色合計近3%，漢人約1,000萬，南人約6,000萬。",
+    "keyPoint": "四等人人口比例懸殊",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "yn-q06",
+    "era": "古代史：元代",
+    "topic": "行中書省制度",
+    "type": "match",
+    "category": "政治",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2020",
+      "2014",
+      "2011SP"
+    ],
+    "isQuick": true,
+    "question": "配對元代四級地方長官",
+    "pairs": [
+      {
+        "left": "行省實際長官",
+        "right": "2位平章政事"
+      },
+      {
+        "left": "路正長官",
+        "right": "達魯花赤"
+      },
+      {
+        "left": "路副官（多漢人）",
+        "right": "總管"
+      },
+      {
+        "left": "州縣副官",
+        "right": "尹"
+      }
+    ],
+    "explanation": "行省丞相不常置，由2位平章政事掌實權；路州縣以蒙古達魯花赤為正官，漢人任總管、尹為副官。",
+    "keyPoint": "四級地方長官與副官配置",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-01",
@@ -3394,7 +6840,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3410,7 +6856,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "明太祖將軍權一分為三：兵部掌兵符有權調動軍隊，五軍都督府（左、右、前、中、後）管理衛所及日常練兵，戰時則由天子臨時派遣將領出征，戰後「兵歸衛所、將歸於朝」，使兵將不相知，避免武將擁兵自重。",
-    "keyPoint": "明太祖分割軍權：兵部調兵、五軍都督府練兵、天子遣將領兵，互不統屬。"
+    "keyPoint": "明太祖分割軍權：兵部調兵、五軍都督府練兵、天子遣將領兵，互不統屬。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-02",
@@ -3418,7 +6868,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3434,7 +6884,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "明初四大案包括洪武九年空印案（牽連數百人）、洪武十三年胡惟庸案（牽連30000人）、洪武十八年郭桓案（牽連數萬人）及洪武二十六年藍玉案（牽連15000人），令開國元勳被誅鋤殆盡。",
-    "keyPoint": "胡惟庸案牽連30000人、藍玉案牽連15000人，屬明太祖屢興大獄的代表史例。"
+    "keyPoint": "胡惟庸案牽連30000人、藍玉案牽連15000人，屬明太祖屢興大獄的代表史例。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-03",
@@ -3442,7 +6896,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3458,7 +6912,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "內閣僅屬顧問性質，明宣宗時設「票擬制度」，閣臣議政後提出意見，交由司禮監掌印太監呈交君主「批紅」，又設「內書堂」教宦官讀書。當明代中後期君主昏庸或怠政時，宦官便代天子批紅，閣臣甚至須巴結宦官（如張居正結交馮保）以推行改革。",
-    "keyPoint": "內閣「票擬」須經「批紅」方能執行，加上內書堂教宦官識字，遂致宦官竊權。"
+    "keyPoint": "內閣「票擬」須經「批紅」方能執行，加上內書堂教宦官識字，遂致宦官竊權。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-04",
@@ -3466,7 +6924,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3481,7 +6939,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "明神宗因立儲問題與群臣對立，一怒之下三十年不上朝，內閣票擬無人批紅處理，閣臣又無法定權力規勸或自行決策，導致「職業盡弛，上下解體」；張居正亦因厲行改革被指越權而死後抄家，繼任首輔申時行因而作風因循。",
-    "keyPoint": "張居正被指越權抄家、申時行因循、萬曆怠政三十年不上朝，均反映內閣掣肘。"
+    "keyPoint": "張居正被指越權抄家、申時行因循、萬曆怠政三十年不上朝，均反映內閣掣肘。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-05",
@@ -3504,7 +6966,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "明太祖設「六科」糾彈六部尚書，長官「給事中」官階雖僅七品，但直屬天子，六部所有政令均須先交六科給事中審核方可執行，體現「位卑權重」的監察設計。",
-    "keyPoint": "六科給事中官階七品但直屬天子，審核六部政令，得以小制大。"
+    "keyPoint": "六科給事中官階七品但直屬天子，審核六部政令，得以小制大。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-06",
@@ -3512,7 +6978,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3528,7 +6994,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "明太祖在宮門外立「內臣不得干預政事，預者斬」鐵牌，限制宦官少於100人、官階不逾四品；明成祖則因靖難之變獲宦官通風報訊，加上永樂十四年錦衣衛指揮使紀綱被控謀反後不信外臣，遂重用宦官（如派鄭和七下西洋、監軍、掌東廠），埋下明代中葉以後宦禍之根。",
-    "keyPoint": "太祖「禁宦官干政」與成祖「重用宦官」形成鮮明對比，後者埋下明中葉宦禍。"
+    "keyPoint": "太祖「禁宦官干政」與成祖「重用宦官」形成鮮明對比，後者埋下明中葉宦禍。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-07",
@@ -3545,7 +7015,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "明太祖廢除行省制並改行「三司制」後，各地的承宣布政使司仍總領一省的行政、軍事與司法大權。",
     "answer": false,
     "explanation": "錯誤。明太祖於洪武九年改行省制為三司制，將地方權力一分為三：承宣布政使司掌民政與財政、提刑按察使司掌刑獄、都指揮使司掌軍政，三司互不統屬、直屬中央，旨在防止地方長官坐大。",
-    "keyPoint": "地方三司各司其職：布政使司（民財）、按察使司（刑獄）、都指揮使司（軍政）。"
+    "keyPoint": "地方三司各司其職：布政使司（民財）、按察使司（刑獄）、都指揮使司（軍政）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-08",
@@ -3553,7 +7027,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3563,7 +7037,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "清初學者黃宗羲在《明夷待訪錄》中指出「有明無善政，自高皇帝罷丞相始也」，批評明太祖廢相後導致君權缺乏制衡及輔政無人之弊。",
     "answer": true,
     "explanation": "正確。黃宗羲認為明太祖廢除丞相後，一旦「天子之子一不賢，更無與為賢者矣」，君主賢能與否直接決定政治良窳，助長專政與宦官弄權。",
-    "keyPoint": "黃宗羲《明夷待訪錄》名句是評價明太祖廢相弊端的必背史論。"
+    "keyPoint": "黃宗羲《明夷待訪錄》名句是評價明太祖廢相弊端的必背史論。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "mq-09",
@@ -3571,7 +7049,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "明代君主集權",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -3598,7 +7076,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "明代中葉起，王振、汪直、劉瑾、魏忠賢四位權閹相繼專權，反映明太祖廢相與明成祖重用宦官所遺留的深遠禍害。",
-    "keyPoint": "明代四大權閹：王振（土木堡）、汪直（西廠）、劉瑾（立皇帝／內廠）、魏忠賢（九千歲／東林黨）。"
+    "keyPoint": "明代四大權閹：王振（土木堡）、汪直（西廠）、劉瑾（立皇帝／內廠）、魏忠賢（九千歲／東林黨）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-10",
@@ -3632,7 +7114,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "明太祖藉「三法司」（刑部、大理寺、都察院）分割司法權，又刪節《孟子》以維護君威；明成祖則編「永樂三大全」以強化忠君思想。",
-    "keyPoint": "明代集權涵蓋司法分權（三法司）與思想控制（《孟子節文》、永樂三大全）。"
+    "keyPoint": "明代集權涵蓋司法分權（三法司）與思想控制（《孟子節文》、永樂三大全）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-11",
@@ -3656,7 +7142,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "康熙親選張英、高士奇等才品兼優的翰林文人入值南書房，稱「南書房行走」，與皇帝商議軍國大事（如罷免納蘭明珠、平定三藩）及起草諭旨，但無最終決策權；此舉成功削弱議政王大臣會議，並使內閣淪為只理典章禮儀的「政治花瓶」。",
-    "keyPoint": "康熙「南書房」以親信顧問取代議政王大臣會議與內閣實權，不威脅君權。"
+    "keyPoint": "康熙「南書房」以親信顧問取代議政王大臣會議與內閣實權，不威脅君權。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-12",
@@ -3681,7 +7171,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "軍機大臣由皇帝從內閣及各部院大臣中指派兼任（少則3人、多則9人），員額與任期不定，只向皇帝負責且毫無決策權，絕非世襲，亦不可能繞過皇帝調兵。",
-    "keyPoint": "軍機處特點：非正式衙門、大臣兼任無決策權、廷寄直達地方、形成秘密政治。"
+    "keyPoint": "軍機處特點：非正式衙門、大臣兼任無決策權、廷寄直達地方、形成秘密政治。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-13",
@@ -3705,7 +7199,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "雍正將密摺擴大至地方小吏，增設僅有2條鑰匙的特製皮匣「密摺匣」（確保如「攤丁入畝」等重大政策絕不外洩），上報內容無所不包，且堅持親批從不假手於人，據《硃批諭旨》記載在位13年親批7000多份奏摺，總字數以百萬計。",
-    "keyPoint": "雍正改良密摺：擴大至小吏、設兩匙「密摺匣」、13年親批逾7000份奏摺。"
+    "keyPoint": "雍正改良密摺：擴大至小吏、設兩匙「密摺匣」、13年親批逾7000份奏摺。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-14",
@@ -3729,7 +7227,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "康熙親掌「上三旗」、任命都統並募綠營兵；雍正進一步收束「下五旗」使之與上三旗同守紫禁城、改派親信代諸王任都統、規定調動旗人須經天子同意，並規定案件須交衙門審理而不得私下向旗人定罪，淡化旗主與旗民的主奴關係。",
-    "keyPoint": "康熙控「上三旗」；雍正進而直掌「下五旗」並收奪旗主用人、管理與司法權。"
+    "keyPoint": "康熙控「上三旗」；雍正進而直掌「下五旗」並收奪旗主用人、管理與司法權。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-15",
@@ -3737,7 +7239,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "清代君主集權",
     "type": "mc",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2025",
       "2019",
@@ -3753,7 +7255,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "雍正鑑於康熙早立太子釀成「九子奪嫡」，遂創「儲位密建」制度，將寫有儲君名字的密旨封存錦盒，置於乾清宮「正大光明」牌匾後，另置副本於內府核對，待皇帝駕崩後方取出宣讀，確保繼承權全操於皇帝之手。",
-    "keyPoint": "雍正「儲位密建」：錦盒藏於乾清宮「正大光明」匾後，杜絕皇子結黨奪嫡。"
+    "keyPoint": "雍正「儲位密建」：錦盒藏於乾清宮「正大光明」匾後，杜絕皇子結黨奪嫡。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-16",
@@ -3761,7 +7267,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "清代君主集權",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2025",
       "2021",
@@ -3776,7 +7282,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "康熙將明代承宣布政使司改稱「行省」，設總督掌一省或數省軍政、巡撫掌一省民政，二者互不統屬、互相牽制，並削去地方的用人權與財政權，既提高行政效率又防長官專擅。",
-    "keyPoint": "清代督撫制：總督掌軍政、巡撫掌民政，互不統屬且削去地方用人與財政權。"
+    "keyPoint": "清代督撫制：總督掌軍政、巡撫掌民政，互不統屬且削去地方用人與財政權。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-17",
@@ -3784,7 +7294,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "清代君主集權",
     "type": "tf",
     "category": "人物制度",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2021",
       "2019",
@@ -3793,7 +7303,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "雍正時期把「給事中」撥歸都察院管轄，目的是擴大給事中對皇帝制誥敕令的封駁與諫議權。",
     "answer": false,
     "explanation": "錯誤。明代六科給事中對君主制誥有封駁權，限制皇權；雍正把給事中撥歸都察院，實則廢除其諫議天子的職能，令其專職糾察六部與百官，使皇權進一步擴張。",
-    "keyPoint": "雍正將給事中歸併都察院：強化糾察百官，同時廢除諫議天子之權。"
+    "keyPoint": "雍正將給事中歸併都察院：強化糾察百官，同時廢除諫議天子之權。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-18",
@@ -3810,7 +7324,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "康熙親政後擒殺跋扈的輔政大臣鰲拜，後來又罷免納蘭明珠、拘禁索額圖，並歷時八年平定「三藩之亂」，成功剷除威脅皇權的權臣與藩王勢力。",
     "answer": true,
     "explanation": "正確。康熙初年四大輔政大臣中以鰲拜最專橫（曾迫死蘇克薩哈），中期又有納蘭明珠、索額圖結黨營私，加上吳三桂、尚可喜、耿精忠三藩坐大（軍費佔天下財賦一半），康熙逐一剷除並在康熙二十年平定三藩，大幅鞏固皇權。",
-    "keyPoint": "康熙剷除權臣藩王史例：擒鰲拜、罷明珠、囚索額圖、八年平三藩。"
+    "keyPoint": "康熙剷除權臣藩王史例：擒鰲拜、罷明珠、囚索額圖、八年平三藩。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-19",
@@ -3845,7 +7363,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "康雍二帝既嚴厲打擊威脅皇權的權臣，亦透過「內務府」、表揚清官、「養廉銀」及「火耗歸公」等制度維持吏治清明，防範明代宦禍與貪腐重演。",
-    "keyPoint": "康熙譽于成龍、設內務府；雍正除年羹堯隆科多、行養廉銀與火耗歸公。"
+    "keyPoint": "康熙譽于成龍、設內務府；雍正除年羹堯隆科多、行養廉銀與火耗歸公。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-20",
@@ -3880,7 +7402,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清代中樞透過「明發／廷寄」把機密決策收歸軍機處，並結合「風聞言事」密摺與「緹騎」廣布耳目，使全國政情盡在皇帝掌握之中。",
-    "keyPoint": "區分明發（內閣）與廷寄（軍機處日行800里），並掌握風聞言事與緹騎。"
+    "keyPoint": "區分明發（內閣）與廷寄（軍機處日行800里），並掌握風聞言事與緹騎。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-21",
@@ -3905,7 +7431,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "順治年間打擊江南士紳三大案：順治十四年科場舞弊案（7人立斬、100多人流放）、哭廟案（18人處死，包括金聖歎）、江南奏銷案（革除13000多名官紳功名）；對百姓則有揚州十日（殺80萬軍民）、嘉定三屠（約20萬）、江陰慘案（近20萬）及三次圈地令（圈佔河北、山東16萬頃民田）。",
-    "keyPoint": "順治打擊江南士紳三大案：科場舞弊案、哭廟案（金聖歎等18人）、江南奏銷案（13000多人）。"
+    "keyPoint": "順治打擊江南士紳三大案：科場舞弊案、哭廟案（金聖歎等18人）、江南奏銷案（13000多人）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-22",
@@ -3930,7 +7460,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "康熙時期有《明史》獄、《南山集》獄；雍正時期有查嗣庭案、呂留良曾靜案；乾隆時期則有胡中藻詩案（「一把心腸論濁清」）、蔡顯案（「奪朱非正色，異種亦稱王」）及徐述夔一柱樓詩案，同時修《四庫全書》時銷毀約3000種、10000多本不利清廷的書籍。",
-    "keyPoint": "文字獄分期：康熙（明史、南山集）、雍正（查嗣庭、呂留良）、乾隆（胡中藻、蔡顯、徐述夔）。"
+    "keyPoint": "文字獄分期：康熙（明史、南山集）、雍正（查嗣庭、呂留良）、乾隆（胡中藻、蔡顯、徐述夔）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-23",
@@ -3954,7 +7488,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "「圈地令」是順治年間的高壓政策，准許滿清宗室、八旗旗主圈佔河北、山東16萬頃漢人民田，令漢人流離失所；康熙八年方下詔禁止圈地，令康熙年間增約24萬頃田地，人口由康熙逾1億增至乾隆六十年的3億。",
-    "keyPoint": "懷柔百姓三大招：廢廠衛、免賦稅（廢三餉／永不加賦）、康熙八年禁圈地。"
+    "keyPoint": "懷柔百姓三大招：廢廠衛、免賦稅（廢三餉／永不加賦）、康熙八年禁圈地。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-24",
@@ -3978,7 +7516,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "清廷透過隔離封閉（禁學漢語、禁漢蒙接觸通婚、長城以北劃禁地、鼓吹出家沉迷宗教）防止蒙古提升文化水平及與漢人聯手，達致「絕其智」；同時編定驍勇善戰的「蒙古八旗」加強北境防禦及支援清兵作戰，達致「用其力」。",
-    "keyPoint": "蒙古方針「絕其智而用其力」：隔離禁漢語（絕其智）＋編蒙古八旗（用其力）。"
+    "keyPoint": "蒙古方針「絕其智而用其力」：隔離禁漢語（絕其智）＋編蒙古八旗（用其力）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-25",
@@ -4002,7 +7544,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "乾隆頒佈《欽定西藏章程》，廢除以往由教派高層指定活佛繼任人的做法，改行「金瓶掣籤法」，在駐藏大臣監督下抽籤並經朝廷確認方可出任，消除西藏貴族操縱活佛轉世、形同世襲之弊，加強中央控制。同時清廷實際上是鼓勵藏民出家（免稅免役，僧侶達30萬）以削弱反抗力。",
-    "keyPoint": "「金瓶掣籤法」由駐藏大臣監督、中央確認，防貴族操縱活佛轉世。"
+    "keyPoint": "「金瓶掣籤法」由駐藏大臣監督、中央確認，防貴族操縱活佛轉世。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-26",
@@ -4026,7 +7572,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "元明世襲土司專橫跋扈（如殺土民索50兩「玷刀銀」、明末貴州土司動員10萬人圍攻成都），雍正採鄂爾泰之議裁撤150多位土司（涵蓋19個少數民族）改派流官，安撫歸順土司並置100餘所官學、開科舉，同時出兵鎮壓反抗（如雍正苗族土司叛亂、乾隆大小金川之亂）及派綠營兵駐防。",
-    "keyPoint": "雍正採鄂爾泰議行「改土歸流」：裁150餘世襲土司改派流官、興學開科、平大小金川之亂。"
+    "keyPoint": "雍正採鄂爾泰議行「改土歸流」：裁150餘世襲土司改派流官、興學開科、平大小金川之亂。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "mq-27",
@@ -4043,7 +7593,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "清廷在新疆回部推行「伯克制」時，完全沿襲回部舊制，容許回部貴族世襲「伯克」一職，並由宗教人員「阿訇」兼理地方政務。",
     "answer": false,
     "explanation": "錯誤。乾隆二十四年平定「大小和卓之亂」後，清廷雖委任回部貴族為「伯克」，但規定不得世襲、須受「伊犁將軍」指揮；宗教方面更實行「政教分離」，嚴禁主持回教儀式的「阿訇」干預政務，並藉挑撥白山派與黑山派衝突達致「輕其教而離其人」。",
-    "keyPoint": "回部管治：伯克不得世襲歸伊犁將軍指揮；政教分離禁阿訇干政。"
+    "keyPoint": "回部管治：伯克不得世襲歸伊犁將軍指揮；政教分離禁阿訇干政。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-28",
@@ -4051,7 +7605,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "清初民族政策",
     "type": "tf",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
       "2023",
       "2021",
@@ -4061,7 +7615,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "滿清入關後為籠絡明代遺臣，既厚葬明思宗並追諡死守揚州的史可法為「忠正」，又重用尚可喜、耿仲明、吳三桂及洪承疇等明朝降臣。",
     "answer": true,
     "explanation": "正確。清廷對明代宗室遺臣除殲滅南明政權外，大行懷柔：標榜討伐李自成「報君父之仇」、厚葬明思宗服喪3日、追諡史可法「忠正」建祠，並封尚可喜（平南王）、耿仲明（靖南王）、吳三桂（平西王）及任洪承疇為清朝首位漢人大學士。",
-    "keyPoint": "懷柔明代遺臣：厚葬明思宗、追諡史可法、封三藩及重用洪承疇。"
+    "keyPoint": "懷柔明代遺臣：厚葬明思宗、追諡史可法、封三藩及重用洪承疇。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-29",
@@ -4096,7 +7654,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清廷對邊疆民族貫徹「因地制宜、因俗制宜、籠絡上層、分而治之」的大原則，並因應各族特性制訂差異化的具體方針。",
-    "keyPoint": "清初邊疆四大方針：蒙（絕智用力）、藏（崇教抑政）、回（輕教離人）、西南（改土歸流）。"
+    "keyPoint": "清初邊疆四大方針：蒙（絕智用力）、藏（崇教抑政）、回（輕教離人）、西南（改土歸流）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "mq-30",
@@ -4131,7 +7693,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清初吸取元朝打壓漢人仕途的教訓，透過科舉特科、修書利祿、尊孔崇儒與重用漢臣，成功淡化漢族士子的故國之思（連黃宗羲亦不干涉子弟應考）。",
-    "keyPoint": "懷柔漢族士人四大支柱：科舉特科、編纂典冊、尊孔崇儒、重用漢臣。"
+    "keyPoint": "懷柔漢族士人四大支柱：科舉特科、編纂典冊、尊孔崇儒、重用漢臣。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-q01",
@@ -4140,7 +7706,7 @@ window.BUILTIN_QUESTIONS = [
     "type": "mc",
     "category": "關鍵數據",
     "isQuick": true,
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -4155,7 +7721,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "明太祖編定《大明律》，律法極為嚴苛，規定官員貪污60兩即梟首示眾。",
-    "keyPoint": "《大明律》：貪污60兩即梟首示眾。"
+    "keyPoint": "《大明律》：貪污60兩即梟首示眾。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-q02",
@@ -4164,7 +7734,7 @@ window.BUILTIN_QUESTIONS = [
     "type": "mc",
     "category": "人物制度",
     "isQuick": true,
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -4179,7 +7749,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "明成祖為防北方蒙古餘部及帖木兒帝國，於永樂十九年遷都順天府（北京），並增設26個衛所。",
-    "keyPoint": "永樂19年遷都北京，實行「天子戍邊」。"
+    "keyPoint": "永樂19年遷都北京，實行「天子戍邊」。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "mq-q03",
@@ -4203,7 +7777,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "雍正七年為西北用兵平定準噶爾部，於隆宗門內設「軍需房」，後改稱「軍機處」。",
-    "keyPoint": "雍正7年設軍機處（初名軍需房）。"
+    "keyPoint": "雍正7年設軍機處（初名軍需房）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-q04",
@@ -4227,7 +7805,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "「廷寄」又稱寄信上諭，由軍機處密封後經快馬日行800里直接交予受命者。",
-    "keyPoint": "軍機處「廷寄」：密封快馬日行800里。"
+    "keyPoint": "軍機處「廷寄」：密封快馬日行800里。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-q05",
@@ -4251,7 +7833,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "順治二年厲行「薙髮令」，江陰民眾堅拒並言「頭可斷，髮絕不可斷」，遭屠城近20萬人。",
-    "keyPoint": "順治二年薙髮令引發嘉定三屠、江陰慘案。"
+    "keyPoint": "順治二年薙髮令引發嘉定三屠、江陰慘案。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-q06",
@@ -4275,7 +7861,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "乾隆二十四年平定大小和卓之亂後，改西域為新疆，設「伊犁將軍」總領軍政財事務。",
-    "keyPoint": "新疆設「伊犁將軍」，由滿族宗親或蒙古八旗重臣出任。"
+    "keyPoint": "新疆設「伊犁將軍」，由滿族宗親或蒙古八旗重臣出任。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "mq-q07",
@@ -4284,7 +7874,7 @@ window.BUILTIN_QUESTIONS = [
     "type": "match",
     "category": "史實例子",
     "isQuick": true,
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -4310,7 +7900,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "明太祖與明成祖透過大獄、誅舊臣、廠衛及廷杖等高壓手段，令朝臣噤若寒蟬。",
-    "keyPoint": "明代高壓集權核心 Point 與必背史例速配。"
+    "keyPoint": "明代高壓集權核心 Point 與必背史例速配。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-q08",
@@ -4345,7 +7939,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "康雍二帝從中樞、監察、思想與皇位繼承四路並進，把君主專制推向頂峰。",
-    "keyPoint": "清代君主集權四大核心 Point 與代表史例速配。"
+    "keyPoint": "清代君主集權四大核心 Point 與代表史例速配。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "mq-q09",
@@ -4380,7 +7978,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清初對漢族軟硬兼施，高壓以立威，懷柔以收心。",
-    "keyPoint": "清初漢族高壓與懷柔代表史例速配。"
+    "keyPoint": "清初漢族高壓與懷柔代表史例速配。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "mq-q10",
@@ -4415,7 +8017,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清廷對蒙、藏、回、西南夷剛柔並濟，兼顧籠絡、分治、經濟與武力鎮壓。",
-    "keyPoint": "清初邊疆民族管治核心 Point 與史例速配。"
+    "keyPoint": "清初邊疆民族管治核心 Point 與史例速配。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-01",
@@ -4423,12 +8029,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
-      "2016",
+      "2025",
       "2018",
-      "2025"
+      "2016",
+      "2013"
     ],
     "question": "鴉片戰爭前，外商在廣州貿易除須支付船鈔、貨稅兩項正稅（約 4–7%）外，還常遭地方稅吏以「規禮銀」剝削，令實際稅率飆升至約多少？",
     "options": [
@@ -4439,7 +8045,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "清廷乾隆年間實行廣州獨口通商後，地方吏治腐敗，稅吏常以「規禮銀」等苛捐雜稅剝削外商，使實際稅率由正稅的 4–7% 增至 20%，外商利潤大減；加上公行長期拖欠貨款（如興泰行拖欠達 232 萬兩），令中英經貿矛盾日深。",
-    "keyPoint": "規禮銀令實際稅率由 4–7% 增至 20%，興泰行拖欠貨款 232 萬兩"
+    "keyPoint": "規禮銀令實際稅率由 4–7% 增至 20%，興泰行拖欠貨款 232 萬兩",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-02",
@@ -4447,12 +8057,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
-      "2016",
+      "2025",
       "2018",
-      "2025"
+      "2016",
+      "2013"
     ],
     "question": "乾隆帝在敕書中寫道：「天朝物產豐盈，無所不有，原不藉外夷貨物以通有無。」此語旨在回絕哪一位英國使臣來華提出的商貿要求？",
     "options": [
@@ -4463,7 +8073,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1792 年（乾隆 57 年），英國使臣馬甘尼以祝賀乾隆八十大壽為名來華要求改善通商條件，但因拒行「三跪九叩之禮」（只願單膝下跪），乾隆以「與天朝禮制不合」回絕所有要求，並在敕書中充分展現清廷「以農立國、自給自足」與「天朝上國」的觀念。",
-    "keyPoint": "1792 年馬甘尼拒行三跪九叩之禮，乾隆敕書反映中英經貿與外交觀念衝突"
+    "keyPoint": "1792 年馬甘尼拒行三跪九叩之禮，乾隆敕書反映中英經貿與外交觀念衝突",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq1-03",
@@ -4471,12 +8085,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
-      "2016",
+      "2025",
       "2018",
-      "2025"
+      "2016",
+      "2013"
     ],
     "question": "1832 年英國取消東印度公司專營權後，於 1834 年派任哪一位「駐華商務總監」來華？他因不經公行、改用「平行款式」致函兩廣總督盧坤而被逐出廣州，更一度調兵炮轟虎門？",
     "options": [
@@ -4487,7 +8101,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1834 年律勞卑私入廣州，不經公行轉達並以「平行款式」致函兩廣總督盧坤，自稱「正貴大臣」，因未用下級呈上級的「遞稟」格式而被逐。律勞卑憤而炮轟虎門致中英貿易中止，後病逝澳門前明言「只有戰爭才可解決糾紛」。",
-    "keyPoint": "1834 年律勞卑事件因「平行款式」與「遞稟」之爭引爆武力衝突"
+    "keyPoint": "1834 年律勞卑事件因「平行款式」與「遞稟」之爭引爆武力衝突",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq1-04",
@@ -4495,12 +8113,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
-      "2013",
+      "2025",
       "2016",
-      "2025"
+      "2013",
+      "2012"
     ],
     "question": "清臣黃爵滋曾痛陳：「非耗銀於內地，實漏銀於外夷。」鴉片戰爭前後白銀大量外流，導致「銀貴錢賤」惡化。每兩白銀兌換銅錢的價值，由 1833 年的 1,300 文升至 1840 年的 1,600 文，戰後至 1849 年更攀升至多少文？",
     "options": [
@@ -4511,7 +8129,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1830 年代中國每年外流白銀約 500 萬兩（佔清廷年收入 1/10）；鴉片戰後賠款、洋貨傾銷及鴉片走私令 1843–1846 年漏銀達 4,700 萬兩，每兩銀值由 1840 年 1,600 文急升至 1849 年 2,355 文銅錢，百姓須以白銀納稅，生計雪上加霜。",
-    "keyPoint": "銀貴錢賤數據：每兩銀值 1833 年 1,300 文 → 1840 年 1,600 文 → 1849 年 2,355 文"
+    "keyPoint": "銀貴錢賤數據：每兩銀值 1833 年 1,300 文 → 1840 年 1,600 文 → 1849 年 2,355 文",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-05",
@@ -4519,11 +8141,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2016",
       "2013",
-      "2016"
+      "2012"
     ],
     "question": "鴉片戰後，廢除公行、五口通商及協定關稅等條款令洋貨大量湧入中國，1845 年英貨對華銷額比戰前增逾 4 倍。下列哪項具體史實最能印證當時中國本土手工業受到沉重打擊？",
     "options": [
@@ -4534,7 +8156,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1845 年英國對華棉紡品銷額達 100 萬英鎊，低價洋棉紗傾銷導致中國土布滯銷，珠江三角洲一帶首當其衝，順德、佛山紡織女工停工，廣州棉花廠倒閉，傳統自給自足的自然經濟逐步解體。",
-    "keyPoint": "1845 年英貨銷額增逾 4 倍，順德佛山女工停工、廣州棉花廠倒閉"
+    "keyPoint": "1845 年英貨銷額增逾 4 倍，順德佛山女工停工、廣州棉花廠倒閉",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-06",
@@ -4544,9 +8170,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": false,
     "dseYears": [
-      "2012",
+      "2016",
       "2013",
-      "2016"
+      "2012"
     ],
     "question": "鴉片戰敗後，部分有識之士開始檢視中國軍器不足，林則徐譯出《四洲志》並交予魏源。魏源據此編成哪一部著作，提出「師夷長技以制夷」，成為日後洋務運動的思想依據？",
     "options": [
@@ -4557,7 +8183,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "林則徐在廣州時組織翻譯《地理百科大全》為《四洲志》，後交予魏源；魏源在此基礎上增補編成《海國圖志》，首倡「師夷長技以制夷」，主張學習西方先進軍事技術以抵禦外侮。",
-    "keyPoint": "林則徐《四洲志》→ 魏源《海國圖志》「師夷長技以制夷」"
+    "keyPoint": "林則徐《四洲志》→ 魏源《海國圖志》「師夷長技以制夷」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq1-07",
@@ -4565,17 +8195,21 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
-      "2016",
+      "2025",
       "2018",
-      "2025"
+      "2016",
+      "2013"
     ],
     "question": "鴉片戰爭慘敗後，清廷隨即深感「船堅炮利」之必要，並於道光年間推行洋務運動以圖自強。",
     "answer": false,
     "explanation": "鴉片戰爭後，清廷並未推行任何實質改革，仍抱持「天朝上國」心態；直至 1860 年英法聯軍攻陷北京、火燒圓明園後，恭親王奕訢、曾國藩、李鴻章等才於 1861 年開展洋務運動。",
-    "keyPoint": "鴉片戰後清廷未推行改革，洋務運動始於英法聯軍之役後的 1861 年"
+    "keyPoint": "鴉片戰後清廷未推行改革，洋務運動始於英法聯軍之役後的 1861 年",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq1-08",
@@ -4583,17 +8217,21 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "tf",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
-      "2013",
+      "2025",
       "2016",
-      "2025"
+      "2013",
+      "2012"
     ],
     "question": "「值百抽五」關稅、「領事裁判權」及「片面最惠國待遇」均明文載於 1842 年簽訂的《南京條約》正約之中。",
     "answer": false,
     "explanation": "1842 年《南京條約》正約僅訂明關稅由雙方「秉公議定則例」；至於「值百抽五」（5% 關稅）、設租界、領事裁判權、片面最惠國待遇及軍艦進駐口岸，則載於 1843 年的兩份附約《五口通商章程》及《虎門條約》。",
-    "keyPoint": "值百抽五、租界、領事裁判權及片面最惠國待遇載於 1843 年附約，非《南京條約》正約"
+    "keyPoint": "值百抽五、租界、領事裁判權及片面最惠國待遇載於 1843 年附約，非《南京條約》正約",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-09",
@@ -4601,12 +8239,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
-      "2016",
+      "2025",
       "2018",
-      "2025"
+      "2016",
+      "2013"
     ],
     "question": "將鴉片戰爭前四次英國外交交涉的使臣與其對應史實配對：",
     "pairs": [
@@ -4628,7 +8266,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清代乾隆、嘉慶、道光三朝，英使先後四次來華交涉通商與外交平等皆以失敗告終，中英在外交禮儀與貿易制度上的積怨最終演變為武力衝突。",
-    "keyPoint": "四次英使交涉（馬甘尼、阿美士德、律勞卑、義律）皆因外交與經貿衝突失敗"
+    "keyPoint": "四次英使交涉（馬甘尼、阿美士德、律勞卑、義律）皆因外交與經貿衝突失敗",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq1-10",
@@ -4636,12 +8278,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "match",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
-      "2013",
+      "2025",
       "2016",
-      "2025"
+      "2013",
+      "2012"
     ],
     "question": "將《南京條約》及其附約條款與其所損害的中國主權配對：",
     "pairs": [
@@ -4663,7 +8305,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "《南京條約》及附約令中國喪失領土、領海／國防、關稅自主、司法等主權，再加上片面最惠國待遇，開近代列強以「炮艦政策」迫簽不平等條約的先例。",
-    "keyPoint": "《南京條約》及附約條款與五大主權喪失的扣連關係"
+    "keyPoint": "《南京條約》及附約條款與五大主權喪失的扣連關係",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-11",
@@ -4671,11 +8317,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
+      "2024",
       "2018",
-      "2024"
+      "2013"
     ],
     "question": "鴉片戰後，有英國資本家樂觀聲稱：「只消中國人每人每年需用一頂睡帽，那英格蘭現有的工廠就已經供給不上了。」然而事實卻是英國對華貿易總額由 1845 年約 236 萬英鎊，跌至 1854 年的約多少？",
     "options": [
@@ -4686,7 +8332,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "由於中國自給自足的農業社會尚未完全瓦解，國人對外貨需求有限，英國對華貿易總額由 1845 年約 236 萬英鎊跌至 1854 年的 100 萬英鎊。英國歸咎於只開五口致銷售渠道受限，遂力主修約以增開商埠。",
-    "keyPoint": "英貨滯銷數據：1845 年 236 萬英鎊 → 1854 年跌至 100 萬英鎊"
+    "keyPoint": "英貨滯銷數據：1845 年 236 萬英鎊 → 1854 年跌至 100 萬英鎊",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-12",
@@ -4694,11 +8344,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
+      "2024",
       "2018",
-      "2024"
+      "2013"
     ],
     "question": "在英法聯軍之役爆發前的「廣州入城問題」中，廣州居民自發組織「團練」堅拒英人入城。先後出任兩廣總督，不但未緩和民憤，反而鼓勵排外並對英方採取拖延策略的是哪兩位官員？",
     "options": [
@@ -4709,7 +8359,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "鴉片戰後華洋衝突頻生，廣州民眾自發「團練」拒英人入城，先後任兩廣總督的徐廣縉和葉名琛鼓勵民氣並拖延不理英人入城要求，惹來英使兼香港總督文翰派艦至珠江口威嚇，中英積怨日深。",
-    "keyPoint": "廣州入城問題：團練拒入城、徐廣縉與葉名琛拖延鼓勵、文翰派艦威嚇"
+    "keyPoint": "廣州入城問題：團練拒入城、徐廣縉與葉名琛拖延鼓勵、文翰派艦威嚇",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-13",
@@ -4717,11 +8371,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
+      "2024",
       "2018",
-      "2024"
+      "2013"
     ],
     "question": "下列哪項關於 1856 年 10 月「亞羅號事件」的敘述是正確的？",
     "options": [
@@ -4732,7 +8386,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "廣東水師懷疑「亞羅號」走私鴉片，登船搜查並拘捕 12 名水手；即使該船在香港的註冊牌照已過期，英駐廣州領事巴夏禮仍指清廷扯毀英國國旗並要求放人道歉。葉名琛放人但拒道歉，英使寶寧遂派艦炮轟廣州，戰爭爆發。",
-    "keyPoint": "1856.10 亞羅號事件：拘 12 水手、牌照過期、巴夏禮施壓、葉名琛放人拒道歉"
+    "keyPoint": "1856.10 亞羅號事件：拘 12 水手、牌照過期、巴夏禮施壓、葉名琛放人拒道歉",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-14",
@@ -4740,11 +8398,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "比較 1858 年《天津條約》與 1860 年《北京條約》的內容，下列哪一組條款屬於 1860 年《北京條約》新增的規定？",
     "options": [
@@ -4755,7 +8413,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "公使駐京、長江內河航行權、鴉片弛禁、洋人幫辦海關、增開十口及 2.5% 子口稅均屬 1858 年《天津條約》內容；1860 年《北京條約》除重申前約有效外，新增割讓九龍半島南部（界限街以南）、增開天津、英法賠款各增至 800 萬兩加恤金、教士各省置業建堂及准許華工出國。",
-    "keyPoint": "區分 1858《天津條約》與 1860《北京條約》的新增條款"
+    "keyPoint": "區分 1858《天津條約》與 1860《北京條約》的新增條款",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "lq1-15",
@@ -4763,11 +8425,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "《天津條約》規定取消「常關稅」，洋貨輸入內地或外商在華採購土產原料，只需一次性繳納多少「子口稅」？同時清廷須聘用洋人幫辦海關，當中哪位英人更掌管中國海關長達 40 多年？",
     "options": [
@@ -4778,7 +8440,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "《天津條約》規定洋貨輸入內地及外商採購土產只須繳納 2.5% 子口稅，稅率遠較華商優惠，嚴重削弱本土貨品競爭力；同時英人李泰國、赫德先後任海關總稅務司，其中赫德掌管中國海關 40 多年，令中國徹底喪失關稅自主權。",
-    "keyPoint": "2.5% 子口稅與英人赫德掌管海關 40 多年，令中國關稅自主權盡失"
+    "keyPoint": "2.5% 子口稅與英人赫德掌管海關 40 多年，令中國關稅自主權盡失",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-16",
@@ -4788,9 +8454,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "《天津條約》及《北京條約》准許傳教士入內地自由傳教並於各省租地建堂，部分教士憑「治外法權」及「寬容條款」包庇不法教徒，引發教案頻生。下列哪一宗著名教案於 1870 年爆發，最終引發法等 7 國軍艦施壓？",
     "options": [
@@ -4801,7 +8467,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1870 年天津教案因民間傳言法國教士拐賣小孩、挖眼剖心製藥，數千民眾圍攻教堂並毆斃法國領事，法國聯同英美等 7 國派軍艦施壓，清廷被迫賠償道歉。此類教案令民間排外情緒日熾，為義和團與八國聯軍之役埋下伏線。",
-    "keyPoint": "1870 年天津教案印證內地自由傳教引發教案頻生與排外情緒高漲"
+    "keyPoint": "1870 年天津教案印證內地自由傳教引發教案頻生與排外情緒高漲",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-17",
@@ -4809,16 +8479,20 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2013",
+      "2024",
       "2018",
-      "2024"
+      "2013"
     ],
     "question": "1854 年，英國援引《虎門條約》的「片面最惠國待遇」，聯同據《望廈》《黃埔條約》享有「十二年修約權」的美、法兩國，向清廷提出加開商埠、鴉片合法化、公使駐京及內地傳教等修約要求。",
     "answer": true,
     "explanation": "1844 年美、法簽訂《望廈條約》及《黃埔條約》時取得十二年修約權，英國於 1854 年援引片面最惠國待遇聯同美、法提出經濟、外交及社會三大範疇的修約要求，遭兩廣總督葉名琛及清廷拒絕，成為戰爭爆發的重要近因。",
-    "keyPoint": "1854 年英美法三國修約交涉破裂是英法聯軍之役的三大近因之一"
+    "keyPoint": "1854 年英美法三國修約交涉破裂是英法聯軍之役的三大近因之一",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-18",
@@ -4828,13 +8502,17 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": false,
     "dseYears": [
-      "2021",
-      "2024"
+      "2024",
+      "2021"
     ],
     "question": "1860 年英法聯軍攻陷北京並火燒圓明園時，在位的道光帝倉皇逃往熱河承德避暑山莊，並命恭親王奕訢留京議和。",
     "answer": false,
     "explanation": "英法聯軍之役（1856–1860）期間在位的清朝皇帝是咸豐帝（道光帝在位期間為第一次鴉片戰爭）。1860 年咸豐帝逃往熱河承德避暑山莊，由恭親王奕訢留京與聯軍簽訂《北京條約》。",
-    "keyPoint": "1860 年咸豐帝逃往熱河承德避暑山莊，恭親王奕訢留京議和"
+    "keyPoint": "1860 年咸豐帝逃往熱河承德避暑山莊，恭親王奕訢留京議和",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-19",
@@ -4842,11 +8520,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "將英法聯軍之役前後列強迫簽的條約與其核心內容配對：",
     "pairs": [
@@ -4868,7 +8546,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "英法聯軍之役不僅令英法透過《天津》《北京條約》大舉擴張權益，俄國更以「調停有功」為名，於 1858 及 1860 年掠奪中國東北逾百萬里領土。",
-    "keyPoint": "英法《天津》《北京條約》與俄國《璦琿》《中俄北京條約》的核心條款"
+    "keyPoint": "英法《天津》《北京條約》與俄國《璦琿》《中俄北京條約》的核心條款",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-20",
@@ -4876,11 +8558,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "match",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "將《天津》《北京條約》的條款與其對晚清社會經濟的具體影響配對：",
     "pairs": [
@@ -4902,7 +8584,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "英法聯軍戰後條約的破壞遠超鴉片戰爭：通商口岸深入長江腹地與華北東北，鴉片合法化後 1859–1870 年香港每年進口量增 40%，華工出國則造成大量沿海百姓被誘騙虐待。",
-    "keyPoint": "條約條款扣連農村經濟崩潰、鴉片流毒、教案頻生與華工受剝削"
+    "keyPoint": "條約條款扣連農村經濟崩潰、鴉片流毒、教案頻生與華工受剝削",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-21",
@@ -4912,8 +8598,8 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2018",
-      "2023"
+      "2023",
+      "2018"
     ],
     "question": "日本明治維新後奉行「征韓論」，逐步以朝鮮為侵華跳板。1884 年「甲申事變」後，中日於 1885 年簽訂哪一份條約，議定朝鮮日後遇事中日須共同出兵並先通知對方，為 1894 年東學黨之亂日軍入朝埋下伏線？",
     "options": [
@@ -4924,7 +8610,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "日本入侵朝鮮分為四步：1876《江華島條約》（否認清廷宗主權）→ 1882 壬午事變《濟物浦條約》（獲駐軍權）→ 1884 甲申事變後 1885《中日天津條約》（須共同出兵並通知對方）→ 1894 東學黨之亂日軍拒撤兵並偷襲牙山，甲午戰爭爆發。",
-    "keyPoint": "日本入侵朝鮮四步曲：1876 江華島 → 1882 濟物浦 → 1885 中日天津 → 1894 東學黨"
+    "keyPoint": "日本入侵朝鮮四步曲：1876 江華島 → 1882 濟物浦 → 1885 中日天津 → 1894 東學黨",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-22",
@@ -4934,9 +8624,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2023",
       "2018",
-      "2023"
+      "2011SP"
     ],
     "question": "甲午戰前，慈禧連續 6 年每年挪用 400 萬兩海軍經費修築頤和園，令北洋艦隊裝備落後整代；反觀日本積極籌款逾 1.5 億日元購置新艦。當時日本主力艦「吉野號」時速達 23 海里，而中國「致遠號」時速僅為多少？",
     "options": [
@@ -4947,7 +8637,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "北洋艦隊 25 艘艦艇全為 1888 年前下水，缺大口徑砲彈且速射炮少，「致遠號」時速僅 18 海里；相反日本 33 艘艦中有 9 艘於 1889 年後下水，向英國搶購的「吉野號」時速達 23 海里，在黃海海戰中佔盡優勢。",
-    "keyPoint": "中海軍備對比：慈禧 6 年年挪 400 萬兩修頤和園；致遠號 18 海里 vs 吉野號 23 海里"
+    "keyPoint": "中海軍備對比：慈禧 6 年年挪 400 萬兩修頤和園；致遠號 18 海里 vs 吉野號 23 海里",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "lq1-23",
@@ -4957,8 +8651,8 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2018",
-      "2023"
+      "2023",
+      "2018"
     ],
     "question": "下列哪一項正確按時間先後順序排列甲午戰爭的關鍵戰役？",
     "options": [
@@ -4969,7 +8663,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "甲午戰事由南韓推進至北韓再攻入中國本土：1894 年 7 月豐島海戰（擊沉「高陞號」）、牙山之役 → 8 月 1 日正式宣戰 → 9 月平壤之役、黃海海戰 → 10 月遼東之役（陷大連、旅順）→ 1895 年 1 月威海衛海戰（北洋全滅）→ 3 月陷遼南與澎湖。",
-    "keyPoint": "甲午戰事三階段時序：南韓（豐島、牙山）→ 北韓（平壤、黃海）→ 中國（遼東、威海衛）"
+    "keyPoint": "甲午戰事三階段時序：南韓（豐島、牙山）→ 北韓（平壤、黃海）→ 中國（遼東、威海衛）",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-24",
@@ -4979,9 +8677,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2023",
       "2018",
-      "2023"
+      "2011SP"
     ],
     "question": "《李鴻章全集》中有言：「以北洋一隅之力，搏倭人全國之師。」這句引文最直接反映了甲午戰爭中清軍哪一項戰敗原因？",
     "options": [
@@ -4992,7 +8690,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "清軍派系林立，洋務官員各保政治資本：1884 年中法戰爭時北洋拒救福建船隊；甲午戰時南洋（左宗棠舊系）、廣東艦隊亦袖手旁觀，獨留李鴻章的北洋艦隊與淮軍苦戰；相反日本全國合組「聯合艦隊」齊心出擊。",
-    "keyPoint": "「以北洋一隅之力，搏倭人全國之師」反映清軍派系林立、南洋廣東艦隊拒援"
+    "keyPoint": "「以北洋一隅之力，搏倭人全國之師」反映清軍派系林立、南洋廣東艦隊拒援",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "lq1-25",
@@ -5002,9 +8704,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "因果影響",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2023",
       "2018",
-      "2023"
+      "2011SP"
     ],
     "question": "1894 年 9 月黃海海戰後，北洋艦隊實力尚存，但李鴻章卻為「保船制敵」下令艦隊退守何處且只守不巡，致令中國喪失黃海制海權，最終遭日軍海陸夾擊而全軍覆沒？",
     "options": [
@@ -5015,7 +8717,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "李鴻章唯恐耗盡自身政治資本，下令北洋艦隊退守山東半島的威海衛軍港避戰，令日軍輕易掌握黃海制海權並攻陷遼東、山東半島；1895 年 1 月日軍前後夾擊威海衛，北洋艦隊全軍覆沒，提督丁汝昌自殺。",
-    "keyPoint": "李鴻章「保船制敵」退守威海衛，喪失黃海制海權致北洋全滅"
+    "keyPoint": "李鴻章「保船制敵」退守威海衛，喪失黃海制海權致北洋全滅",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
   },
   {
     "id": "lq1-26",
@@ -5025,11 +8731,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2012",
-      "2014",
-      "2019",
+      "2023",
       "2022",
-      "2023"
+      "2019",
+      "2014",
+      "2012"
     ],
     "question": "1895 年《馬關條約》規定中國須賠償日本軍費 2 億兩白銀，加上「三國迫日還遼」後的「贖遼費」3,000 萬兩，總額高達清廷年收入的多少倍，迫使清廷向英德、法俄大舉外債？",
     "options": [
@@ -5040,7 +8746,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "兩次鴉片戰爭賠款尚可透過加稅應付，但甲午賠款與贖遼費合計 2.3 億兩，達清廷年收入的 3 倍且須 3 年內還清。清廷唯有向英、德借貸 1.12 億兩，向法、俄借貸 9,800 萬兩，並以鐵路與礦山權作抵押，經濟命脈受控。",
-    "keyPoint": "2 億兩賠款＋3,000 萬兩贖遼費＝清廷年收入 3 倍，迫使大舉外債"
+    "keyPoint": "2 億兩賠款＋3,000 萬兩贖遼費＝清廷年收入 3 倍，迫使大舉外債",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-27",
@@ -5050,11 +8760,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "因果影響",
     "isHot": true,
     "dseYears": [
-      "2012",
-      "2014",
-      "2019",
+      "2023",
       "2022",
-      "2023"
+      "2019",
+      "2014",
+      "2012"
     ],
     "question": "《馬關條約》中哪一項開創先例的經濟條款，使各國援引片面最惠國待遇紛紛在華直接投資（1895–1902 年外資工廠達 922 間），利用中國廉價勞工與原料低成本生產，沉重打擊中國民族工業？",
     "options": [
@@ -5065,7 +8775,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "過往外資僅能傾銷洋貨，因運費高昂尚未完全壟斷市場；《馬關條約》首准日本在通商口岸設廠後，列強援引最惠國待遇蜂擁而至（1895–1902 年設廠 922 間），就地取材生產，令中國民族工商業難以競爭。",
-    "keyPoint": "《馬關條約》准日「在華設廠」，1895–1902 年外資工廠達 922 間，重創民族工業"
+    "keyPoint": "《馬關條約》准日「在華設廠」，1895–1902 年外資工廠達 922 間，重創民族工業",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-28",
@@ -5073,11 +8787,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
-      "2012",
+      "2023",
       "2014",
-      "2023"
+      "2012"
     ],
     "question": "甲午戰前日本年收入僅約 8,000 萬日元，戰後獲得折合 3.5 億日元的巨額賠款，並將當中約多少比例用於擴充海陸軍備，令其侵華野心大為膨脹？",
     "options": [
@@ -5088,7 +8802,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "日本將甲午賠款 3.5 億日元中的 85% 投入軍備擴張（陸軍 5,700 萬、海軍 1.39 億及 3,000 萬添購新艦），並掠奪台灣與朝鮮資源，初步實現「大陸政策」，軍力大增。",
-    "keyPoint": "日本獲 3.5 億日元賠款並將 85% 擴充軍備，侵華野心膨脹"
+    "keyPoint": "日本獲 3.5 億日元賠款並將 85% 擴充軍備，侵華野心膨脹",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-29",
@@ -5098,14 +8816,18 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": true,
     "dseYears": [
-      "2012",
+      "2023",
       "2014",
-      "2023"
+      "2012"
     ],
     "question": "1895 年 4 月甲午戰敗簽訂《馬關條約》，直接促使孫中山在戰後創立興中會，正式踏上推翻滿清的革命之路。",
     "answer": false,
     "explanation": "孫中山早於甲午戰爭期間的 1894 年 11 月已創立興中會。1895 年甲午戰敗標誌三十多年洋務運動徹底失敗，是令孫中山等人的革命意志更為堅定，並促使更多國人認清清廷腐敗而投身革命，而非促使他此時才開始革命。",
-    "keyPoint": "孫中山於 1894.11 已創興中會，甲午戰敗是令革命意志更堅定"
+    "keyPoint": "孫中山於 1894.11 已創興中會，甲午戰敗是令革命意志更堅定",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-30",
@@ -5115,14 +8837,18 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2023",
       "2018",
-      "2023"
+      "2011SP"
     ],
     "question": "甲午戰爭前夕，清廷內部陷入和戰不定之爭：光緒帝與翁同龢等帝黨主張主戰，而掌握實權的慈禧太后（恐影響其六十大壽慶典）與李鴻章（憂毀北洋艦隊）等后黨則傾向主和。",
     "answer": true,
     "explanation": "帝黨認為北洋艦隊戰前號稱亞洲第一、全球第八，足以一戰，但光緒帝無實權；后黨慈禧鄙視日本且顧忌六十大壽，李鴻章鑑於 1884 年福建船隊被滅而欲保北洋艦隊，致清廷錯失備戰先機。",
-    "keyPoint": "和戰不定：帝黨（光緒、翁同龢）主戰 vs 后黨（慈禧、李鴻章）主和"
+    "keyPoint": "和戰不定：帝黨（光緒、翁同龢）主戰 vs 后黨（慈禧、李鴻章）主和",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "lq1-31",
@@ -5132,8 +8858,8 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2018",
-      "2023"
+      "2023",
+      "2018"
     ],
     "question": "將甲午戰爭期間的清軍將領與其史實表現配對：",
     "pairs": [
@@ -5155,7 +8881,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "時人評甲午清軍「兵士不想殺敵，將領不懂軍事」，除鄧世昌等少數英勇殉國者外，葉志超、衛汝貴、方伯謙等臨陣退縮或紀律渙散，加上陸將丁汝昌統率海軍未設副指揮官，終致慘敗。",
-    "keyPoint": "甲午將領表現：鄧世昌殉國 vs 葉志超棄城、丁汝昌不諳海戰、方伯謙逃脫"
+    "keyPoint": "甲午將領表現：鄧世昌殉國 vs 葉志超棄城、丁汝昌不諳海戰、方伯謙逃脫",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "lq1-32",
@@ -5165,10 +8895,10 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2012",
-      "2014",
+      "2023",
       "2019",
-      "2023"
+      "2014",
+      "2012"
     ],
     "question": "甲午戰後清廷向列強大舉外債以付賠款，將列強與其所抵押取得的鐵路修築權及礦山開採權配對：",
     "pairs": [
@@ -5190,7 +8920,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清廷向英德借貸 1.12 億兩、向法俄借貸 9,800 萬兩，被迫以各省鐵路修築權與礦山開採權作抵押，使中國經濟命脈落入列強手中，亦為列強劃分勢力範圍鋪路。",
-    "keyPoint": "甲午戰後大舉外債抵押鐵路與礦山權予英、法、德、俄四國"
+    "keyPoint": "甲午戰後大舉外債抵押鐵路與礦山權予英、法、德、俄四國",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-33",
@@ -5200,9 +8934,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2019",
       "2014",
-      "2019"
+      "2011SP"
     ],
     "question": "1896 年，俄國自恃「三國迫日還遼」有功，以「共同防日」為名誘迫清廷簽訂哪一份條約，確立清廷「聯俄制日」方針，並在外洩後引發列強爭相援引最惠國待遇劃分勢力範圍？",
     "options": [
@@ -5213,7 +8947,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1896 年《中俄密約》使俄國取得東北鐵路修築權、礦山開採權及戰時使用港口權，東北遂成其勢力範圍。密約外洩後，列強本著「利益均霑」原則爭相援引最惠國待遇，於 1898–1899 年掀起瓜分中國狂潮。",
-    "keyPoint": "1896《中俄密約》確立「聯俄制日」，外洩後引發列強劃分勢力範圍"
+    "keyPoint": "1896《中俄密約》確立「聯俄制日」，外洩後引發列強劃分勢力範圍",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-34",
@@ -5223,9 +8961,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2019",
       "2014",
-      "2019"
+      "2011SP"
     ],
     "question": "1898 年，德國以「迫日還遼有功」及哪一宗教士被殺事件為藉口，強租膠州灣 99 年，並將山東劃為其勢力範圍？",
     "options": [
@@ -5236,7 +8974,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1898 年德國藉口迫日還遼有功及山東曹州教案德籍教士被殺，強租膠州灣 99 年並奪取山東鐵路與礦山權；隨後俄國即藉口「助清抗德」強租旅順、大連 25 年，觸發五國瓜分狂潮。",
-    "keyPoint": "德國藉山東曹州教案強租膠州灣（99 年）、劃山東為勢力範圍"
+    "keyPoint": "德國藉山東曹州教案強租膠州灣（99 年）、劃山東為勢力範圍",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-35",
@@ -5246,8 +8988,8 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2011SP",
-      "2014"
+      "2014",
+      "2011SP"
     ],
     "question": "1870–80 年代，英國在華商業優勢明顯，佔中國每年貨物進出口總額約多少比例並壟斷長江航運？甲午戰後因憂慮被列強勢力範圍排斥，英國遂游說美國提出「門戶開放政策」。",
     "options": [
@@ -5258,7 +9000,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "英國最早入侵中國，1870–80 年代佔中國每年貨物進出口總額 50%–60% 並壟斷長江航運。甲午戰後列強劃定勢力範圍互相排斥，英國恐被局限於長江流域，遂慫恿剛佔領菲律賓、尚未在華劃界的美國提出門戶開放政策。",
-    "keyPoint": "英國佔 1870–80 年代中國進出口總額 50%–60%，為保商業優勢慫恿美國提門戶開放"
+    "keyPoint": "英國佔 1870–80 年代中國進出口總額 50%–60%，為保商業優勢慫恿美國提門戶開放",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-36",
@@ -5268,8 +9014,8 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2011SP",
-      "2014"
+      "2014",
+      "2011SP"
     ],
     "question": "1899 年，美國國務卿海約翰向英、德、法、日、俄、意 6 國發表《門戶開放政策》照會，大原則為「機會均等、利益均沾」。下列哪一項**並非**照會的具體內容？",
     "options": [
@@ -5280,7 +9026,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "海約翰照會明確規定「各國不得干涉他國在華所獲的勢力範圍、租借地、通商口岸等既得利益」，並非要求各國撤銷勢力範圍。因此，該政策實際上變相承認了列強在華的既得權益。",
-    "keyPoint": "1899 年海約翰照會維護列強既有利益，並非撤銷勢力範圍與租借地"
+    "keyPoint": "1899 年海約翰照會維護列強既有利益，並非撤銷勢力範圍與租借地",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-37",
@@ -5290,14 +9040,18 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2019",
       "2014",
-      "2019"
+      "2011SP"
     ],
     "question": "在晚清列強侵華過程中，「割讓」與「租借」的主要分別在於前者屬永久性轉移領土主權，後者則訂有年期（如 25 年、30 年或 99 年）；而「勢力範圍」則指一國在特定區域獨佔權益並禁止他國染指。",
     "answer": true,
     "explanation": "割讓（如香港島、九龍南部、台灣）為永久性；租借（如膠州灣、新界、廣州灣 99 年；旅大、威海衛 25 年；福州部分地區 30 年）則設有年期。勢力範圍則是一國獨佔該區路礦等特權並要求清廷不得割讓予他國。",
-    "keyPoint": "概念辨析：割讓（永久）vs 租借（有年期）vs 勢力範圍（獨佔權益禁他國染指）"
+    "keyPoint": "概念辨析：割讓（永久）vs 租借（有年期）vs 勢力範圍（獨佔權益禁他國染指）",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "lq1-38",
@@ -5307,13 +9061,17 @@ window.BUILTIN_QUESTIONS = [
     "category": "因果影響",
     "isHot": true,
     "dseYears": [
-      "2011SP",
-      "2014"
+      "2014",
+      "2011SP"
     ],
     "question": "《門戶開放政策》對中國利弊參半：正面而言，各國同意保持中國領土與行政完整，使中國免於被直接瓜分；負面而言，它變相承認列強在華勢力範圍，令中國淪為列強共同支配的半殖民地。",
     "answer": true,
     "explanation": "門戶開放政策雖緩和了列強間的衝突（如英德法爭奪盧漢鐵路幾近開戰）並使中國領土主權維持現狀、免於亡國瓜分，但卻默認各國既得利益，使列強在華的經濟入侵得以持續。",
-    "keyPoint": "門戶開放利弊：免於直接瓜分（＋），但變相承認勢力範圍、淪為半殖民地（－）"
+    "keyPoint": "門戶開放利弊：免於直接瓜分（＋），但變相承認勢力範圍、淪為半殖民地（－）",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq1-39",
@@ -5323,9 +9081,9 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2011SP",
+      "2019",
       "2014",
-      "2019"
+      "2011SP"
     ],
     "question": "將 1898–1899 年四個列強與其強租港灣及劃定的勢力範圍配對：",
     "pairs": [
@@ -5347,7 +9105,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1898–1899 年五國瓜分中國狂潮中，除德、俄、英、法四國外，日本亦強迫清廷承認台灣對岸的福建為其勢力範圍，並於 1899 年租借福州部分地區 30 年。",
-    "keyPoint": "五國勢力範圍與租借地：德山東、俄東北蒙疆、英長江粵滇、法滇桂粵、日福建"
+    "keyPoint": "五國勢力範圍與租借地：德山東、俄東北蒙疆、英長江粵滇、法滇桂粵、日福建",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-40",
@@ -5357,8 +9119,8 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": true,
     "dseYears": [
-      "2011SP",
-      "2014"
+      "2014",
+      "2011SP"
     ],
     "question": "將 1899 年美國《門戶開放政策》照會的原則與其具體規定配對：",
     "pairs": [
@@ -5380,7 +9142,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "海約翰照會以「機會均等、利益均沾」為總原則，透過保持中國領土行政完整、維護各國既有利益、統一按中國關稅徵收及運費港口稅相等，讓美國得以進入中國市場並緩和列強衝突。",
-    "keyPoint": "1899 年門戶開放照會五大要點：尊重主權、維護既有利益、約定關稅、運費相等、機會均等"
+    "keyPoint": "1899 年門戶開放照會五大要點：尊重主權、維護既有利益、約定關稅、運費相等、機會均等",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-q01",
@@ -5388,7 +9154,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -5404,7 +9170,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "地方稅吏以規禮銀苛索，實際稅率飆升至20%。",
-    "keyPoint": "實際稅率20%"
+    "keyPoint": "實際稅率20%",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-q02",
@@ -5412,7 +9182,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -5428,7 +9198,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "取消常關稅後洋貨入內地僅一次性繳2.5%子口稅。",
-    "keyPoint": "2.5%子口稅"
+    "keyPoint": "2.5%子口稅",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-q03",
@@ -5436,7 +9210,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -5451,7 +9225,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1860年咸豐帝逃往熱河承德避暑山莊，留恭親王奕訢議和。",
-    "keyPoint": "咸豐帝逃熱河"
+    "keyPoint": "咸豐帝逃熱河",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-q04",
@@ -5475,7 +9253,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "條約准日設廠後各國援最惠國待遇設廠達922間，重創民族工業。",
-    "keyPoint": "外資設廠922間"
+    "keyPoint": "外資設廠922間",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-q05",
@@ -5498,7 +9280,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "南洋與廣東艦隊袖手旁觀，僅李鴻章北洋艦隊孤軍應戰。",
-    "keyPoint": "派系林立不團結"
+    "keyPoint": "派系林立不團結",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-q06",
@@ -5521,7 +9307,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "德國藉1897年山東曹州教案德籍教士遇害，強租膠州灣99年。",
-    "keyPoint": "山東曹州教案"
+    "keyPoint": "山東曹州教案",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq1-q07",
@@ -5529,7 +9319,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "鴉片戰爭",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -5556,7 +9346,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "以具體數據與地名例子佐證鴉片戰爭影響，答題更具說服力。",
-    "keyPoint": "鴉片戰爭影響史例"
+    "keyPoint": "鴉片戰爭影響史例",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq1-q08",
@@ -5564,7 +9358,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "英法聯軍之役",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2024",
@@ -5591,7 +9385,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "熟記赫德、天津教案、俄國兩約與華工數據，全面覆蓋聯軍影響。",
-    "keyPoint": "英法聯軍影響史例"
+    "keyPoint": "英法聯軍影響史例",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq1-q09",
@@ -5625,7 +9423,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "甲午敗因結合數據、將領與戰略史例，能精準回應長答題。",
-    "keyPoint": "甲午戰敗原因史例"
+    "keyPoint": "甲午戰敗原因史例",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "因果與背景分析",
+    "isHotType": true
   },
   {
     "id": "lq1-q10",
@@ -5660,7 +9462,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "清楚記住德、俄、英、法強租港灣及年期，亦勿忘日本勢力範圍為福建。",
-    "keyPoint": "列強租借地配對"
+    "keyPoint": "列強租借地配對",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq2-01",
@@ -5668,11 +9474,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
+      "2025",
       "2022",
-      "2025"
+      "2014"
     ],
     "question": "庚子拳亂前夕，外國教會專橫與民教衝突加劇民間排外情緒。以下哪項史實準確描述當時的教會特權與教案？",
     "options": [
@@ -5683,7 +9489,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "英法聯軍之役後列強取得傳教權，部分教會憑領事裁判權橫行無忌，如耶穌會在江南兼併200萬畝土地、廣派銀元招收貧民及流氓惡霸；庚子拳亂前夕山東民教衝突頻生，尤以1897年曹州教案及1899年平原教案最為劇烈。",
-    "keyPoint": "教會專橫與山東曹州、平原教案是八國聯軍之役爆發的社會排外核心史例。"
+    "keyPoint": "教會專橫與山東曹州、平原教案是八國聯軍之役爆發的社會排外核心史例。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-02",
@@ -5691,11 +9501,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
+      "2025",
       "2022",
-      "2025"
+      "2014"
     ],
     "question": "戊戌政變後，慈禧太后對列強仇外情緒日熾，終同意利用義和團排外。以下哪兩項事件最直接激起慈禧仇外？",
     "options": [
@@ -5706,7 +9516,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1898年戊戌政變後，康有為、梁啟超分別獲英、日庇護流亡海外（康在加拿大創保皇會，梁在日本辦《清議報》抨擊慈禧）；其後慈禧擬廢光緒另立溥儁，遭列強拒絕承認而作罷，令慈禧痛恨列強干預內政，遂利用義和團排外。",
-    "keyPoint": "列強庇護康梁流亡及阻撓廢立溥儁，是慈禧仇外並縱容義和團的直接原因。"
+    "keyPoint": "列強庇護康梁流亡及阻撓廢立溥儁，是慈禧仇外並縱容義和團的直接原因。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-03",
@@ -5714,12 +9528,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "1901年清廷與11國簽訂《辛丑條約》，當中關於賠款與財政擔保的具體規定，以下哪項正確？",
     "options": [
@@ -5730,7 +9544,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "《辛丑條約》規定清廷賠款4億5,000萬兩銀元，分39年清還，年息4厘，連息共9億8,000萬兩（相當於清廷12年收入，連地方性賠款達10億兩），並以海關稅、常關稅、鹽稅作擔保，令清廷經濟命脈盡失。",
-    "keyPoint": "庚子賠款本金4.5億兩、39年、年息4厘、本息9.8億兩，以關鹽稅作擔保。"
+    "keyPoint": "庚子賠款本金4.5億兩、39年、年息4厘、本息9.8億兩，以關鹽稅作擔保。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-04",
@@ -5738,11 +9556,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020"
     ],
     "question": "1900年6月中旬，哪兩位外國駐華人員先後在北京遇害，令中外關係急劇惡化並觸發清廷向11國宣戰？",
     "options": [
@@ -5753,7 +9571,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "1900年6月11日日本使館書記杉山彬在北京被清軍所殺，6月20日德國公使克林德亦在北京被清軍殺害。翌日（6月21日）慈禧以光緒名義發表《宣戰詔書》，向英、美、德、法、日、俄、意、奧、西、荷、比11國宣戰。",
-    "keyPoint": "1900年6月杉山彬與克林德遇害後，慈禧於6月21日主動向11國宣戰。"
+    "keyPoint": "1900年6月杉山彬與克林德遇害後，慈禧於6月21日主動向11國宣戰。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-05",
@@ -5761,12 +9583,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "八國聯軍之役期間，李鴻章、劉坤一、張之洞、袁世凱等東南督撫採取哪項舉動，為日後武昌起義各省獨立及民初軍閥割據埋下伏線？",
     "options": [
@@ -5777,7 +9599,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "清廷宣戰後，李鴻章、劉坤一、張之洞、袁世凱等督撫違命拒戰，私簽《東南互保章程》。此舉雖保存東南實力，卻令清廷中央威信蕩然無存，戰後慈禧非但未追究更嘉許「老成謀國」，致地方勢力日增並漸脫離中央控制。",
-    "keyPoint": "《東南互保章程》標誌地方督撫脫離中央控制，動搖清廷統治根基。"
+    "keyPoint": "《東南互保章程》標誌地方督撫脫離中央控制，動搖清廷統治根基。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-06",
@@ -5785,12 +9611,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "八國聯軍之役後，慈禧太后對《辛丑條約》條款「全行照允」，更揚言「量中華之物力，結與國之歡心」。此言論最直接反映戰後哪項政治影響？",
     "options": [
@@ -5801,7 +9627,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "清廷戰前盲目排外、戰後極度媚外（「量中華之物力，結與國之歡心」），加上北京被蹂躪近一年及《辛丑條約》極為苛刻，令有識之士對清廷徹底死心，紛紛加入興中會、華興會、光復會等革命組織，革命思潮澎湃。",
-    "keyPoint": "慈禧戰後媚外言行令清廷威信掃地，直接推動革命思潮高漲。"
+    "keyPoint": "慈禧戰後媚外言行令清廷威信掃地，直接推動革命思潮高漲。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-07",
@@ -5811,14 +9641,18 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": false,
     "dseYears": [
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020"
     ],
     "question": "1900年8月八國聯軍攻入北京及紫禁城後，慈禧太后帶同光緒帝以「西狩」之名倉皇逃往熱河避暑山莊，並下詔痛剿義和團。",
     "answer": false,
     "explanation": "錯誤。1900年8月15日清晨慈禧帶同光緒帝以「西狩」之名逃往西安，並在西安以光緒名義「下詔罪己」及命各地痛剿義和團；逃往熱河避暑山莊的是1860年英法聯軍之役時的咸豐帝。",
-    "keyPoint": "切勿混淆：咸豐逃熱河（英法聯軍），慈禧與光緒逃西安（八國聯軍）。"
+    "keyPoint": "切勿混淆：咸豐逃熱河（英法聯軍），慈禧與光緒逃西安（八國聯軍）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-08",
@@ -5826,17 +9660,21 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "tf",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "《辛丑條約》規定拆毀大沽口至北京沿線炮台、准許各國在京津至山海關鐵路沿線12個戰略要地駐兵，並禁止軍火及製造軍火器械進口中國2年，令首都國防洞開。",
     "answer": true,
     "explanation": "正確。上述軍事條款使京畿防禦工事盡毀，列強可輕易攻入北京，而禁運軍火2年更削弱中國的軍事自衛能力，嚴重損害國防主權。",
-    "keyPoint": "《辛丑條約》拆炮台、12要地駐兵、禁運軍火2年，徹底摧毀京畿國防。"
+    "keyPoint": "《辛丑條約》拆炮台、12要地駐兵、禁運軍火2年，徹底摧毀京畿國防。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-09",
@@ -5844,12 +9682,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "match",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "將《辛丑條約》各項條款與其對應的主權損害或影響配對：",
     "pairs": [
@@ -5871,7 +9709,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "《辛丑條約》各項條款全面侵害中國領土、經濟、行政用人及國防主權，是晚清禍害最深的不平等條約。",
-    "keyPoint": "作答條約影響須將具體條款與對應主權損害精準扣連。"
+    "keyPoint": "作答條約影響須將具體條款與對應主權損害精準扣連。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-10",
@@ -5879,12 +9721,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2014"
     ],
     "question": "將八國聯軍之役中的關鍵人物與其史實表現配對：",
     "pairs": [
@@ -5906,7 +9748,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "山東巡撫毓賢招撫義和拳並改名義和團；其後袁世凱接任鎮壓，迫使團民北上直隸；滿洲保守親貴剛毅等慫恿慈禧稱團民為「義民」；戰後則由慶親王奕劻與李鴻章代表議和簽約。",
-    "keyPoint": "剖析保守分子責任可從慈禧、山東巡撫及滿洲親貴三個層面切入。"
+    "keyPoint": "剖析保守分子責任可從慈禧、山東巡撫及滿洲親貴三個層面切入。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-11",
@@ -5914,11 +9760,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2015",
+      "2026",
       "2022",
-      "2026"
+      "2015"
     ],
     "question": "洋務運動以「師夷長技以制夷」為理論依據，並以「中學為體，西學為用」為綱領。這兩大主張分別出自哪兩位學者及其著作？",
     "options": [
@@ -5929,7 +9775,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "鴉片戰後魏源編《海國圖志》，提出「師夷長技以制夷」（戰艦、火器、養兵練兵之法）；英法聯軍戰後馮桂芬撰《校邠廬抗議》，提出「以中國之倫常名教為原本，輔以諸國富強之術」，奠定「中學為體，西學為用」綱領。",
-    "keyPoint": "魏源《海國圖志》倡師夷長技，馮桂芬《校邠廬抗議》奠定中體西用。"
+    "keyPoint": "魏源《海國圖志》倡師夷長技，馮桂芬《校邠廬抗議》奠定中體西用。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-12",
@@ -5937,13 +9787,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2015",
-      "2017",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2017",
+      "2015"
     ],
     "question": "洋務運動雖大舉興辦軍工與海軍，但因貪污腐化與軍費挪用，最終在甲午戰爭大敗。以下哪項關鍵數據準確反映其軍事弊端？",
     "options": [
@@ -5954,7 +9804,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "江南機器製造總局冗員充斥、貪污嚴重，1874年經費246萬兩卻被貪去568萬兩（超預算300萬兩）；淮軍僅60–70%配備洋槍；北洋艦隊遭慈禧挪用每年400萬兩軍費建頤和園，自1888年起連續6年未添新艦。",
-    "keyPoint": "貪污腐化、以鐵渣代火藥及挪用軍費6年未添艦，是洋務軍事失敗的鐵證。"
+    "keyPoint": "貪污腐化、以鐵渣代火藥及挪用軍費6年未添艦，是洋務軍事失敗的鐵證。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq2-13",
@@ -5962,13 +9816,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2015",
-      "2017",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2017",
+      "2015"
     ],
     "question": "商人鄭觀應痛斥洋務民用企業「名為保商實削商，官督商辦勢如虎」。以下哪項史實最能印證官僚干預與貪污導致企業虧損？",
     "options": [
@@ -5979,7 +9833,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "李鴻章於1883年命盛宣懷督辦上海輪船招商局，變相「官辦」致民資1884年大幅退股，資金由533萬兩跌至1890年275萬兩，1884至1911年累計虧損2,000萬兩；總辦唐廷樞更抵地怡和借25萬兩並私吞5萬兩。",
-    "keyPoint": "上海輪船招商局由盛轉衰與盛宣懷、唐廷樞事例，最能批判官督商辦流弊。"
+    "keyPoint": "上海輪船招商局由盛轉衰與盛宣懷、唐廷樞事例，最能批判官督商辦流弊。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-14",
@@ -5987,12 +9845,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2015",
-      "2017",
+      "2026",
       "2022",
-      "2026"
+      "2017",
+      "2015"
     ],
     "question": "關於洋務運動期間派遣幼童赴美留學的史實與數據，以下哪項描述完全正確？",
     "options": [
@@ -6003,7 +9861,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "清廷依容閎建議，於1872至1875年分4批派120名幼童赴美留學（包括詹天佑、唐紹儀、周壽臣等）。惟留學生漸抗拒叩頭下跪禮節，遭保守官僚斥為違背「中體西用」與儒家尊卑，終在1881年被全數撤回。",
-    "keyPoint": "1872–1875年4批120名留美幼童於1881年遭撤回，反映西學人才無以為繼。"
+    "keyPoint": "1872–1875年4批120名留美幼童於1881年遭撤回，反映西學人才無以為繼。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-15",
@@ -6011,11 +9873,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "史家徐中約指出洋務軍工產業「成了外省督撫的權力根基，帶有強烈的地方和封建氣息」。以下哪項史實最能印證洋務派各自為政、未能通力合作？",
     "options": [
@@ -6026,7 +9888,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "洋務由地方督撫推動，各自為政且派系傾軋：如李鴻章（北洋）與左宗棠（南洋）積怨已久，中法戰爭北洋不援南洋，甲午戰爭南洋亦袖手旁觀；此外李、張交惡亦阻礙修築京漢鐵路，且上海與湖北重複辦織布局。",
-    "keyPoint": "北洋與南洋互不相救、李張交惡與項目重複，印證洋務欠缺通盤計劃。"
+    "keyPoint": "北洋與南洋互不相救、李張交惡與項目重複，印證洋務欠缺通盤計劃。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-16",
@@ -6034,11 +9900,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "在探討洋務運動失敗責任的立場題中，若主張「洋務派自身責任大於守舊派阻撓」，以下哪項駁論最具說服力？",
     "options": [
@@ -6049,7 +9915,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "駁論關鍵在於指出守舊派（倭仁、徐桐等）雖反對教育與排擠部分官員，卻無力實質干預核心軍事與經濟企業；慈禧從未明言反對，而奕訢、李鴻章、張之洞、劉坤一位高權重且可於地方自籌經費，令洋務歷時30餘年，可見失敗主因在於洋務派自身局限器物、貪腐與各自為政。",
-    "keyPoint": "駁論守舊派責任：未干預軍經重點、洋務派權重根基穩、持續30餘年。"
+    "keyPoint": "駁論守舊派責任：未干預軍經重點、洋務派權重根基穩、持續30餘年。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq2-17",
@@ -6057,17 +9927,21 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2015",
-      "2017",
+      "2026",
       "2022",
-      "2026"
+      "2017",
+      "2015"
     ],
     "question": "1873年李鴻章創辦的上海輪船招商局是中國首個「官督商辦」民用企業，初期成功打破外商對沿海及長江航運的壟斷；而1881年建成的唐胥鐵路則是中國首條自建鐵路。",
     "answer": true,
     "explanation": "正確。上海輪船招商局以約30艘商船與太古、怡和競爭，1873至1883年盈利甚豐；1881年李鴻章為外運開平礦務局煤炭而建成的唐胥鐵路，則為中國首條自建鐵路。",
-    "keyPoint": "輪船招商局（首個官督商辦）與唐胥鐵路（首條自建鐵路）均為李鴻章主持。"
+    "keyPoint": "輪船招商局（首個官督商辦）與唐胥鐵路（首條自建鐵路）均為李鴻章主持。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-18",
@@ -6077,14 +9951,18 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": false,
     "dseYears": [
-      "2015",
+      "2026",
       "2022",
-      "2026"
+      "2015"
     ],
     "question": "洋務運動歷經兩大階段：1860年代以「富國」為目標，由醇親王奕譞在中央主持；1870年代轉以「強兵」為目標，由恭親王奕訢在中央主持。",
     "answer": false,
     "explanation": "錯誤。兩大階段次序與主持者正好相反：1860年代先以「強兵」為目標，由恭親王奕訢主持；1870年代始轉向「富國」興辦民用實業，由醇親王奕譞主持。",
-    "keyPoint": "洋務先「強兵」（1860s奕訢）後「富國」（1870s奕譞）。"
+    "keyPoint": "洋務先「強兵」（1860s奕訢）後「富國」（1870s奕譞）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq2-19",
@@ -6092,12 +9970,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2015",
-      "2017",
+      "2026",
       "2022",
-      "2026"
+      "2017",
+      "2015"
     ],
     "question": "將洋務運動的重要機構／企業與其創辦人及特色配對：",
     "pairs": [
@@ -6119,7 +9997,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "上述四項分別為洋務運動在兵工、造船、民用鋼鐵及新式文教最具代表性的建設成果，記清主持人物、地點與特色有助應對資料題與短答題。",
-    "keyPoint": "熟記洋務軍工、民企與學堂的創辦人、地點及核心功能。"
+    "keyPoint": "熟記洋務軍工、民企與學堂的創辦人、地點及核心功能。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-20",
@@ -6127,11 +10009,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012"
     ],
     "question": "將洋務運動時期的代表人物與其經典言論配對：",
     "pairs": [
@@ -6153,7 +10035,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "李鴻章與曾國藩的言論體現洋務派局限於「船堅炮利」的器物層面；倭仁與徐桐的言論則反映守舊勢力將西學視為「奇技淫巧」、頑固阻撓改革的心態。",
-    "keyPoint": "準確運用洋務派與守舊派原始引文，能大幅提升長文題論證說服力。"
+    "keyPoint": "準確運用洋務派與守舊派原始引文，能大幅提升長文題論證說服力。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq2-21",
@@ -6161,12 +10047,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2019",
-      "2022",
+      "2026",
       "2023",
-      "2026"
+      "2022",
+      "2019"
     ],
     "question": "1895年《馬關條約》簽訂消息傳至北京，康有為與梁啟超號召1,200多名會試舉人聯名上萬言書，史稱「公車上書」。該奏疏提出哪三項核心訴求？",
     "options": [
@@ -6177,7 +10063,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1895年各省舉人赴京會試，聞《馬關條約》簽訂而群情洶湧，康、梁號召1,200多名舉人聯名上書提出「拒和、遷都、變法」。雖遭都察院阻撓未能上達光緒，內容卻在京、滬廣傳，推動知識分子認同變法。",
-    "keyPoint": "1895年公車上書以「拒和、遷都、變法」揭開維新運動序幕。"
+    "keyPoint": "1895年公車上書以「拒和、遷都、變法」揭開維新運動序幕。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-22",
@@ -6185,13 +10075,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "維新派勢單力薄、官卑職微，致難以推動全面變法。以下哪項正確描述維新核心人物在百日維新期間的官職與品級？",
     "options": [
@@ -6202,7 +10092,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "百日維新期間，朝中重大決策及二品以上官員任免仍須請示慈禧；維新派官卑職微，康有為僅六品總理衙門章京、梁啟超僅六品辦譯書局、譚嗣同等僅四品軍機章京，帝黨近臣亦無實權，致詔令難以落實。",
-    "keyPoint": "維新派核心僅四至六品且光緒無二品以上任免權，缺乏行政與軍事支柱。"
+    "keyPoint": "維新派核心僅四至六品且光緒無二品以上任免權，缺乏行政與軍事支柱。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-23",
@@ -6210,13 +10104,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "英國人赫德評論戊戌變法：「把足夠9年吃的東西，不顧他的消化能力，在3個月內填塞給他，這樣……被扼殺了。」這段評論最直接對應以下哪項史實數據？",
     "options": [
@@ -6227,7 +10121,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "光緒帝盲從「速變」「全變」，自1898年6月11日頒布〈明定國是詔〉起，在短短103天內頒布110多項政令，既無周全計劃又缺經費，令官吏難行、人民無所適從，赫德的比喻正切中其操之過急之弊。",
-    "keyPoint": "103天頒110多項新政配赫德「9年食物3個月填塞」引文，是論證操之過急的必殺技。"
+    "keyPoint": "103天頒110多項新政配赫德「9年食物3個月填塞」引文，是論證操之過急的必殺技。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-24",
@@ -6235,13 +10133,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "維新派缺乏政治經驗，未能爭取保守勢力與洋務派支持，反而處處樹敵。以下哪項史實準確反映這一失策？",
     "options": [
@@ -6252,7 +10150,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "慈禧本默許變革並稱「變法乃素志」，惟康有為指「新舊水火不容」、斥慈禧「不可造就之物」，對榮祿稱「殺幾個一品大員」即可成事；又拒絕洋務派領袖李鴻章贊助強學會2,000兩銀入會，且未爭取曾接見梁啟超的張之洞。",
-    "keyPoint": "拒絕李鴻章2,000兩贊助及口出狂言得罪慈禧與榮祿，盡顯維新派政治幼稚。"
+    "keyPoint": "拒絕李鴻章2,000兩贊助及口出狂言得罪慈禧與榮祿，盡顯維新派政治幼稚。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-25",
@@ -6260,13 +10162,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "光緒帝頒布變法詔書後，慈禧太后隨即採取連串行動削弱帝黨並牢控軍權。以下哪項部署發生於百日維新初期？",
     "options": [
@@ -6277,7 +10179,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "變法伊始大權仍歸慈禧：變法第5天即以光緒名義罷免帝師翁同龢，同日命榮祿任直隸總督兼北洋大臣統領北洋軍，翌日命崇禮任步軍統領，同月又命懷塔布、剛毅分掌八旗精銳與健銳營，全面掌控京畿軍權。",
-    "keyPoint": "變法第5天罷翁同龢、任榮祿統北洋軍，說明光緒自始至終並無實權。"
+    "keyPoint": "變法第5天罷翁同龢、任榮祿統北洋軍，說明光緒自始至終並無實權。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-26",
@@ -6287,10 +10193,10 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": false,
     "dseYears": [
-      "2014SP",
-      "2017",
+      "2026",
       "2021",
-      "2026"
+      "2017",
+      "2014SP"
     ],
     "question": "1898年戊戌政變後，慈禧太后重新訓政並廢除絕大部分新政，惟獨哪一項文教建設獲保留，並奠下中國近代高等教育基礎？",
     "options": [
@@ -6301,7 +10207,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "戊戌政變後，百日維新絕大部分政令被廢，唯有在北京設立的「京師大學堂」得以保留，日後發展為北京大學，奠下中國近代高等教育基礎。",
-    "keyPoint": "京師大學堂是戊戌政變後唯一獲保留的新政機構，後發展為北京大學。"
+    "keyPoint": "京師大學堂是戊戌政變後唯一獲保留的新政機構，後發展為北京大學。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-27",
@@ -6309,18 +10219,22 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "戊戌政變前夕，維新派誤信曾聯署公車上書的袁世凱，由譚嗣同游說其兵圍頤和園、軟禁慈禧，結果袁世凱向榮祿告密，觸發慈禧發動政變並處死「戊戌六君子」。",
     "answer": true,
     "explanation": "正確。維新派因缺乏軍隊支持，誤以為袁世凱支持變法而冒險依賴之；袁氏假意答應後旋即向直隸總督兼慈禧親信榮祿告密，終致慈禧發動戊戌政變，幽禁光緒，康梁流亡，譚嗣同等六君子遇害。",
-    "keyPoint": "袁世凱告密予榮祿，是迫使慈禧先發制人發動戊戌政變的直接導火線。"
+    "keyPoint": "袁世凱告密予榮祿，是迫使慈禧先發制人發動戊戌政變的直接導火線。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-28",
@@ -6330,15 +10244,19 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": false,
     "dseYears": [
-      "2019",
-      "2022",
+      "2026",
       "2023",
-      "2026"
+      "2022",
+      "2019"
     ],
     "question": "19世紀70至80年代來華傳教士積極譯書辦報，啟迪維新思潮，其中美國教士李提摩太主持「廣學會」，英國教士林樂知則創辦《萬國公報》。",
     "answer": false,
     "explanation": "錯誤。兩位傳教士的國籍正好相反：主持「廣學會」的李提摩太為英國教士，創辦《萬國公報》的林樂知則為美國教士。",
-    "keyPoint": "英國教士李提摩太（廣學會）、美國教士林樂知（《萬國公報》）。"
+    "keyPoint": "英國教士李提摩太（廣學會）、美國教士林樂知（《萬國公報》）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-29",
@@ -6346,13 +10264,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "match",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "將百日維新期間的新政措施或建議與其直接觸動既得利益的階層配對：",
     "pairs": [
@@ -6374,7 +10292,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "百日維新同時觸動官吏、傳統士人、綠營士兵、守舊官員及滿洲親貴的切身利益，令反對勢力迅速結集並促請慈禧罷廢新政。",
-    "keyPoint": "新政全面損及各階層既得利益，是維新運動招致激烈反對的重要原因。"
+    "keyPoint": "新政全面損及各階層既得利益，是維新運動招致激烈反對的重要原因。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-30",
@@ -6382,12 +10304,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2019",
-      "2022",
+      "2026",
       "2023",
-      "2026"
+      "2022",
+      "2019"
     ],
     "question": "將維新運動的關鍵人物與其宣傳維新或西學的代表事蹟配對：",
     "pairs": [
@@ -6409,7 +10331,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "公車上書後，維新派透過辦學會、創報刊、設學堂與譯介西書大肆宣揚變法，使維新蔚然成風，其中嚴復更獲康有為譽為「中國西學第一者」。",
-    "keyPoint": "康、梁、譚與嚴復的報刊學堂與著作，是變革背景的核心得分例子。"
+    "keyPoint": "康、梁、譚與嚴復的報刊學堂與著作，是變革背景的核心得分例子。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "lq2-31",
@@ -6417,13 +10343,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2011SP",
-      "2012PP",
-      "2014",
+      "2024",
       "2020",
-      "2024"
+      "2014",
+      "2012PP",
+      "2011SP"
     ],
     "question": "1905年孫中山在日本東京聯合興中會、華興會、光復會等革命團體成立中國同盟會，其十六字政治綱領為以下哪項？",
     "options": [
@@ -6434,7 +10360,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1894年興中會綱領為「驅除韃虜，恢復中華，創立合眾政府」；1905年東京成立中國同盟會時，綱領發展為「驅除韃虜，恢復中華，創立民國，平均地權」，並於《民報》提出民族、民權、民生「三民主義」。",
-    "keyPoint": "同盟會十六字綱領與三民主義對應：民族（驅除恢復）、民權（創立民國）、民生（平均地權）。"
+    "keyPoint": "同盟會十六字綱領與三民主義對應：民族（驅除恢復）、民權（創立民國）、民生（平均地權）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "lq2-32",
@@ -6442,12 +10372,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2011SP",
-      "2012PP",
+      "2024",
       "2020",
-      "2024"
+      "2012PP",
+      "2011SP"
     ],
     "question": "1911年清廷成立「責任內閣」，被時人譏為「皇族內閣」，令立憲派徹底絕望並轉向革命。該內閣13位閣臣的民族構成為何？",
     "options": [
@@ -6458,7 +10388,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "清廷於1906年詔「預備立憲」、1908年頒《欽定憲法大綱》（9年為期）已遭斥敷衍拖延；1911年成立的「責任內閣」13名閣臣中滿人佔8名（7名為皇族）、蒙人1名、漢人僅4名，且只對君主負責，暴露清廷毫無立憲誠意。",
-    "keyPoint": "「皇族內閣」13閣臣中滿人8（7皇族）、蒙1、漢4，是立憲派倒戈革命的關鍵轉折。"
+    "keyPoint": "「皇族內閣」13閣臣中滿人8（7皇族）、蒙1、漢4，是立憲派倒戈革命的關鍵轉折。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-33",
@@ -6466,10 +10400,10 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2020"
+      "2020",
+      "2014"
     ],
     "question": "革命黨人積極爭取海外華僑與國內會黨支持，壯大革命力量。以下哪項關於華僑經費與1911年黃花崗起義的數據準確？",
     "options": [
@@ -6480,7 +10414,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "孫中山於惠州起義後流亡歐美聯絡華僑，籌得革命總經費約80%（黃花崗起義經費更達100%），1907至1908年6次起義均由同盟會越南分會華僑指揮；而黃花崗72烈士中，68人屬國內江湖會黨「洪門」成員。",
-    "keyPoint": "華僑籌款80%（黃花崗100%）與72烈士中68人屬洪門，是革命黨動員力的硬數據。"
+    "keyPoint": "華僑籌款80%（黃花崗100%）與72烈士中68人屬洪門，是革命黨動員力的硬數據。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-34",
@@ -6488,12 +10426,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012PP",
-      "2014",
+      "2024",
       "2020",
-      "2024"
+      "2014",
+      "2012PP"
     ],
     "question": "1911年5月清廷向英美德法四國銀行團借款並頒布「鐵路國有」政策，將哪兩條民辦鐵路收歸國有，終引發保路風潮並成為武昌起義的導火線？",
     "options": [
@@ -6504,7 +10442,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "清廷將民辦川漢、粵漢鐵路收歸國有並出賣路權，引起四川、湖南、湖北、廣東四省商民強烈反對，尤以四川組「保路同志會」罷課罷市最激；清廷急調湖北新軍入川鎮壓，致湖北防務空虛，觸發武昌起義。",
-    "keyPoint": "鐵路國有（川漢、粵漢）→四川保路風潮→湖北新軍調川防務空虛→武昌起義。"
+    "keyPoint": "鐵路國有（川漢、粵漢）→四川保路風潮→湖北新軍調川防務空虛→武昌起義。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "lq2-35",
@@ -6512,10 +10454,10 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2020"
+      "2020",
+      "2014"
     ],
     "question": "武昌起義爆發後，清廷起用袁世凱率北洋軍反撲，革命一度危急。孫中山在起義後作出哪兩項關鍵貢獻，促成革命成功？",
     "options": [
@@ -6526,7 +10468,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "武昌起義後，孫中山親赴倫敦游說英國政府保持中立、停止對清廷貸款，並承諾保護列強財產及既有利益；其後見北洋軍速奪漢口、漢陽且北方多省仍歸順清廷，遂審時度勢與袁世凱談判讓出臨時大總統，換取其迫宣統帝遜位。",
-    "keyPoint": "起義後孫中山兩大貢獻：赴英爭取列強中立斷貸、讓位袁世凱促清帝退位。"
+    "keyPoint": "起義後孫中山兩大貢獻：赴英爭取列強中立斷貸、讓位袁世凱促清帝退位。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-36",
@@ -6534,7 +10480,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [],
     "question": "評估辛亥革命的歷史意義時，民初民族工商業的迅速發展是一大正面貢獻。以下哪項數據準確反映此經濟成效？",
     "options": [
@@ -6545,7 +10491,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "民初孫中山積極提倡民族實業，南京臨時政府設實業部並頒布保護民族工商業法令，帶動國內工廠與銀行大增：清末全國華資工廠僅約500間，1912年新註冊已達1,500間。",
-    "keyPoint": "華資工廠由清末500間激增至1912年新註冊1,500間，是革命經濟意義的具體論據。"
+    "keyPoint": "華資工廠由清末500間激增至1912年新註冊1,500間，是革命經濟意義的具體論據。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq2-37",
@@ -6555,13 +10505,17 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": false,
     "dseYears": [
-      "2014",
-      "2020"
+      "2020",
+      "2014"
     ],
     "question": "1911年10月武昌起義成功後，宣統帝隨即宣布退位，其後革命黨才於1912年1月1日正式成立中華民國。",
     "answer": false,
     "explanation": "錯誤。時間先後次序相反：武昌起義後，各省陸續獨立，中華民國先於1912年1月1日正式成立，直至1912年2月12日宣統帝（溥儀）在隆裕太后主持下始正式頒詔退位。",
-    "keyPoint": "關鍵時序：1911.10武昌起義 → 1912.1.1民國成立 → 1912.2.12清帝退位。"
+    "keyPoint": "關鍵時序：1911.10武昌起義 → 1912.1.1民國成立 → 1912.2.12清帝退位。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "lq2-38",
@@ -6571,15 +10525,19 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": false,
     "dseYears": [
-      "2011SP",
-      "2012PP",
+      "2024",
       "2020",
-      "2024"
+      "2012PP",
+      "2011SP"
     ],
     "question": "孫中山並非因1895年4月甲午戰敗才投身革命；他早於1894年11月已在美國檀香山創立興中會，甲午戰敗只是令其革命意志更加堅定。",
     "answer": true,
     "explanation": "正確。孫中山早於1894年11月在美國檀香山成立首個革命團體興中會；1895年4月甲午戰敗與1900年八國聯軍之役均進一步堅定其革命意志並擴大革命影響力。",
-    "keyPoint": "常考概念辨析：興中會成立於1894年11月，早於甲午戰敗與八國聯軍之役。"
+    "keyPoint": "常考概念辨析：興中會成立於1894年11月，早於甲午戰敗與八國聯軍之役。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-39",
@@ -6587,13 +10545,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2011SP",
-      "2012PP",
-      "2014",
+      "2024",
       "2020",
-      "2024"
+      "2014",
+      "2012PP",
+      "2011SP"
     ],
     "question": "將晚清革命人物或團體與其代表作或革命活動配對：",
     "pairs": [
@@ -6615,7 +10573,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "革命黨人透過組織整合（興中會、華興會、光復會→同盟會）、革命書刊（陳天華、鄒容《革命軍》、章炳麟《駁康有為書》等）及滲透湖北新軍，終令反清革命勢不可擋。",
-    "keyPoint": "熟記革命組織、代表刊物及新軍團體名稱，有助答題時提供精準例子。"
+    "keyPoint": "熟記革命組織、代表刊物及新軍團體名稱，有助答題時提供精準例子。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "lq2-40",
@@ -6623,7 +10585,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "match",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [],
     "question": "將辛亥革命的正面意義與歷史限制配對其具體史實：",
     "pairs": [
@@ -6645,7 +10607,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "評估辛亥革命須兼顧正反兩面：雖終結帝制、解放思想並一度促進華資實業，但因袁世凱專制、軍閥混戰、民眾民主意識薄弱及列強經濟控制不變，民主共和與民生改善均未能真正落實。",
-    "keyPoint": "辛亥革命意義與限制可從政治、思想、經濟三方面作正反雙向剖析。"
+    "keyPoint": "辛亥革命意義與限制可從政治、思想、經濟三方面作正反雙向剖析。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq2-q01",
@@ -6653,13 +10619,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "《辛丑條約》賠款連利息總額及償還年期為？",
     "options": [
@@ -6670,7 +10636,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "條約賠款4.5億兩，分39年清還，年息4厘，連息共9.8億兩。",
-    "keyPoint": "辛丑賠款連息9.8億兩"
+    "keyPoint": "辛丑賠款連息9.8億兩",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-q02",
@@ -6678,12 +10648,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020"
     ],
     "question": "八國聯軍攻入北京時，慈禧帶同光緒逃往何處？",
     "options": [
@@ -6694,7 +10664,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1900年8月慈禧帶光緒以「西狩」之名逃往西安；逃往熱河是英法聯軍時咸豐帝。",
-    "keyPoint": "慈禧光緒逃往西安"
+    "keyPoint": "慈禧光緒逃往西安",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-q03",
@@ -6702,12 +10676,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2015",
+      "2026",
       "2022",
-      "2026"
+      "2015"
     ],
     "question": "下列哪項是張之洞在洋務運動中創辦的企業？",
     "options": [
@@ -6718,7 +10692,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "張之洞在湖北創辦漢陽鐵廠、漢陽兵工廠及湖北織布局。",
-    "keyPoint": "張之洞創辦漢陽鐵廠"
+    "keyPoint": "張之洞創辦漢陽鐵廠",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-q04",
@@ -6726,13 +10704,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "mc",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2010SP",
-      "2012",
+      "2024",
       "2021",
-      "2024"
+      "2012",
+      "2010SP"
     ],
     "question": "鄭觀應斥「官督商辦勢如虎」反映洋務哪項弊病？",
     "options": [
@@ -6743,7 +10721,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "官府掌人事卻無完善審計，安插私人兼貪污，令商人大幅退股。",
-    "keyPoint": "官僚干預致實業虧損"
+    "keyPoint": "官僚干預致實業虧損",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-q05",
@@ -6751,12 +10733,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2017",
+      "2026",
       "2021",
-      "2026"
+      "2017"
     ],
     "question": "戊戌政變後，百日維新哪項措施唯一獲得保留？",
     "options": [
@@ -6767,7 +10749,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "政變後新政多被廢除，唯獨京師大學堂獲保留，後發展為北京大學。",
-    "keyPoint": "唯獨保留京師大學堂"
+    "keyPoint": "唯獨保留京師大學堂",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "lq2-q06",
@@ -6775,12 +10761,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2012PP",
+      "2024",
       "2020",
-      "2024"
+      "2012PP"
     ],
     "question": "1911年清廷「皇族內閣」13名閣臣的族裔比例為？",
     "options": [
@@ -6791,7 +10777,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "13位閣臣中滿人佔8名（7人為皇族），漢人僅4名，暴露毫無立憲誠意。",
-    "keyPoint": "皇族內閣滿8蒙1漢4"
+    "keyPoint": "皇族內閣滿8蒙1漢4",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-q07",
@@ -6799,13 +10789,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "八國聯軍之役",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2012PP",
-      "2020",
+      "2025",
       "2022",
-      "2025"
+      "2020",
+      "2012PP"
     ],
     "question": "將八國聯軍之役的答題Point與對應史例配對：",
     "pairs": [
@@ -6827,7 +10817,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "作答八國聯軍影響時，須把條約條款及非條約史例精準扣連對應Point。",
-    "keyPoint": "條約與非條約影響扣連"
+    "keyPoint": "條約與非條約影響扣連",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "lq2-q08",
@@ -6835,13 +10829,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "洋務運動",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2012",
-      "2015",
+      "2026",
       "2021",
-      "2026"
+      "2015",
+      "2012"
     ],
     "question": "將洋務運動的失敗原因Point與對應史例配對：",
     "pairs": [
@@ -6863,7 +10857,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "洋務失敗主因在洋務派自身局限、腐敗失誤與各自為政，輔以民智未開。",
-    "keyPoint": "洋務失敗主因與史例"
+    "keyPoint": "洋務失敗主因與史例",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq2-q09",
@@ -6871,14 +10869,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "維新運動",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2017",
-      "2019",
-      "2022",
+      "2026",
       "2024",
-      "2026"
+      "2022",
+      "2019",
+      "2017"
     ],
     "question": "將維新運動的失敗原因Point與對應史例配對：",
     "pairs": [
@@ -6900,7 +10898,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "維新失敗主因在於維新派缺乏實權與政治經驗，且操之過急、誤信袁世凱。",
-    "keyPoint": "維新失敗主因與史例"
+    "keyPoint": "維新失敗主因與史例",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "lq2-q10",
@@ -6908,12 +10910,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "辛亥革命",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
-      "2014",
+      "2024",
       "2020",
-      "2024"
+      "2014"
     ],
     "question": "將辛亥革命的成功原因Point與對應史例配對：",
     "pairs": [
@@ -6935,7 +10937,721 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "革命黨整合力量、清廷立憲失信加上保路風潮，終促成武昌起義成功。",
-    "keyPoint": "辛亥成功原因與史例"
+    "keyPoint": "辛亥成功原因與史例",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-01",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "mc",
+    "category": "史實記憶",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2022",
+      "2020",
+      "2015"
+    ],
+    "question": "1913年4月，袁世凱未經國會通過而私自簽訂《善後借款合同》，下列哪項描述正確？",
+    "options": [
+      "向美、日兩國借款1億4500萬日元，以山東鐵路作抵押",
+      "向英、法、德、日、俄五國借款2500萬英鎊，以關稅與田賦抵押",
+      "向英、法、德、日、俄五國借款2500萬英鎊，以海關盈餘及鹽務收入抵押",
+      "獲國會授權借款3000萬英鎊，引發胡漢民率先在廣東宣佈獨立"
+    ],
+    "answer": 2,
+    "explanation": "袁世凱繞過國會向五國銀行團借款2500萬英鎊，以海關盈餘及鹽務收入作抵押，並罷免李烈鈞、胡漢民、柏文蔚，終觸發「二次革命」。",
+    "keyPoint": "1913年「善後大借款」2500萬英鎊成二次革命導火線。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-02",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "mc",
+    "category": "制度演變",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2022",
+      "2020",
+      "2015"
+    ],
+    "question": "1914年5月袁世凱頒布《中華民國約法》取代《臨時約法》，其主要內容不包括下列哪項？",
+    "options": [
+      "恢復責任內閣制，內閣由國會多數黨組成",
+      "改行總統制，使總統獨攬國家大權",
+      "大總統任期由5年增至10年，可無限期連任",
+      "總統改選時，候選人須由現任總統推薦"
+    ],
+    "answer": 0,
+    "explanation": "《中華民國約法》廢除了《臨時約法》的責任內閣制，改為總統制，將任期延至10年、無限期連任且候選人由現任總統推薦，令袁氏實質成為終身獨裁者。",
+    "keyPoint": "1914年《中華民國約法》改總統制、十年任期、無限連任。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-03",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "mc",
+    "category": "史實記憶",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2022",
+      "2020",
+      "2015"
+    ],
+    "question": "袁世凱在國內為復辟帝制製造輿論，下列哪項組合完全符合史實？",
+    "options": [
+      "收買嚴復、楊度組「公民團」；授意古德諾著《共和與君主論》",
+      "授意陸徵祥組「籌安會」；操縱1993位代表投票贊同帝制",
+      "由83個團體聯署《中俄蒙協約》；定1915年為洪憲元年",
+      "收買嚴復、楊度組「籌安會」；組「公民請願團」並由83個團體遞交請願書"
+    ],
+    "answer": 3,
+    "explanation": "1915年8月袁收買嚴復、楊度組「籌安會」，授意美籍顧問古德諾發表《共和與君主論》，又組「公民請願團」由83個商會、學會及團體遞交請願書，11月操縱1993位代表一致贊同帝制，定1916年為洪憲元年。",
+    "keyPoint": "籌安會、古德諾、83團體請願及1993代表投票為洪憲稱帝造勢。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-04",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗原因",
+    "type": "mc",
+    "category": "因果分析",
+    "isHot": false,
+    "dseYears": [
+      "2022",
+      "2015"
+    ],
+    "question": "有關「護國之役」與袁世凱眾叛親離的經過，下列哪項正確？",
+    "options": [
+      "1915年12月孫中山在雲南組護國軍，馮國璋率軍積極鎮壓",
+      "蔡鍔聯同唐繼堯、李烈鈞宣佈雲南獨立，四川陳宦、湖南湯薌銘亦倒戈相向",
+      "段祺瑞與徐世昌堅決擁護帝制，僅梁啟超與湯化龍公開反對",
+      "護國軍推舉蔡鍔為大總統，迫使袁世凱於1916年6月撤銷帝制"
+    ],
+    "answer": 1,
+    "explanation": "1915年12月蔡鍔聯同唐繼堯、李烈鈞在雲南組「護國軍」討袁，南方多省響應並遙尊黎元洪為大總統；親信段祺瑞、馮國璋消極抵抗，前線將領陳宦、湯薌銘倒戈，徐世昌請辭，袁終在1916年3月撤銷帝制。",
+    "keyPoint": "護國軍起義與北洋親信離心令袁世凱孤立無援。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-05",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗原因",
+    "type": "mc",
+    "category": "數據史實",
+    "isHot": false,
+    "dseYears": [
+      "2022",
+      "2015"
+    ],
+    "question": "下列哪組數據正確反映列強態度與財力不足如何導致袁世凱稱帝失敗？",
+    "options": [
+      "日本暗中以300萬資助護國軍等反袁勢力；稱帝前後花費3000萬，登基大典已佔2000萬",
+      "日本資助3000萬予中華革命黨；稱帝保守估計需2000萬",
+      "一戰爆發後英法借款2500萬英鎊支持帝制，惟南方獨立令稅收大減",
+      "袁氏稱帝共耗資6000萬，全部來自日本「西原借款」"
+    ],
+    "answer": 0,
+    "explanation": "日、英、俄轉而反對帝制，日本更以300萬資助護國軍及中華革命黨，並派日人指揮山東居正「東北軍」；加上一戰令列強無暇借款，稱帝保守需6000萬，前後已花3000萬（登基大典2000萬），財力枯竭。",
+    "keyPoint": "列強撤援、日資300萬討袁及稱帝耗資3000萬令袁財力崩潰。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-06",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "mc",
+    "category": "史實記憶",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2020",
+      "2018"
+    ],
+    "question": "袁世凱死後，北京政局先後發生「府院之爭」與「張勳復辟」。下列哪項敘述正確？",
+    "options": [
+      "「府院之爭」因黎元洪主張對德宣戰、段祺瑞極力反對而起",
+      "1917年6月張勳率5000名「辮子軍」入京擁立溥儀，復辟維持了三個月",
+      "段祺瑞組「討逆軍」平息12日復辟鬧劇，復任總理後拒恢復《臨時約法》並借日債3億",
+      "張勳復辟平息後，黎元洪留任大總統並召開國會，緩和了南北對峙"
+    ],
+    "answer": 2,
+    "explanation": "1917年段祺瑞企圖參一戰換日債，與黎元洪起「府院之爭」並唆使9省「督軍團」獨立；黎召張勳率5000「辮子軍」調停，反釀12日復辟鬧劇。段組「討逆軍」平亂後掌權，拒復約法、迫17萬工人參戰、借日債3億，觸發孫中山「護法之役」。",
+    "keyPoint": "府院之爭、12日張勳復辟與護法之役加劇南北分裂。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-07",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "mc",
+    "category": "數據史實",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2018"
+    ],
+    "question": "下列哪項數據準確反映軍閥割據與混戰對民初政治及民生的破壞？",
+    "options": [
+      "袁死後12年間，政府首腦更換26次，內閣總理更換9次",
+      "1925年奉系軍費佔地方支出85%，直系佔60%，皖系佔70%",
+      "1924至1928年間，廣東、廣西損失2億財產及20萬頭牲畜",
+      "1924至1928年間，河北、山東損失2億財產、減少180萬壯丁、50萬人嚴重饑饉"
+    ],
+    "answer": 3,
+    "explanation": "袁死後12年間北洋政府首腦換9次、總理換26次；1925年軍費佔地方支出為奉系60%、皖系70%、直系85%；1924–28年河北、山東損失2億財產、20萬頭牲畜、減少180萬壯丁及50萬人嚴重饑饉。",
+    "keyPoint": "12年換26任總理、直系軍費85%、冀魯減180萬壯丁足見軍閥之禍。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-08",
+    "era": "近代史：民初政局",
+    "topic": "五四運動背景",
+    "type": "mc",
+    "category": "因果分析",
+    "isHot": false,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "下列哪項正確說明一戰期間日本加緊侵華與「山東問題」惡化的經過？",
+    "options": [
+      "1915年袁世凱派章宗祥簽訂「二十一條」，承認日本繼承德國在山東權益",
+      "1917–18年段祺瑞政府透過「西原借款」向日借1億4500萬日元，1918年章宗祥在換文稱「欣然同意」",
+      "一戰期間日貨佔中國進口總額由30%升至50%，全國七成鋼鐵產量由日企控制",
+      "1919年巴黎和會上英法支持中國，惟美國偏袒日本致外交失敗"
+    ],
+    "answer": 1,
+    "explanation": "「二十一條」由陸徵祥、曹汝霖簽訂；1917–18年陸宗輿與西原龜三簽「西原借款」共1億4500萬日元；1918年章宗祥於《山東問題換文》引用「欣然同意」；一戰間日貨佔進口總額由15%增至近30%，94%鋼鐵由日企控制；巴黎和會英法偏袒日本。",
+    "keyPoint": "二十一條、西原借款1.45億日元與山東換文「欣然同意」埋下五四導火線。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-09",
+    "era": "近代史：民初政局",
+    "topic": "五四運動經過與影響",
+    "type": "mc",
+    "category": "史實記憶",
+    "isHot": false,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "有關1919年五四運動的經過與政治外交成果，下列哪項正確？",
+    "options": [
+      "北京13校3000名學生遊行、火燒趙家樓，6月上海7萬工人罷工，終迫使顧維鈞拒簽《凡爾賽條約》",
+      "上海先施、永安百貨率先罷市，北京政府旋即於1919年收回膠州灣及膠濟鐵路",
+      "群眾在趙家樓毆打陸宗輿，北洋政府雖釋放學生但拒絕罷免曹、章、陸三人",
+      "中國在1921年華盛頓會議無償收回膠濟鐵路，從此完全擺脫軍閥操控"
+    ],
+    "answer": 0,
+    "explanation": "5月4日北京13間大專院校3000學生在天安門集會，火燒曹汝霖趙家樓並毆打章宗祥；6月浪潮席捲20多省，上海「六三大罷工」7萬工人參與，先施、永安百貨抵制日貨。最終釋放學生、罷免曹章陸，顧維鈞拒簽《凡爾賽條約》，至1922年《解決山東懸案條約》以4000萬日元贖回膠濟鐵路。",
+    "keyPoint": "五四由學生擴展至工商業，促成拒簽和約並步向自主外交。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-10",
+    "era": "近代史：民初政局",
+    "topic": "五四運動經過與影響",
+    "type": "mc",
+    "category": "歷史評價",
+    "isHot": false,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "以下哪項兼顧了五四運動在經濟或社會文化方面的影響與局限？",
+    "options": [
+      "全國罷工人數由1918年不足1萬增至1926年50多萬，但日本火柴進口量不跌反升",
+      "知識分子推動平民教育與白話文運動，惟當時中國識字率仍不足10%，三從四德仍佔主流",
+      "胡適於五四運動後才提出「八不主義」，魯迅亦於1920年發表《狂人日記》響應",
+      "五四運動令全盤西化成為全國共識，並立即徹底瓦解傳統儒家禮教"
+    ],
+    "answer": 1,
+    "explanation": "五四後日本火柴（原佔進口70%以上）急劇下降；梁漱溟辭北大職推平民教育、女權興起，但識字率仍不足10%且傳統倫理根深蒂固；此外胡適「八不主義」與魯迅《狂人日記》均早於1918年（五四前）已提出。",
+    "keyPoint": "五四推動平民教育、白話文與女權，但識字率低於10%且舊俗猶存。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-11",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "tf",
+    "category": "概念辨析",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2022",
+      "2015"
+    ],
+    "question": "袁世凱就任臨時大總統後遵守與孫中山的協議，在南京就職並尊重第一任內閣總理唐紹儀推行的「責任內閣制」。",
+    "answer": false,
+    "explanation": "錯誤。袁世凱唆使部下在北京發動兵變，拒絕南下，於1912年3月在北京就職並遷都；又無視唐紹儀任命王芝祥為直隸都督之議，逼走唐紹儀，改由陸徵祥、趙秉鈞組「親信內閣」操控政權。",
+    "keyPoint": "袁世凱藉北京兵變拒南下，並迫走唐紹儀破壞責任內閣制。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-12",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "tf",
+    "category": "史實記憶",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2018"
+    ],
+    "question": "軍閥割據期間，列強扶植不同派系作「代理人」，其中皖系、奉系及晉系獲日本支持，而直系、滇系及桂系則獲英國、美國支持。",
+    "answer": true,
+    "explanation": "正確。各派軍閥為獲貸款與武備，不惜出賣國家經濟權益，形成皖、奉、晉親日，直、滇、桂親英美的割據依附格局。",
+    "keyPoint": "皖奉晉依附日本，直滇桂依附英美，令混戰越演越烈。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-13",
+    "era": "近代史：民初政局",
+    "topic": "五四運動經過與影響",
+    "type": "tf",
+    "category": "歷史評價",
+    "isHot": false,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "中國代表在巴黎和會拒簽《凡爾賽條約》後，日本隨即於1919年無條件歸還青島，山東問題即時徹底解決。",
+    "answer": false,
+    "explanation": "錯誤。拒簽和約後山東問題仍懸而未決，直至1921年華盛頓會議召開、1922年中日簽訂《解決山東懸案條約》，中國才以4000萬日元贖回膠濟鐵路並收回山東控制權。",
+    "keyPoint": "山東問題至1922年《解決山東懸案條約》才獲妥善解決。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-14",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "match",
+    "category": "時序配對",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2022",
+      "2020",
+      "2015"
+    ],
+    "question": "將袁世凱帝制運動的關鍵時間與對應事件配對：",
+    "pairs": [
+      {
+        "left": "1913年3月",
+        "right": "宋教仁於上海車站被刺殺"
+      },
+      {
+        "left": "1913年10月",
+        "right": "「公民團」包圍國會迫選正式總統"
+      },
+      {
+        "left": "1914年1月",
+        "right": "解散國會，改組「政治會議」"
+      },
+      {
+        "left": "1915年12月",
+        "right": "宣佈稱帝，改國號「中華帝國」"
+      }
+    ],
+    "explanation": "按時序：1913年3月宋案→10月公民團迫選→11月禁國民黨→1914年1月解散國會→5月頒新約法→1915年12月洪憲稱帝。",
+    "keyPoint": "熟記1913至1915年袁氏由刺宋、迫選、解散國會到稱帝的時序。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-15",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "match",
+    "category": "史實記憶",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2018"
+    ],
+    "question": "將北洋三大軍閥的主要混戰與戰果配對：",
+    "pairs": [
+      {
+        "left": "1920年直皖戰爭",
+        "right": "直系獲勝，段祺瑞大敗下野"
+      },
+      {
+        "left": "1922年第一次直奉戰爭",
+        "right": "直系獲勝，張作霖敗退山海關"
+      },
+      {
+        "left": "1924年第二次直奉戰爭",
+        "right": "奉系獲勝，得以控制北洋政府"
+      },
+      {
+        "left": "1926年奉直馮戰爭",
+        "right": "奉系獲勝，繼續把持北洋政府"
+      }
+    ],
+    "explanation": "1920年直皖戰後皖系失勢；1922年一奉戰直勝；1924年二奉戰奉勝掌北洋；1926年奉直馮戰奉系續勝。",
+    "keyPoint": "1920至1926年直、皖、奉混戰令北方政權更替不絕。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-16",
+    "era": "近代史：民初政局",
+    "topic": "五四運動經過與影響",
+    "type": "match",
+    "category": "人物配對",
+    "isHot": false,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "將五四及新文化運動相關人物與其代表事蹟配對：",
+    "pairs": [
+      {
+        "left": "顧維鈞",
+        "right": "在巴黎和會拒絕簽署《凡爾賽條約》"
+      },
+      {
+        "left": "梁漱溟",
+        "right": "辭去北大教職到鄉村推動平民教育"
+      },
+      {
+        "left": "鄧穎超",
+        "right": "成立「天津女界愛國同志會」抵制日貨"
+      },
+      {
+        "left": "魯迅",
+        "right": "於《新青年》發表白話小說《狂人日記》"
+      }
+    ],
+    "explanation": "顧維鈞代表中國拒簽和約；梁漱溟投身鄉村平民教育；鄧穎超推動婦女愛國與女權；魯迅以《狂人日記》抨擊舊禮教。",
+    "keyPoint": "五四影響涵蓋自主外交、平民教育、女權解放與白話文學。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-q01",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "mc",
+    "category": "數據史實",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2022",
+      "2015"
+    ],
+    "question": "袁世凱「善後大借款」向五國借多少？",
+    "options": [
+      "1000萬英鎊",
+      "1500萬英鎊",
+      "2500萬英鎊",
+      "3000萬英鎊"
+    ],
+    "answer": 2,
+    "explanation": "1913年4月袁世凱私自向英、法、德、日、俄五國銀行團借款2500萬英鎊。",
+    "keyPoint": "善後大借款為2500萬英鎊。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-q02",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗原因",
+    "type": "mc",
+    "category": "數據史實",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2022",
+      "2015"
+    ],
+    "question": "袁世凱僅登基大典便支出多少？",
+    "options": [
+      "2000萬",
+      "3000萬",
+      "4000萬",
+      "6000萬"
+    ],
+    "answer": 0,
+    "explanation": "袁氏推行帝制保守估計需6000萬，前後花費3000萬，僅登基大典已支出2000萬。",
+    "keyPoint": "洪憲登基大典耗資2000萬，加速財力枯竭。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-q03",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "mc",
+    "category": "數據史實",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2018"
+    ],
+    "question": "1925年哪派軍閥軍費佔地方支出85%？",
+    "options": [
+      "奉系",
+      "皖系",
+      "滇系",
+      "直系"
+    ],
+    "answer": 3,
+    "explanation": "1925年軍費佔地方支出比例：奉系60%、皖系70%、直系高達85%。",
+    "keyPoint": "直系軍費佔地方支出高達85%。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-q04",
+    "era": "近代史：民初政局",
+    "topic": "五四運動背景",
+    "type": "mc",
+    "category": "史實記憶",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "《山東問題換文》誰寫下「欣然同意」？",
+    "options": [
+      "曹汝霖",
+      "章宗祥",
+      "陸宗輿",
+      "陸徵祥"
+    ],
+    "answer": 1,
+    "explanation": "1918年章宗祥於《山東問題換文》引用外交術語「欣然同意」，承認把山東權益轉讓日本。",
+    "keyPoint": "章宗祥在《山東問題換文》寫下「欣然同意」。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-q05",
+    "era": "近代史：民初政局",
+    "topic": "五四運動經過與影響",
+    "type": "mc",
+    "category": "數據史實",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2025",
+      "2018",
+      "2012"
+    ],
+    "question": "1922年中國以多少日元贖回膠濟鐵路？",
+    "options": [
+      "1億4500萬日元",
+      "300萬日元",
+      "4000萬日元",
+      "6000萬日元"
+    ],
+    "answer": 2,
+    "explanation": "1922年《解決山東懸案條約》簽訂，日本歸還膠州灣，中國以4000萬日元贖回膠濟鐵路。",
+    "keyPoint": "中國以4000萬日元贖回膠濟鐵路。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-q06",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "match",
+    "category": "人物配對",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2018"
+    ],
+    "question": "配對北方軍閥派系與代表人物：",
+    "pairs": [
+      {
+        "left": "直系",
+        "right": "吳佩孚"
+      },
+      {
+        "left": "皖系",
+        "right": "段祺瑞"
+      },
+      {
+        "left": "奉系",
+        "right": "張作霖"
+      },
+      {
+        "left": "晉系",
+        "right": "閻錫山"
+      }
+    ],
+    "explanation": "直系有馮國璋、吳佩孚、曹錕；皖系為段祺瑞；奉系為張作霖；晉系為山西閻錫山。",
+    "keyPoint": "牢記直、皖、奉、晉四系核心領袖。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
+  },
+  {
+    "id": "eroc-q07",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱稱帝失敗影響與軍閥割據",
+    "type": "match",
+    "category": "地理配對",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2018"
+    ],
+    "question": "配對地方軍閥與主要割據省份：",
+    "pairs": [
+      {
+        "left": "馮玉祥",
+        "right": "陝西"
+      },
+      {
+        "left": "唐繼堯",
+        "right": "雲南"
+      },
+      {
+        "left": "陸榮廷",
+        "right": "廣西"
+      },
+      {
+        "left": "陳炯明",
+        "right": "廣東"
+      }
+    ],
+    "explanation": "地方軍閥包括馮系馮玉祥（陝西）、滇系唐繼堯（雲南）、桂系陸榮廷（廣西）及粵系陳炯明（廣東）。",
+    "keyPoint": "對應地方軍閥領袖與其勢力省份。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "eroc-q08",
+    "era": "近代史：民初政局",
+    "topic": "袁世凱帝制運動始末",
+    "type": "match",
+    "category": "時序配對",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2025",
+      "2022"
+    ],
+    "question": "配對民初重大事件與發生年份：",
+    "pairs": [
+      {
+        "left": "宋教仁案",
+        "right": "1913年"
+      },
+      {
+        "left": "洪憲稱帝",
+        "right": "1915年"
+      },
+      {
+        "left": "張勳復辟",
+        "right": "1917年"
+      },
+      {
+        "left": "五四運動",
+        "right": "1919年"
+      }
+    ],
+    "explanation": "1913年宋案與二次革命、1915年12月袁宣佈稱帝、1917年張勳復辟、1919年五四運動。",
+    "keyPoint": "掌握1913、1915、1917、1919民初四大年份節點。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "roc-01",
@@ -6943,7 +11659,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2024",
       "2021",
@@ -6961,7 +11677,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1921至1923年間，中共雖組織了130多次工人罷工，但成效不彰；1923年發起「京漢鐵路大罷工」，遭直系軍閥吳佩孚血腥鎮壓，造成300人傷亡，史稱「二七慘案」。自身力量薄弱加上工運受挫，促使中共在共產國際推動下與國民黨合作。",
-    "keyPoint": "中共初立勢單力薄（1923年僅423人）且「二七慘案」遭吳佩孚鎮壓（300人傷亡），成為其謀求第一次國共合作的重要背景。"
+    "keyPoint": "中共初立勢單力薄（1923年僅423人）且「二七慘案」遭吳佩孚鎮壓（300人傷亡），成為其謀求第一次國共合作的重要背景。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-02",
@@ -6969,7 +11689,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -6987,7 +11707,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "黃埔軍校由蔣介石任校長、中共黨員周恩來任政治部副主任，容許中共黨員就讀及任教（培養了林彪、徐向前等將領）。蘇聯援助270萬元建校及大批軍備，聘蘇聯軍官白呂丘任參謀長、加倫等為教官，按蘇聯赤衛軍方式訓練；鮑羅廷則是國民黨政治顧問。",
-    "keyPoint": "黃埔軍校（1924.6）由蔣介石任校長、周恩來任政治部副主任，獲蘇聯270萬元及軍備教官援助，為北伐奠定軍事基礎。"
+    "keyPoint": "黃埔軍校（1924.6）由蔣介石任校長、周恩來任政治部副主任，獲蘇聯270萬元及軍備教官援助，為北伐奠定軍事基礎。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-03",
@@ -6995,7 +11719,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -7013,7 +11737,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "共產黨黨員人數由1923年合作前的423人，增至1925年的3,164人，至1927年破裂前更急增至57,969人。此外，中共在國民黨「二大」9個部中控制了5至6個（包括外事部、宣傳部、組織部），實力急劇膨脹。",
-    "keyPoint": "中共黨員由1923年423人暴增至1927年57,969人，並在國民黨「二大」掌控過半中央部門，引起國民黨反共派戒備。"
+    "keyPoint": "中共黨員由1923年423人暴增至1927年57,969人，並在國民黨「二大」掌控過半中央部門，引起國民黨反共派戒備。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-04",
@@ -7021,7 +11749,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -7039,7 +11767,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1927年4月12日，北伐軍進駐上海後，蔣介石發動「清黨」（3天內在滬、穗等地捕殺800多名中共黨員）。武漢國民政府主席汪精衛主張繼續「聯俄容共」而不滿清黨，蔣遂於南京另立國民政府與武漢對峙，史稱「寧漢分裂」。西山會議引致的是「粵滬對立」。",
-    "keyPoint": "1927.4.12蔣介石發動「清黨」引發「寧漢分裂」；同年7.15汪精衛在武漢「分共」，9月「寧漢復合」，第一次合作正式破裂。"
+    "keyPoint": "1927.4.12蔣介石發動「清黨」引發「寧漢分裂」；同年7.15汪精衛在武漢「分共」，9月「寧漢復合」，第一次合作正式破裂。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "roc-05",
@@ -7047,7 +11779,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2017",
       "2013"
@@ -7061,7 +11793,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1927年8月7日「八七會議」確立「槍桿子裡出政權」方針，決定以武力奪取國民黨政權。惟周恩來、毛澤東先後發動的南昌、秋收、廣州起事均告失敗，毛澤東遂於同年10月退入湖南、江西交界的井岡山建立首個農村根據地。",
-    "keyPoint": "八七會議（1927.8.7）確立「槍桿子裡出政權」；城市起事失敗後，中共轉入井岡山建立農村根據地，與朱德會師組建紅軍。"
+    "keyPoint": "八七會議（1927.8.7）確立「槍桿子裡出政權」；城市起事失敗後，中共轉入井岡山建立農村根據地，與朱德會師組建紅軍。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-06",
@@ -7069,7 +11805,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2017",
       "2013"
@@ -7083,7 +11819,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "第五次圍剿中，國軍動用100萬大軍圍攻10萬紅軍，並以碉堡群與公路網封鎖蘇區。長征（1934.10–1935.10）途經11省，1935年1月於貴州召開「遵義會議」確立毛澤東在黨內的領導地位；紅軍主力抵達陝西延安時，兵力由30萬銳減至3萬。",
-    "keyPoint": "第五次圍剿（100萬對10萬）迫使紅軍長征；1935年1月「遵義會議」確立毛澤東領導地位，抵延安時兵力由30萬銳減至3萬。"
+    "keyPoint": "第五次圍剿（100萬對10萬）迫使紅軍長征；1935年1月「遵義會議」確立毛澤東領導地位，抵延安時兵力由30萬銳減至3萬。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-07",
@@ -7091,7 +11831,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2024",
@@ -7109,7 +11849,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "西安事變爆發後，中共派出周恩來，國民黨派出宋美齡與宋子文前往西安談判。蔣介石最終同意停止剿共、一致抗日並獲釋，直接扭轉國共對立局勢，促成第二次國共合作。",
-    "keyPoint": "1936年12月西安事變由張學良、楊虎城發動，經周恩來與宋美齡、宋子文談判和平解決，成為第二次國共合作的關鍵轉折。"
+    "keyPoint": "1936年12月西安事變由張學良、楊虎城發動，經周恩來與宋美齡、宋子文談判和平解決，成為第二次國共合作的關鍵轉折。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-08",
@@ -7117,7 +11861,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7132,7 +11876,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1937年7至9月間，中共發表《共赴國難宣言》，蔣介石發表廬山講話（「地無分南北，人無分老幼，總動員一致抗日」）及《自衛抗戰聲明書》，兩黨達成共識：西北紅軍改編為「第八路軍」、南方紅軍游擊隊改編為「新四軍」、陝北蘇維埃政府改稱「陝甘寧邊區政府」。",
-    "keyPoint": "第二次國共合作（1937.7–9）：紅軍改編為八路軍與新四軍，蘇維埃政府改稱陝甘寧邊區政府，國民政府承認中共合法地位。"
+    "keyPoint": "第二次國共合作（1937.7–9）：紅軍改編為八路軍與新四軍，蘇維埃政府改稱陝甘寧邊區政府，國民政府承認中共合法地位。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "roc-09",
@@ -7151,7 +11899,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "日本因本土資源匱乏而早定「大陸政策」。1927年據聞首相田中義一向昭和天皇密呈《田中奏摺》，提出先征服滿蒙、再征服中國與世界的侵略藍圖，加快落實「北進論」。",
-    "keyPoint": "1927年《田中奏摺》體現日本「大陸政策」及「北進論」野心，加上1929年大蕭條（出口減半、300萬人失業）與軍國主義抬頭，觸發連串侵華行動。"
+    "keyPoint": "1927年《田中奏摺》體現日本「大陸政策」及「北進論」野心，加上1929年大蕭條（出口減半、300萬人失業）與軍國主義抬頭，觸發連串侵華行動。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-10",
@@ -7159,12 +11911,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2020",
-      "2014",
       "2014 SP",
+      "2014",
       "2012 PP"
     ],
     "question": "1933至1935年間，日本積極推動「華北特殊化」以圖分裂華北。下列哪一項協定將冀東劃為「非武裝區」，使華北門戶洞開並變相默許日本侵佔熱河？",
@@ -7176,7 +11928,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1933年日軍入侵熱河並攻山海關進迫平津，當時國軍正發動第四次剿共而兵員分散，國府遂於1933年5月簽訂《塘沽停戰協定》，將冀東劃為非武裝區，國軍退出河北東北部，華北門戶洞開。1935年再被迫訂立《秦土協定》（失察哈爾大部主權）及《何梅協定》（撤河北駐軍及黨政機構）。",
-    "keyPoint": "華北特殊化（1933–1935）關鍵步驟：1933《塘沽停戰協定》→1935《秦土》《何梅協定》→1935.10冀東事變（殷汝耕設「冀東防共自治政府」）。"
+    "keyPoint": "華北特殊化（1933–1935）關鍵步驟：1933《塘沽停戰協定》→1935《秦土》《何梅協定》→1935.10冀東事變（殷汝耕設「冀東防共自治政府」）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-11",
@@ -7184,7 +11940,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7202,7 +11958,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1937年8至11月的淞滬會戰中，國軍動員75萬人對抗30萬日軍，苦戰3個月（國軍死傷約25萬，日軍死傷10萬）。11月12日上海失陷，20日國府宣布退出南京、遷都重慶；此役沉重打擊日本「速戰速決」戰略，粉碎「三個月亡華」的狂言。",
-    "keyPoint": "淞滬會戰（1937.8–11）苦戰三個月，粉碎日本「三個月亡華」企圖，為物資與機構西遷及持久戰奠定基礎。"
+    "keyPoint": "淞滬會戰（1937.8–11）苦戰三個月，粉碎日本「三個月亡華」企圖，為物資與機構西遷及持久戰奠定基礎。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-12",
@@ -7210,7 +11970,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7228,7 +11988,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "抗戰相持期內，中共第八路軍副總指揮彭德懷於1940年8月在華北發動「百團大戰」，動員100個師團共20萬人展開大規模敵後游擊戰，令日軍死傷4萬，有效牽制華北日軍。林彪則於1937年9月指揮平型關大捷。",
-    "keyPoint": "相持期重要捷報：中共彭德懷於華北發動「百團大戰」（1940.8，20萬人、日傷亡4萬）；國軍則在湖南三度打響「長沙會戰」（1939–1941）。"
+    "keyPoint": "相持期重要捷報：中共彭德懷於華北發動「百團大戰」（1940.8，20萬人、日傷亡4萬）；國軍則在湖南三度打響「長沙會戰」（1939–1941）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-13",
@@ -7236,7 +12000,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7254,7 +12018,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1942年1月中國派10萬遠征軍入緬掩護英軍撤退，惟緬甸失守致滇緬公路中斷。美國遂於1942年4月至1945年8月開闢「駝峰航線」，由印度東北飛越喜馬拉雅山區至昆明，累計空運65萬噸物資；並同時助建中印公路，至1945年1月隨遠征軍芒友會師重通陸路補給。",
-    "keyPoint": "反攻期三大補給生命線：駝峰航線（空運65萬噸物資）、遠征軍重通滇緬公路（1945.1芒友會師）及新建中印公路。"
+    "keyPoint": "反攻期三大補給生命線：駝峰航線（空運65萬噸物資）、遠征軍重通滇緬公路（1945.1芒友會師）及新建中印公路。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-14",
@@ -7262,7 +12030,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7279,7 +12047,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1938年全民以不足一年時間搶修滇緬公路；1939至1942年間，約3,200多名南洋華僑司機及技工（「南僑機工」）自願回國參與滇緬公路物資運輸，當中近千人犧牲，連同認購「救國公債」、謝晉元「八百壯士」守四行倉庫及《黃河大合唱》等，均體現全國軍民與華僑同仇敵愾的抗戰意志。",
-    "keyPoint": "「全國抗日意志堅定」必背史例：謝晉元八百壯士、《黃河大合唱》、救國公債、3,200名南僑機工，以及不屈於重慶大轟炸與三光政策。"
+    "keyPoint": "「全國抗日意志堅定」必背史例：謝晉元八百壯士、《黃河大合唱》、救國公債、3,200名南僑機工，以及不屈於重慶大轟炸與三光政策。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-15",
@@ -7287,7 +12059,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7304,7 +12076,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1937年全面抗戰爆發後，中蘇簽訂《中蘇互不侵犯條約》。至1939年蘇聯三次提供共2.5億美元貸款；至1941年《蘇日中立條約》斷絕蘇援前，共提供1,000架戰機、2,000名志願飛行員及1,500名軍事顧問。5億美元貸款、飛虎隊與駝峰航線則屬太平洋戰爭爆發後的美國援助。",
-    "keyPoint": "國際援助分兩階段：前期（1937–1941）以蘇援為主（2.5億美元、1,000架戰機）；後期（1941.12後）以英美同盟國為主（5億美元、駝峰航線、聯軍反攻）。"
+    "keyPoint": "國際援助分兩階段：前期（1937–1941）以蘇援為主（2.5億美元、1,000架戰機）；後期（1941.12後）以英美同盟國為主（5億美元、駝峰航線、聯軍反攻）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "roc-16",
@@ -7323,7 +12099,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "1943年《開羅宣言》已訂明戰後日本須歸還東北、台灣及澎湖列島。1945年8月《中蘇友好同盟條約》的代價包括：大連為自由港（蘇享特權）、旅順為中蘇共用海軍基地、長春鐵路中蘇共營，以及外蒙古經1945年10月公投後於1946年1月正式獨立。",
-    "keyPoint": "戰時國際關係呈現正反兩面：正面有廢除不平等條約、《開羅宣言》及躋身聯合國安理會五強；負面有《雅爾達密約》致旅大、長春鐵路及外蒙權益受損。"
+    "keyPoint": "戰時國際關係呈現正反兩面：正面有廢除不平等條約、《開羅宣言》及躋身聯合國安理會五強；負面有《雅爾達密約》致旅大、長春鐵路及外蒙權益受損。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "roc-17",
@@ -7331,7 +12111,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2013",
       "2011 SP",
@@ -7346,7 +12126,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "國共自1927年清黨及十年武裝對立以來積怨甚深。抗戰期間的1941年1月爆發「皖南事變」，8萬國軍包圍9,000名中共新四軍，造成3,700人傷亡、4,700人被俘，令兩黨關係幾近破裂，為戰後內戰埋下伏線。",
-    "keyPoint": "1941年1月「皖南事變」（8萬國軍圍9,000新四軍）是抗戰期間國共磨擦最激烈的史例，印證兩黨長期缺乏互信。"
+    "keyPoint": "1941年1月「皖南事變」（8萬國軍圍9,000新四軍）是抗戰期間國共磨擦最激烈的史例，印證兩黨長期缺乏互信。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-18",
@@ -7354,7 +12138,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2020",
       "2013",
@@ -7370,7 +12154,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1945年8月毛澤東在美駐華大使赫爾利陪同下赴重慶談判，10月10日簽訂《雙十協定》。惟國民黨不願分享權力，共產黨不承諾放棄武力，雙方就解放區政權、軍隊合法地位及日軍受降問題始終各說各話，形成「關內小打，關外大打」的局面。",
-    "keyPoint": "重慶談判《雙十協定》僅在抽象原則達成一致，軍權、解放區政權及受降問題懸而未決，和談遂淪為政治宣傳工具。"
+    "keyPoint": "重慶談判《雙十協定》僅在抽象原則達成一致，軍權、解放區政權及受降問題懸而未決，和談遂淪為政治宣傳工具。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-19",
@@ -7378,7 +12166,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2020",
       "2011 SP"
@@ -7392,7 +12180,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "遼瀋戰役（1948.9–11）為東北決戰，國軍損兵47萬，解放軍佔領東北全境、繳獲值10億美元的美式軍備並收編47萬國軍，兵員總數首次超越國軍。其後淮海戰役（國損55萬，杜聿明被俘）及平津戰役（國損52萬，傅作義投降）相繼告捷，徹底奠定勝局。",
-    "keyPoint": "三大會戰（1948.9–1949.1）：遼瀋（佔東北、兵員首超國軍）→淮海（奪長江以北除西北外）→平津（傅作義投降、華北易手）。"
+    "keyPoint": "三大會戰（1948.9–1949.1）：遼瀋（佔東北、兵員首超國軍）→淮海（奪長江以北除西北外）→平津（傅作義投降、華北易手）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-20",
@@ -7400,7 +12192,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7417,7 +12209,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "國民黨內有蔣介石「嫡系」、李宗仁與白崇禧「桂系」及閻錫山「晉系」等派系。蔣介石因與李宗仁積怨甚深，捨桂系黃紹竑而派遠在滇緬的嫡系陳誠接收東北，不但延誤時機，陳誠更誤遣散40萬滿洲「偽軍」，反讓中共林彪全數收編，實力大增。",
-    "keyPoint": "政治對照：國民黨派系傾軋（陳誠誤遣40萬偽軍、淮海後白崇禧迫蔣下野）；共產黨經遵義會議及1942年延安整風運動後事權統一。"
+    "keyPoint": "政治對照：國民黨派系傾軋（陳誠誤遣40萬偽軍、淮海後白崇禧迫蔣下野）；共產黨經遵義會議及1942年延安整風運動後事權統一。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-21",
@@ -7425,7 +12221,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7442,7 +12238,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1948年8月國民政府發行「金圓券」強迫兌換，規定每300萬法幣值1元金圓券，惟仍濫發無度（面額高達500萬），不出數月即淪為廢紙，一袋麵粉漲價至100萬元，百姓財產被洗劫一空，全國經濟徹底崩潰。",
-    "keyPoint": "經濟對照：國民黨赤字佔支出83%、1948.8金圓券（300萬法幣兌1元）崩潰；共產黨針對佔人口60%的貧農推行土改（「減租減息」、「平等共產」）。"
+    "keyPoint": "經濟對照：國民黨赤字佔支出83%、1948.8金圓券（300萬法幣兌1元）崩潰；共產黨針對佔人口60%的貧農推行土改（「減租減息」、「平等共產」）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-22",
@@ -7450,7 +12250,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7467,7 +12267,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "國民黨官僚接收淪陷區時肆意貪腐，掠奪金子、車子、房子、票子、女子，被民間諷為「五子登科」及「接收變成劫收」，大失民心。反觀共產黨作風純樸，1947年重頒「三大紀律八項注意」（如「說話和氣」、「不拿群眾一針一線」），形成強烈對比。",
-    "keyPoint": "民心向背對照：國民黨「五子登科」、「劫收」失盡民心；中共重頒「三大紀律八項注意」杜絕貪腐，贏得群眾擁護。"
+    "keyPoint": "民心向背對照：國民黨「五子登科」、「劫收」失盡民心；中共重頒「三大紀律八項注意」杜絕貪腐，贏得群眾擁護。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-23",
@@ -7475,7 +12279,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7492,7 +12296,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "國民黨面對民生困苦引發的反政府示威（如1947年南京、天津「五・二零」學潮高喊「反內戰、反飢餓」），反以武力鎮壓；1946年11月「制憲國民大會」亦遭中共與民盟抵制。反觀中共善用統戰策略，領導1945年12月昆明「一二・一運動」並積極禮待結盟，成功爭取民盟支持。",
-    "keyPoint": "社會與統戰對照：國民黨鎮壓「五・二零」學潮、「制憲國大」遭抵制；中共善用統一戰線，領導「一二・一運動」並結盟民盟。"
+    "keyPoint": "社會與統戰對照：國民黨鎮壓「五・二零」學潮、「制憲國大」遭抵制；中共善用統一戰線，領導「一二・一運動」並結盟民盟。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "roc-24",
@@ -7500,7 +12308,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7517,7 +12325,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1946年6月全面內戰爆發後，馬歇爾請美國於同年8月起斷絕援助國民黨並禁購軍火10個月以逼停戰，其後逐步撤走顧問，三大戰役失利時更撤走駐青島第七艦隊。反觀蘇聯於1946年3月撤出東北時移交大批關東軍精銳裝備及蘇械（僅一師團便有600輛坦克、12,000枝機槍），並於1947年5月簽訂《哈爾濱協定》向中共提供飛機武器。",
-    "keyPoint": "國際因素對照：美國停援禁購軍火、撤第七艦隊（且促和談間接予共軍喘息）；蘇聯移交關東軍裝備並簽《哈爾濱協定》積極軍援中共。"
+    "keyPoint": "國際因素對照：美國停援禁購軍火、撤第七艦隊（且促和談間接予共軍喘息）；蘇聯移交關東軍裝備並簽《哈爾濱協定》積極軍援中共。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "roc-25",
@@ -7525,7 +12337,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -7537,7 +12349,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "1927年4月12日蔣介石在上海發動「清黨」時，武漢國民政府主席汪精衛隨即響應，同時宣布「分共」並與南京政府合流。",
     "answer": false,
     "explanation": "蔣介石於1927年4月12日發動「清黨」時，武漢國民政府主席汪精衛仍主張繼續「聯俄容共」而不滿清黨，蔣遂於南京另立政府，形成「寧漢分裂」。直至同年7月15日汪精衛發現中共暗中接受共產國際指令企圖控制武漢政府，方宣布「分共」，至9月始「寧漢復合」。",
-    "keyPoint": "須區分「四一二清黨」（蔣介石，引致寧漢分裂）與「七一五分共」（汪精衛，兩個月後促成寧漢復合）。"
+    "keyPoint": "須區分「四一二清黨」（蔣介石，引致寧漢分裂）與「七一五分共」（汪精衛，兩個月後促成寧漢復合）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "roc-26",
@@ -7545,7 +12361,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2017",
       "2013"
@@ -7553,7 +12369,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "在國民黨對江西、福建等蘇區發動的五次圍攻中，中共憑「誘敵深入」的游擊戰術成功化解前四次圍攻；但在第五次圍攻中，國軍以碉堡群與公路網封鎖蘇區，加上中共放棄游擊戰與國軍硬拼，終致慘敗。",
     "answer": true,
     "explanation": "1930年11月至1934年10月間，國民黨五次圍剿蘇區（兵力由10萬增至100萬）。中共前四次憑游擊戰術化險為夷，惟第五次放棄游擊戰而與裝備及兵力佔壓倒優勢的國軍陣地硬拼，加上碉堡封鎖切斷補給，蘇區日縮，被迫於1934年10月展開長征。",
-    "keyPoint": "五次圍剿勝敗關鍵在於戰術轉換：前四次「誘敵深入」游擊成功；第五次放棄游擊硬拼兼遭碉堡封鎖，終致長征。"
+    "keyPoint": "五次圍剿勝敗關鍵在於戰術轉換：前四次「誘敵深入」游擊成功；第五次放棄游擊硬拼兼遭碉堡封鎖，終致長征。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-27",
@@ -7561,7 +12381,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2024",
@@ -7573,7 +12393,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "1931年「九一八事變」爆發時，東北軍將領張學良違抗國民政府全力抵抗的命令，擅自率軍撤入關內，導致東北三省在三個多月內淪陷。",
     "answer": false,
     "explanation": "1931年九一八事變爆發時，正值國軍對共產黨發動第三次圍攻。蔣介石堅持「先安內，後攘外」方針，對日採取「不抵抗」態度，張學良率領的東北軍乃是奉命不抵抗退入關內，致使遼寧、吉林、黑龍江三省於三個多月內淪陷。",
-    "keyPoint": "「先安內，後攘外」與「不抵抗」政策令日軍輕取東北，激起全國救亡怒潮，亦埋下張學良日後發動西安事變的伏線。"
+    "keyPoint": "「先安內，後攘外」與「不抵抗」政策令日軍輕取東北，激起全國救亡怒潮，亦埋下張學良日後發動西安事變的伏線。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "roc-28",
@@ -7581,18 +12405,22 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2020",
-      "2014",
       "2014 SP",
+      "2014",
       "2012 PP"
     ],
     "question": "1932年10月，國際聯盟李頓調查團發表報告，譴責日本非法侵略並指「偽滿洲國」為傀儡政權而不予承認，但未對日本採取強硬制裁；日本拒絕接受，並於1933年3月宣布退出國聯。",
     "answer": true,
     "explanation": "日本於1932年3月扶植溥儀成立「偽滿洲國」實行「以華制華」。國聯李頓調查團雖在報告中譴責日本並拒絕承認偽滿洲國，惟僅促其撤兵而無實質制裁。日本遂於1933年3月退出國聯，肆無忌憚繼續侵華。",
-    "keyPoint": "國聯李頓調查團報告（1932.10）缺乏強硬制裁，日本於1933.3退出國聯，反映列強不干涉政策助長日本侵略野心。"
+    "keyPoint": "國聯李頓調查團報告（1932.10）缺乏強硬制裁，日本於1933.3退出國聯，反映列強不干涉政策助長日本侵略野心。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-29",
@@ -7600,7 +12428,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7612,7 +12440,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "1937年9月爆發的「平型關大捷」由中共第八路軍林彪部聯手山西國軍殲滅三萬日軍，乃全面抗戰以來中國軍隊取得的首場重大勝利。",
     "answer": false,
     "explanation": "1937年9月的「平型關大捷」雖打破日軍不可敗神話、屬全面抗戰「首捷」，但規模屬小勝，僅殲敵千餘；而殲敵三萬並被譽為「抗戰首次重大勝利」的，則是1938年3至4月由國軍李宗仁部在山東指揮的「台兒莊大捷」。",
-    "keyPoint": "勿混淆兩役：平型關大捷（1937.9，林彪，殲敵千餘，全面抗戰首捷）vs 台兒莊大捷（1938.3–4，李宗仁，殲敵三萬，首次重大勝利）。"
+    "keyPoint": "勿混淆兩役：平型關大捷（1937.9，林彪，殲敵千餘，全面抗戰首捷）vs 台兒莊大捷（1938.3–4，李宗仁，殲敵三萬，首次重大勝利）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "roc-30",
@@ -7620,7 +12452,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "tf",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7632,7 +12464,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "抗戰「相持期」（1938年10月至1941年12月）內，日本除扶植汪精衛在南京成立「偽國民政府」以行「以華制華」外，亦封鎖廣州、滇越鐵路、滇緬公路，並與蘇聯簽訂《蘇日中立條約》以斷絕中國外援。",
     "answer": true,
     "explanation": "1938年10月武漢與廣州失陷後戰事轉入相持期。日本因兵力分散、補給困難，對華改採「以華制華」（1940年3月扶植汪精衛建南京偽國民政府）及國際封鎖（1938年底佔廣州、1940年中迫英法封鎖滇緬公路與滇越鐵路、1941年簽《蘇日中立條約》斷絕蘇援）。",
-    "keyPoint": "相持期日軍兩大策略：政治「以華制華」（汪偽政權）＋外交「封鎖孤立」（廣州、滇越、滇緬、蘇日中立條約）。"
+    "keyPoint": "相持期日軍兩大策略：政治「以華制華」（汪偽政權）＋外交「封鎖孤立」（廣州、滇越、滇緬、蘇日中立條約）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-31",
@@ -7640,7 +12476,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7651,7 +12487,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "國共內戰期間，國民黨因重視農村兵源而一直採取「農村包圍城市」戰略；共產黨則因擁有強大機械化部隊而長期分兵固守華北與東北各大城市。",
     "answer": false,
     "explanation": "史實正好相反。國民黨過於在乎一城一地得失，戰線拉長分兵守城，導致華北、華中、華東兵力空虛、被動挨打；共產黨則在初期劣勢時以守為攻、退入農村打運動戰，至1947年9月轉守為攻後更在東北採「農村包圍城市」切斷交通線，將國軍壓縮至孤立城市逐一擊破。",
-    "keyPoint": "軍事戰略對照：國民黨戀一城一地、分兵守城致陷入被動；共產黨靈活運用運動戰與「農村包圍城市」，化被動為主動。"
+    "keyPoint": "軍事戰略對照：國民黨戀一城一地、分兵守城致陷入被動；共產黨靈活運用運動戰與「農村包圍城市」，化被動為主動。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-32",
@@ -7659,7 +12499,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2020",
       "2011 SP"
@@ -7667,7 +12507,11 @@ window.BUILTIN_QUESTIONS = [
     "question": "1949年1月蔣介石下野後，副總統李宗仁出任代總統並向中共提出「劃江而治」；但中共堅持「無論和戰，均須過江」，和談破裂後共軍於4月動員100萬發動渡江戰役，迅速攻佔南京與上海。",
     "answer": true,
     "explanation": "三大會戰後國軍大勢已去。1949年1月蔣介石下野，代總統李宗仁倡議「劃江而治」圖保江南半壁，惟中共拒絕並堅持「無論和戰，均須過江」。4月和談破裂後，4月21日共軍動員100萬發動渡江戰役，迅克南京、上海，至10月1日在北京建政，國府則於12月7日遷往台北。",
-    "keyPoint": "1949年政局終結：蔣下野、李宗仁「劃江而治」和談破裂→4.21渡江戰役→10.1北京建政、12.7國府遷台北。"
+    "keyPoint": "1949年政局終結：蔣下野、李宗仁「劃江而治」和談破裂→4.21渡江戰役→10.1北京建政、12.7國府遷台北。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-33",
@@ -7675,7 +12519,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2024",
@@ -7704,7 +12548,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1923年12月孫中山聘鮑羅廷為政治顧問協助改組國民黨；1924年6月黃埔軍校成立，中共黨員周恩來任政治部副主任；1925年11月鄒魯、林森、謝持等反共派召開「西山會議」；1927年7月15日汪精衛在武漢宣布「分共」，令第一次合作徹底破裂。",
-    "keyPoint": "掌握第一次國共合作由合作改組至分化破裂的核心人物：鮑羅廷、周恩來、西山會議派（鄒魯、林森）與汪精衛。"
+    "keyPoint": "掌握第一次國共合作由合作改組至分化破裂的核心人物：鮑羅廷、周恩來、西山會議派（鄒魯、林森）與汪精衛。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "roc-34",
@@ -7712,7 +12560,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2017",
       "2013"
@@ -7737,7 +12585,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1927.8.7八七會議確立武裝奪權方針；1927.10毛澤東建井岡山根據地並與朱德會師組紅軍；1931.11中共於江西瑞金建立「中華蘇維埃共和國臨時中央政府」；1935.1長征途中於貴州遵義召開遵義會議，確立毛澤東領導地位。",
-    "keyPoint": "十年對立五大節點：八七會議→井岡山根據地→瑞金蘇維埃政權→五次圍剿→長征與遵義會議。"
+    "keyPoint": "十年對立五大節點：八七會議→井岡山根據地→瑞金蘇維埃政權→五次圍剿→長征與遵義會議。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "roc-35",
@@ -7745,7 +12597,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2024",
@@ -7773,7 +12625,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1935年中共發表《八一宣言》號召建立「抗日民族統一戰線」；1936年12月西安事變提出「停止內戰，一致抗日」等八項主張；1937年7月17日蔣介石於廬山講話宣示「地無分南北，人無分老幼，總動員一致抗日」；中共則起草《共赴國難宣言》願接受改編，9月由國府公布正式合作。",
-    "keyPoint": "第二次國共合作文獻脈絡：《八一宣言》（1935）→西安事變八項主張（1936.12）→廬山講話與《共赴國難宣言》（1937.7–9）。"
+    "keyPoint": "第二次國共合作文獻脈絡：《八一宣言》（1935）→西安事變八項主張（1936.12）→廬山講話與《共赴國難宣言》（1937.7–9）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "roc-36",
@@ -7781,12 +12637,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2020",
-      "2014",
       "2014 SP",
+      "2014",
       "2012 PP"
     ],
     "question": "將全面抗戰前（1931–1937）日本的侵華行動與其直接結果或協定配對：",
@@ -7809,7 +12665,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1931.9.18九一八事變致東北三省三個多月淪陷；1932.1.28一二八事變後於5月簽《淞滬停戰協定》劃上海為非武裝區；1933年日侵熱河迫簽《塘沽停戰協定》致華北門戶洞開；1935年10月策劃冀東事變並唆使殷汝耕成立「冀東防共自治政府」煽動華北五省自治。",
-    "keyPoint": "戰前侵華步步進逼：東北（九一八、偽滿）→上海（一二八）→華北特殊化（塘沽、秦土、何梅、冀東事變）→七七事變全面爆發。"
+    "keyPoint": "戰前侵華步步進逼：東北（九一八、偽滿）→上海（一二八）→華北特殊化（塘沽、秦土、何梅、冀東事變）→七七事變全面爆發。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-37",
@@ -7817,7 +12677,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7846,7 +12706,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "淞滬會戰（1937.8–11）打破日軍速戰速決企圖；台兒莊大捷（1938.3–4）為抗戰首次重大勝利，振奮士氣；武漢會戰（1938.6–10）100萬國軍苦守4個月，爭取時間將重心西移；百團大戰（1940.8）為中共於相持期發動的華北大規模敵後游擊戰。",
-    "keyPoint": "熟記抗戰正反戰場代表戰役及戰略價值，可同時應用於「抗戰經過」及「中國勝利原因」答題。"
+    "keyPoint": "熟記抗戰正反戰場代表戰役及戰略價值，可同時應用於「抗戰經過」及「中國勝利原因」答題。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "roc-38",
@@ -7854,7 +12718,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2025",
       "2023",
@@ -7882,7 +12746,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1942.4–1945.8美軍開闢駝峰航線空運65萬噸物資援華；1943年中英美《開羅宣言》承諾戰後歸還東北、台灣及澎湖；1945.2美英與蘇私簽《雅爾達密約》損及中國東北及外蒙權益；1945.8.9蘇聯發動「八月風暴行動」擊潰關東軍，連同美投原子彈迫使日本於8月15日無條件投降。",
-    "keyPoint": "反攻期盟軍合作與國際外交並進，既促成日本無條件投降，亦深刻影響戰後中國版圖與國共局勢。"
+    "keyPoint": "反攻期盟軍合作與國際外交並進，既促成日本無條件投降，亦深刻影響戰後中國版圖與國共局勢。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-39",
@@ -7890,7 +12758,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2020",
       "2011 SP"
@@ -7915,7 +12783,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1945年8至10月重慶談判簽訂《雙十協定》，惟軍權與受降懸而未決；1948年9月至1949年1月三大會戰依次為遼瀋（佔東北、收編47萬、兵員首超國軍）、淮海（圍攻徐淮、國損55萬、杜聿明被俘）及平津（國損52萬、傅作義投降、華北易手）。",
-    "keyPoint": "清晰區分三大會戰的戰場位置、國軍將領（杜聿明、傅作義）及對全國戰局的決定性轉折。"
+    "keyPoint": "清晰區分三大會戰的戰場位置、國軍將領（杜聿明、傅作義）及對全國戰局的決定性轉折。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "roc-40",
@@ -7923,7 +12795,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "match",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
       "2026",
       "2023",
@@ -7951,7 +12823,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "經濟上，國民黨1948年發行金圓券崩潰，共產黨則針對佔人口60%的貧農推行土改與「減租減息」；政治社會上，國民黨官僚接收淪陷區大搞「五子登科」失卻民心，共產黨則於1947年重頒「三大紀律八項注意」杜絕貪腐，形成鮮明對比。",
-    "keyPoint": "答「國敗共勝原因」長答題宜從政治、經濟、社會、軍事、國際五維度切入，並配以具體史例與數據作對照。"
+    "keyPoint": "答「國敗共勝原因」長答題宜從政治、經濟、社會、軍事、國際五維度切入，並配以具體史例與數據作對照。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "roc-q01",
@@ -7959,7 +12835,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -7975,7 +12851,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "中共黨員由1923年423人急增至1927年57,969人。",
-    "keyPoint": "中共增至57,969人"
+    "keyPoint": "中共增至57,969人",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-q02",
@@ -7983,7 +12863,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2017",
@@ -7998,7 +12878,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1935年1月貴州遵義會議正式確立毛澤東在黨內的領導地位。",
-    "keyPoint": "1935遵義會議"
+    "keyPoint": "1935遵義會議",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-q03",
@@ -8006,7 +12890,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -8022,7 +12906,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1938年李宗仁部在台兒莊殲敵3萬，為抗戰首次重大勝利。",
-    "keyPoint": "台兒莊大捷殲3萬"
+    "keyPoint": "台兒莊大捷殲3萬",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-q04",
@@ -8030,7 +12918,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -8046,7 +12934,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1942-1945年駝峰航線由印度東北空運65萬噸物資至昆明。",
-    "keyPoint": "駝峰航線65萬噸"
+    "keyPoint": "駝峰航線65萬噸",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-q05",
@@ -8054,7 +12946,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -8070,7 +12962,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "每300萬法幣兌1元金圓券，數月後仍崩潰淪為廢紙。",
-    "keyPoint": "300萬法幣兌1金圓券"
+    "keyPoint": "300萬法幣兌1金圓券",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-q06",
@@ -8078,7 +12974,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2020",
@@ -8093,7 +12989,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1948年遼瀋戰役收編47萬國軍並佔東北，解放軍兵員首超國軍。",
-    "keyPoint": "遼瀋戰役兵員首超"
+    "keyPoint": "遼瀋戰役兵員首超",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "roc-q07",
@@ -8101,7 +13001,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共分合",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -8128,7 +13028,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "記清四次重大轉折事件，輕鬆貫通民國國共分合脈絡。",
-    "keyPoint": "國共分合四大事件"
+    "keyPoint": "國共分合四大事件",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "roc-q08",
@@ -8136,7 +13040,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "抗日戰爭",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2025",
@@ -8163,7 +13067,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "答抗戰勝利原因須把四大Point配以具體人物、戰役與數據。",
-    "keyPoint": "抗戰勝利四大Point"
+    "keyPoint": "抗戰勝利四大Point",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "roc-q09",
@@ -8171,7 +13079,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "match",
     "category": "Point名速記",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -8199,7 +13107,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "以政、經、軍、國際四維度對照史例，最能展現高階論證力。",
-    "keyPoint": "國敗共勝四維史例"
+    "keyPoint": "國敗共勝四維史例",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "roc-q10",
@@ -8207,7 +13119,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "國共內戰",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2020",
@@ -8233,7 +13145,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "三大會戰加渡江戰役直接決定1949年中國政局走向。",
-    "keyPoint": "內戰四大戰役結果"
+    "keyPoint": "內戰四大戰役結果",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "prc-01",
@@ -8243,11 +13159,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2010 SP",
-      "2011 SP",
-      "2012",
+      "2021",
       "2019",
-      "2021"
+      "2012",
+      "2011 SP",
+      "2010 SP"
     ],
     "question": "建國初期推行的土地改革運動（1950–1952）旨在改變舊中國不合理的土地制度。下列哪項數據準確反映土改的背景與成果？",
     "options": [
@@ -8258,7 +13174,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "建國初年地主、富農只佔農村人口 10%，卻擁有全國 70–80% 土地，佔 90% 的少地或無地農民飽受剝削。至 1952 年底，90% 以上農業地區完成土改，全國 3 億多農民無償獲得約 7 億畝土地和農具，1952 年農民平均收入增 30%、糧食產量增 40%、國家稅收增 30%。",
-    "keyPoint": "土改關鍵數據：10% 人口佔 70–80% 土地；3 億多農民獲 7 億畝地，1952 年糧產 +40%、收入 +30%、國稅 +30%。"
+    "keyPoint": "土改關鍵數據：10% 人口佔 70–80% 土地；3 億多農民獲 7 億畝地，1952 年糧產 +40%、收入 +30%、國稅 +30%。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-02",
@@ -8266,11 +13186,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "社會主義建設",
     "type": "mc",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
-      "2011 SP",
+      "2021",
       "2016",
-      "2021"
+      "2011 SP"
     ],
     "question": "1951 年底中共開展「三反」運動整頓黨政官員作風。下列哪一重大史實直接反映當時幹部進城後貪污腐化的嚴重情況？",
     "options": [
@@ -8281,7 +13201,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1951 年 11 月揭發的天津市幹部「劉青山、張子善重大貪污案」合共貪污 155 億（舊人民幣），加上亦有幹部向蘇聯訂藥誤將 3 噸寫成 300 噸，反映幹部腐化與官僚作風嚴重，促成 1951 年 12 月展開「反貪污、反浪費、反官僚主義」的「三反」運動。黃金榮投誠屬「鎮壓反革命」事例，永安百貨屬「一五計劃」私企改造，羅隆基屬 1957 年「大鳴大放」。",
-    "keyPoint": "「三反」背景代表史例：天津劉青山、張子善貪污 155 億案；訂購蘇聯藥物 3 噸誤寫成 300 噸。"
+    "keyPoint": "「三反」背景代表史例：天津劉青山、張子善貪污 155 億案；訂購蘇聯藥物 3 噸誤寫成 300 噸。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-03",
@@ -8291,10 +13215,10 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2010 SP",
-      "2016",
+      "2023",
       "2019",
-      "2023"
+      "2016",
+      "2010 SP"
     ],
     "question": "在「一五計劃」（1953–1956）的「一化三改」中，政府如何對私營工商業推行社會主義改造？",
     "options": [
@@ -8305,7 +13229,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "「一五計劃」改造私營企業分兩步：先實行「統購統銷」控制原料供應與銷售市場；再逐步改組為「公私合營企業」，由國家統一生產經營，資本家每年獲 5% 定息，10 年後停息，完全過渡為國營企業。至 1956 年底逾 90% 私企完成公私合營，代表例子包括上海永安百貨（1966 年停息改國營東方紅百貨）及「紅色資本家」榮毅仁。",
-    "keyPoint": "一五計劃私企改造：統購統銷 → 公私合營（5% 定息 10 年）→ 國營企業（例：上海永安百貨、榮毅仁）。"
+    "keyPoint": "一五計劃私企改造：統購統銷 → 公私合營（5% 定息 10 年）→ 國營企業（例：上海永安百貨、榮毅仁）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-04",
@@ -8315,10 +13243,10 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2010 SP",
-      "2016",
+      "2023",
       "2019",
-      "2023"
+      "2016",
+      "2010 SP"
     ],
     "question": "「一五計劃」於 1956 年底提早超額完成，卻亦暴露工農發展失衡的問題。下列哪項數據最能佐證這一點？",
     "options": [
@@ -8329,7 +13257,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "「一五計劃」學習蘇聯模式，採取「先工業後農業」、「以農業支援工業」策略，以蘇聯援助的 156 個項目為中心，工業項目投資達 600 億（佔近 60%），農業僅佔約 7%。結果重工業增長 220%（超原定 94%）、輕工業增長 83%，農業卻僅增 25%，造成工農發展嚴重失衡。",
-    "keyPoint": "一五計劃失衡數據：工業投資近 60% vs 農業約 7%；重工 +220%、輕工 +83%、農業僅 +25%。"
+    "keyPoint": "一五計劃失衡數據：工業投資近 60% vs 農業約 7%；重工 +220%、輕工 +83%、農業僅 +25%。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "prc-05",
@@ -8337,10 +13269,10 @@ window.BUILTIN_QUESTIONS = [
     "topic": "社會主義建設",
     "type": "mc",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
-      "2017",
-      "2021"
+      "2021",
+      "2017"
     ],
     "question": "1957 年 5 月，「大鳴大放」迅速轉向「反右派鬥爭」。下列哪項描述準確說明該轉折的關鍵史實？",
     "options": [
@@ -8351,7 +13283,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "1957 年 4 月中共號召「整風運動」並稱「言者無罪」，但 5 月民盟羅隆基、《光明日報》儲安平（批「黨天下」）等激烈批評直指中共領導與社會主義路線。5 月 15 日毛澤東撰寫〈事情正在起變化〉，明言區分「香花」「毒草」並稱「引蛇出洞」，6 月轉入「反右派鬥爭」，全國 55 萬人被劃為「右派」，逾 300 萬人受牽連。",
-    "keyPoint": "鳴放轉反右關鍵：儲安平「黨天下」、羅隆基發言 → 1957.5.15 〈事情正在起變化〉「引蛇出洞」→ 55 萬「右派」。"
+    "keyPoint": "鳴放轉反右關鍵：儲安平「黨天下」、羅隆基發言 → 1957.5.15 〈事情正在起變化〉「引蛇出洞」→ 55 萬「右派」。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-06",
@@ -8361,12 +13297,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2013",
-      "2017",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2017",
+      "2013"
     ],
     "question": "1958 年工業「大躍進」以「以鋼為綱」推行「全民大煉鋼」，對國家經濟造成沉重打擊。下列哪項數據準確描述該運動的過程與後果？",
     "options": [
@@ -8377,7 +13313,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1958 年毛澤東期望鋼產量翻倍至 1,070 萬噸，8 月僅產 400 萬噸，遂展開「全民大煉鋼」：年底抽調 9,000 萬人（佔全國勞動人口 40%）建逾 100 萬座土高爐。結果因原料技術不足產出多達 300 萬噸廢鐵，更徵調 3,800 萬農民荒廢農作，拖垮農業，釀成三年大饑荒。",
-    "keyPoint": "全民大煉鋼數據：目標 1,070 萬噸、9,000 萬人建逾 100 萬土高爐、廢鐵 300 萬噸、徵調 3,800 萬農民荒農。"
+    "keyPoint": "全民大煉鋼數據：目標 1,070 萬噸、9,000 萬人建逾 100 萬土高爐、廢鐵 300 萬噸、徵調 3,800 萬農民荒農。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-07",
@@ -8387,12 +13327,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2013",
-      "2017",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2017",
+      "2013"
     ],
     "question": "1959 年 7 月召開的廬山會議原擬檢討「三面紅旗」失誤，結果卻演變為「反右傾運動」。這場轉折與哪位領袖的直言進諫直接相關？",
     "options": [
@@ -8403,7 +13343,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1959 年 7 月廬山會議上，國防部長彭德懷上「萬言書」直指三面紅旗過急，批評「高指標、瞎指揮、浮誇風、共產風」。毛澤東震怒，將彭革職（改由林彪掌軍權），打成「彭黃張周反黨集團」，並發動「反右傾運動」批判全國 300 萬名黨員幹部。會議由「糾左」變「反右」，令三面紅旗失誤未獲糾正，饑荒持續蔓延。",
-    "keyPoint": "1959 廬山會議：彭德懷萬言書批「高指標、瞎指揮、浮誇風、共產風」→ 改由林彪掌軍權，糾左變反右。"
+    "keyPoint": "1959 廬山會議：彭德懷萬言書批「高指標、瞎指揮、浮誇風、共產風」→ 改由林彪掌軍權，糾左變反右。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-08",
@@ -8413,12 +13357,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "因果影響",
     "isHot": true,
     "dseYears": [
-      "2013",
-      "2017",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2017",
+      "2013"
     ],
     "question": "1962 年 1 月「七千人大會」上，劉少奇與毛澤東對三年大饑荒成因的評價出現公開分歧，成為日後文革的重要伏線。兩人各自的說法為何？",
     "options": [
@@ -8429,7 +13373,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1962 年 1 月「七千人大會」上，劉少奇直指三年大饑荒乃「3 分天災，7 分人禍」，與毛澤東所稱「成績與缺點是 9 個指頭和 1 個指頭的關係」大相徑庭。毛被迫承認錯誤，深感威信、權力與地位下降，加上不滿劉、鄧推行具資本主義色彩的「三自一包」，遂密謀重奪大權，埋下文革伏線。",
-    "keyPoint": "1962 七千人大會分歧：劉少奇「3 分天災，7 分人禍」vs 毛澤東「9 個指頭和 1 個指頭」，激化毛劉矛盾。"
+    "keyPoint": "1962 七千人大會分歧：劉少奇「3 分天災，7 分人禍」vs 毛澤東「9 個指頭和 1 個指頭」，激化毛劉矛盾。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "prc-09",
@@ -8437,14 +13385,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "1965 年 11 月，哪一事件揭開了文化大革命的序幕，並旨在削弱劉少奇在黨內的力量？",
     "options": [
@@ -8455,7 +13403,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "北京市副市長吳晗於 1960 年底發表京劇〈海瑞罷官〉，毛澤東後來認為它影射 1959 年罷免彭德懷。1965 年 11 月，姚文元在毛澤東、江青授意下於《文匯報》發表《評新編歷史劇〈海瑞罷官〉》，藉批吳晗打擊北京市長彭真（劉少奇支持者），從而削弱劉少奇力量，揭開文革序幕。",
-    "keyPoint": "文革序幕（1965.11）：姚文元評〈海瑞罷官〉，藉批吳晗打擊彭真、削弱劉少奇。"
+    "keyPoint": "文革序幕（1965.11）：姚文元評〈海瑞罷官〉，藉批吳晗打擊彭真、削弱劉少奇。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "prc-10",
@@ -8463,14 +13415,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "文化大革命第一階段中，哪份文件或大字報的發表，標誌着毛澤東將鬥爭矛頭公開直指劉少奇與鄧小平？",
     "options": [
@@ -8481,7 +13433,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1966 年 5 月〈五一六通知〉標誌文革正式開展並打倒「彭羅陸楊反黨集團」；至 1966 年 8 月，毛澤東於會議發表〈炮打司令部〉大字報，要求打倒黨內「資產階級司令部」，鬥爭矛頭正式公開直指劉少奇與鄧小平。",
-    "keyPoint": "1966.5 〈五一六通知〉＝正式開展；1966.8 〈炮打司令部〉＝矛頭直指劉少奇、鄧小平。"
+    "keyPoint": "1966.5 〈五一六通知〉＝正式開展；1966.8 〈炮打司令部〉＝矛頭直指劉少奇、鄧小平。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-11",
@@ -8489,14 +13445,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "1967 年 1 月，上海造反派領袖王洪文鬥垮上海黨政機關並另組「上海市革命委員會」，獲毛澤東表態支持後引發全國紅衛兵效法奪權。此事件稱為甚麼？",
     "options": [
@@ -8507,7 +13463,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "1967 年 1 月王洪文在上海發動奪權，成立「上海市革命委員會」，史稱「一月風暴」，引發全國各地紅衛兵效法「踢開黨委鬧革命」，導致全國黨政機關陷入癱瘓。「二月抗爭」（1967.2）是陳毅、葉劍英等元老反對江青、林彪與造反派的行動，反被誣為「二月逆流」。",
-    "keyPoint": "1967.1 「一月風暴」（王洪文上海奪權）→ 全國效法奪權，黨政機關癱瘓。"
+    "keyPoint": "1967.1 「一月風暴」（王洪文上海奪權）→ 全國效法奪權，黨政機關癱瘓。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "prc-12",
@@ -8515,14 +13475,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "林彪於 1969 年中共九大被寫入黨章成為毛澤東法定接班人，卻於 1971 年覆滅。下列哪項準確概括毛澤東削弱林彪勢力及林彪敗亡的經過？",
     "options": [
@@ -8533,7 +13493,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1970 年 3 月林彪提議恢復國家主席一職遭毛拒絕，毛林關係破裂。毛以「甩石子」（批判陳伯達）、「摻沙子」（派親信入軍委監視）、「挖牆角」（改組北京軍區）三招削權。1971 年 3 月林彪、葉群指使林立果制訂武裝政變計劃「五七一工程紀要」謀刺毛，陰謀敗露後於 1971 年 9 月 13 日乘機逃往蘇聯途中在外蒙古墜機身亡（九一三事件）。",
-    "keyPoint": "林彪覆滅：1970 設國家主席分歧 → 甩石子／摻沙子／挖牆角 → 五七一工程紀要 → 1971.9.13 九一三墜機。"
+    "keyPoint": "林彪覆滅：1970 設國家主席分歧 → 甩石子／摻沙子／挖牆角 → 五七一工程紀要 → 1971.9.13 九一三墜機。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "制度與政策演變",
+    "isHotType": false
   },
   {
     "id": "prc-13",
@@ -8541,14 +13505,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "文革第三階段（1973–1976），「四人幫」發動連串政治運動攻擊黨內務實派領袖。其中 1974 年「批林批孔」與 1975 年「評《水滸》運動」的真正矛頭分別指向誰？",
     "options": [
@@ -8559,7 +13523,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "林彪死後毛澤東漸安排舊幹部復出，不利四人幫奪權。1974 年江青把「批林批孔」演化為「批大儒」「批宰相」「批周公」，含沙射影攻擊總理周恩來；1975 年鄧小平復出整頓經濟後，四人幫又藉毛評《水滸傳》發動「評《水滸》運動」及「批鄧、反擊右傾翻案風」，斥鄧小平為否定文革的投降派及「不肯改悔的走資派」。",
-    "keyPoint": "四人幫奪權運動：1974 批林批孔批周公（攻周恩來）；1975 評《水滸》與反擊右傾翻案風（攻鄧小平）。"
+    "keyPoint": "四人幫奪權運動：1974 批林批孔批周公（攻周恩來）；1975 評《水滸》與反擊右傾翻案風（攻鄧小平）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-14",
@@ -8567,11 +13535,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2020",
       "2014",
-      "2020"
+      "2012"
     ],
     "question": "文化大革命對中國傳統文化、教育與科研造成空前浩劫。下列哪項史實與數據最能說明文革對文教科研的破壞？",
     "options": [
@@ -8582,7 +13550,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "文革期間嚴控文藝，只剩《紅色娘子軍》《白毛女》等 8 部革命樣板戲（「8 億人看 8 部戲」）；紅衛兵在山東曲阜毀壞 6,000 件文物（含 70 件國家一級文物）、1,000 座石碑；高考廢止，1973 年張鐵生理化考 6 分竟成「反潮流的白卷英雄」；老舍、傅雷、田漢、姚桐斌、趙九章等被迫害致死，近 80% 中科院院士被打倒。",
-    "keyPoint": "文革文教浩劫：8 部樣板戲、曲阜毀 6,000 文物、廢高考與白卷英雄張鐵生、近 80% 院士被打倒。"
+    "keyPoint": "文革文教浩劫：8 部樣板戲、曲阜毀 6,000 文物、廢高考與白卷英雄張鐵生、近 80% 院士被打倒。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-15",
@@ -8590,11 +13562,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "因果影響",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2020",
       "2014",
-      "2020"
+      "2012"
     ],
     "question": "文化大革命在政治上引發嚴重的「三信危機」，重創中共威望。「三信危機」是指民眾對馬列毛主義及執政黨產生哪三方面的危機？",
     "options": [
@@ -8605,7 +13577,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "文革十年內亂將高層權鬥陰暗面公諸於世（國家主席劉少奇變「走資派」、法定接班人林彪變「反革命分子」、四人幫連串批鬥），加上民眾看穿領導人利用群眾達致政治目的（利用完紅衛兵即令上山下鄉、武力鎮壓四五天安門民眾），戰後社會對馬列毛主義與中共產生「信仰、信任、信心」三大危機。",
-    "keyPoint": "「三信危機」＝信仰危機、信任危機、信心危機，源於高層權鬥曝光及群眾看穿被政治利用。"
+    "keyPoint": "「三信危機」＝信仰危機、信任危機、信心危機，源於高層權鬥曝光及群眾看穿被政治利用。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "prc-16",
@@ -8613,12 +13589,12 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2010 SP",
-      "2011 SP",
+      "2026",
       "2023",
-      "2026"
+      "2011 SP",
+      "2010 SP"
     ],
     "question": "在討論「誰須為文化大革命負最大責任」的立場題中，若要反駁「林彪鼓吹個人崇拜全屬毛澤東指示」的觀點，下列哪項原始史料最具說服力？",
     "options": [
@@ -8629,7 +13605,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "論證林彪須為鼓吹個人崇拜自負其責時，可引用 1966 年毛澤東致江青的信件——毛表明對林彪神化自己的言論感到不安，稱自己一生中「第一次在重大問題上違心地同意別人」，且 1971 年九一三事件前夕毛亦批評林彪過度鼓吹個人崇拜，可見林彪藉神化毛以奪權並非全合毛本意。",
-    "keyPoint": "文革責任讓步反駁證據：1966 年毛致江青信「第一次在重大問題上違心地同意別人」，反駁林彪行動全出毛意。"
+    "keyPoint": "文革責任讓步反駁證據：1966 年毛致江青信「第一次在重大問題上違心地同意別人」，反駁林彪行動全出毛意。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "prc-17",
@@ -8639,10 +13619,10 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2014 SP",
+      "2021",
       "2019",
-      "2021"
+      "2014 SP",
+      "2011 SP"
     ],
     "question": "1978 年 5 月，《光明日報》在胡耀邦指示下發表哪篇文章，引發「求是派」與「凡是派」的激烈辯論，並為改革開放奠定理論基礎？",
     "options": [
@@ -8653,7 +13633,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1977 年 2 月汪東興指示「兩報一刊」發表《學好文件抓住綱》提出「兩個凡是」。1978 年 5 月，胡耀邦指示《光明日報》發表《實踐是檢驗真理的唯一標準》，鄧小平為首的「求是派」與華國鋒為首的「凡是派」展開真理標準大討論，文章獲各級幹部支持，打破教條束縛，成為年底十一屆三中全會啟動改革開放的理論基礎。",
-    "keyPoint": "1978.5 真理標準大討論：胡耀邦、《光明日報》發表《實踐是檢驗真理的唯一標準》，求是派擊敗凡是派。"
+    "keyPoint": "1978.5 真理標準大討論：胡耀邦、《光明日報》發表《實踐是檢驗真理的唯一標準》，求是派擊敗凡是派。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "prc-18",
@@ -8663,11 +13647,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2015",
-      "2019",
+      "2023",
       "2021",
-      "2023"
+      "2019",
+      "2015",
+      "2011 SP"
     ],
     "question": "1978 年，中國哪一村落的農民私訂「生死狀」率先實行「包產到戶」，其經驗獲鄧小平肯定後演變為全國推行的「家庭聯產承包責任制」？",
     "options": [
@@ -8678,7 +13662,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1978 年安徽省鳳陽縣小崗村村民冒險私訂「生死狀」簽署「土地承包責任書」，率先實行「包產到戶」，結果 1979 年糧產逾 6 萬斤（等於 1966–1970 年總和）。1980 年起鄧小平在全國推行「家庭聯產承包責任制」，即「交夠國家的，留足集體的，剩下全是自己的」，1983 年 98% 農民參加，1984 年正式廢除人民公社。",
-    "keyPoint": "農村改革起點：1978 安徽鳳陽小崗村生死狀 → 家庭聯產承包責任制 → 1984 廢除人民公社。"
+    "keyPoint": "農村改革起點：1978 安徽鳳陽小崗村生死狀 → 家庭聯產承包責任制 → 1984 廢除人民公社。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "prc-19",
@@ -8688,11 +13676,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2015",
-      "2019",
+      "2023",
       "2021",
-      "2023"
+      "2019",
+      "2015",
+      "2011 SP"
     ],
     "question": "1984 年「社隊企業」改稱「鄉鎮企業」後蓬勃發展，並衍生「蘇南模式」與「溫州模式」兩大典範。兩者的主要分別為何？",
     "options": [
@@ -8703,7 +13691,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "鄉鎮企業兩大成功模式各有特色：江蘇南部的「蘇南模式」以鄉辦、村辦集體經濟為主，生產較大型、技術較精密的機械零件與五金建材；浙江溫州的「溫州模式」以戶辦、小家庭作坊等民間資本為主，生產較小型、技術較簡單的玩具、皮鞋與日用品。1987 年鄉鎮企業總產值更首次超越農業。",
-    "keyPoint": "鄉鎮企業雙模式：蘇南模式（集體經濟、機械五金）vs 溫州模式（民間作坊、玩具皮鞋日用品）。"
+    "keyPoint": "鄉鎮企業雙模式：蘇南模式（集體經濟、機械五金）vs 溫州模式（民間作坊、玩具皮鞋日用品）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "prc-20",
@@ -8713,11 +13705,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2015",
-      "2019",
+      "2023",
       "2021",
-      "2023"
+      "2019",
+      "2015",
+      "2011 SP"
     ],
     "question": "下列哪項最準確概括 1979 年至 1990 年代城市國有企業改革的演進歷程？",
     "options": [
@@ -8728,7 +13720,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "國企改革循序漸進：1979 年「經濟責任制」以「放權讓利」分開所有權與經營權（利潤留成）；1985 年推行「廠長負責制」並恢復獎金計件制；1986 底至 1987 年實行「承包經營責任制」（包死基數，確保上繳，超收多留，欠收自補）；1990 年底上海飛樂音響成為首間上市國企；1993 年頒《公司法》建立股份制現代企業制度（產權清晰、權責明確、政企分開、管理科學）。",
-    "keyPoint": "國企改革四步：1979 放權讓利 → 1985 廠長負責制 → 1986 承包制 → 1993 《公司法》股份制（例：上海飛樂音響）。"
+    "keyPoint": "國企改革四步：1979 放權讓利 → 1985 廠長負責制 → 1986 承包制 → 1993 《公司法》股份制（例：上海飛樂音響）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "prc-21",
@@ -8738,11 +13734,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "因果影響",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2015",
-      "2019",
+      "2023",
       "2021",
-      "2023"
+      "2019",
+      "2015",
+      "2011 SP"
     ],
     "question": "1988 年中國全面撤銷價格管制以推行「價格闖關」，卻引發嚴重經濟震盪。下列哪項準確描述其後果與中央的應對措施？",
     "options": [
@@ -8753,7 +13749,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1984 年中國推行「價格雙軌制」逐步開放物價，但 1988 年急於全面撤銷價格管制進行「價格闖關」，導致全國物價急升 18%（北京升 30%、菜價暴升 50%），引發銀行擠提、盲目搶購囤積與嚴重通脹。中央隨即實施貨幣與信貸「雙緊」政策調整；至 1993 年再頒「宏觀調控十六條」成功實現經濟「軟著陸」。",
-    "keyPoint": "1988 價格闖關：物價 +18%（北京 +30%、菜價 +50%）→ 擠提搶購 → 貨幣信貸「雙緊」調整。"
+    "keyPoint": "1988 價格闖關：物價 +18%（北京 +30%、菜價 +50%）→ 擠提搶購 → 貨幣信貸「雙緊」調整。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-22",
@@ -8763,12 +13763,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2012 PP",
-      "2015",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2015",
+      "2012 PP"
     ],
     "question": "改革開放採取由沿海向內陸推進的「點 → 線 → 面 → 全方位」對外開放策略。下列哪項按時間先後正確排列各開放步驟？",
     "options": [
@@ -8779,7 +13779,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "對外開放按「點→線→面→全方位」推進：1980 年設深圳、珠海、汕頭、廈門 4 個經濟特區（點）；1984 年 5 月開放大連、天津、上海、廣州等 14 個沿海城市（線）；1985 年劃定長三角、珠三角、閩南廈漳泉 3 個經濟開放區（面，1986 年增環渤海）；1988 年海南島升格為最大經濟特區；1990 年開發開放上海浦東；1993 年推展至沿邊、沿江、內陸全方位開放。",
-    "keyPoint": "對外開放時序：1980 四特區（點）→ 1984 十四沿海市（線）→ 1985 三開放區（面）→ 1988 海南 → 1990 浦東。"
+    "keyPoint": "對外開放時序：1980 四特區（點）→ 1984 十四沿海市（線）→ 1985 三開放區（面）→ 1988 海南 → 1990 浦東。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-23",
@@ -8789,12 +13793,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2012 PP",
-      "2015",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2015",
+      "2012 PP"
     ],
     "question": "對外開放顯著引入外資與外貿動能，提升綜合國力。下列哪組數據準確反映 1978 年至 2000 年間的對外開放成果？",
     "options": [
@@ -8805,7 +13809,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "對外開放成果斐然：外商直接投資由 1984 年 12 億美元增至 2000 年 407 億美元（增逾 33 倍）；貨物出口總額由 1978 年 98 億美元升至 1990 年 621 億美元（由入超變出超），2000 年達 2,492 億美元（增逾 25 倍）。1994 年全國首個居民人均收入破萬元的城市是深圳（10,503 元），而非四川（同期僅 3,000 多元）。",
-    "keyPoint": "對外開放數據：外資 12 億→407 億美元（+33 倍）；出口 98 億→2,492 億美元（+25 倍）；1994 深圳人均 10,503 元。"
+    "keyPoint": "對外開放數據：外資 12 億→407 億美元（+33 倍）；出口 98 億→2,492 億美元（+25 倍）；1994 深圳人均 10,503 元。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-24",
@@ -8813,10 +13821,10 @@ window.BUILTIN_QUESTIONS = [
     "topic": "改革開放",
     "type": "mc",
     "category": "因果影響",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
-      "2012 PP",
-      "2015"
+      "2015",
+      "2012 PP"
     ],
     "question": "改革開放期間出現嚴重的「官倒」現象，造成約 3,500 億元資產流失（相當於全國人民收入 30%）。「官倒」是如何產生的？",
     "options": [
@@ -8827,7 +13835,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "在生產資料求過於供的環境下，「價格雙軌制」令同一物資的計劃價與市場價出現極大差距。部分官員憑職權以計劃價購入物資，再以市場價倒賣圖利，形成「官倒」現象，造成 3,500 億資產流失，嚴重損害商企利益與民生，亦激化社會對官僚貪腐的不滿。",
-    "keyPoint": "「官倒」成因：價格雙軌制價差 → 官員低價（計劃價）買入、高價（市場價）轉售 → 流失 3,500 億資產。"
+    "keyPoint": "「官倒」成因：價格雙軌制價差 → 官員低價（計劃價）買入、高價（市場價）轉售 → 流失 3,500 億資產。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-25",
@@ -8837,15 +13849,19 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": true,
     "dseYears": [
-      "2017",
-      "2019",
+      "2025",
       "2021",
-      "2025"
+      "2019",
+      "2017"
     ],
     "question": "1957 年的「反右派鬥爭」與 1959 年的「反右傾運動」雖然發生年份不同，但兩者均主要針對黨外民主黨派及知識分子。",
     "answer": false,
     "explanation": "錯誤。1957 年「反右派鬥爭」源於大鳴大放，主要針對黨內外人士（特別是民主黨派與知識分子），共劃出 55 萬名「右派」；1959 年「反右傾運動」則於廬山會議批判彭德懷後發動，主要針對黨內幹部，全國約 300 萬名黨員幹部受批判，令幹部形成「寧左勿右」風氣。",
-    "keyPoint": "概念辨析：1957 反右派鬥爭（針對黨內外、55 萬右派）vs 1959 反右傾運動（針對黨內幹部、批 300 萬人）。"
+    "keyPoint": "概念辨析：1957 反右派鬥爭（針對黨內外、55 萬右派）vs 1959 反右傾運動（針對黨內幹部、批 300 萬人）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "縱向／跨朝比較",
+    "isHotType": true
   },
   {
     "id": "prc-26",
@@ -8855,17 +13871,21 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2013",
-      "2017",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2017",
+      "2013"
     ],
     "question": "三面紅旗失敗後，毛澤東於 1961 年初退居二線，劉少奇與鄧小平遂推行「八字方針」（調整、鞏固、充實、提高）及「三自一包」，令經濟自 1962 年起好轉，並於 1964 年還清蘇聯貸款。",
     "answer": true,
     "explanation": "正確。1961 年起劉少奇、鄧小平主持日常工作，推行「八字方針」及「三自一包」（自留地、自由市場、自負盈虧、包產到戶）調整經濟。1962 年起經濟顯著復甦，1964 年還清蘇聯貸款並成功試爆首枚國產原子彈，1965 年出現財政盈餘且生產回復至 1957 年水平。",
-    "keyPoint": "1961 劉鄧經濟調整：八字方針＋三自一包 → 1964 還清蘇貸＋首枚原子彈，1965 財政盈餘。"
+    "keyPoint": "1961 劉鄧經濟調整：八字方針＋三自一包 → 1964 還清蘇貸＋首枚原子彈，1965 財政盈餘。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "prc-27",
@@ -8873,16 +13893,20 @@ window.BUILTIN_QUESTIONS = [
     "topic": "社會主義建設",
     "type": "tf",
     "category": "關鍵數據",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
-      "2011 SP",
+      "2021",
       "2016",
-      "2021"
+      "2011 SP"
     ],
     "question": "建國初期的「三反」運動主要針對不法工商業者，而「五反」運動則主要針對黨政機關內貪污浪費的官員。",
     "answer": false,
     "explanation": "錯誤，兩者對象正好相反。「三反」運動（1951.12 起）針對違法亂紀的官員，內容為反貪污、反浪費、反官僚主義；「五反」運動（1952.1 起）針對工商界不法行徑，內容為反行賄、反偷工減料、反偷稅漏稅、反盜竊國家財產、反盜竊國家經濟情報。",
-    "keyPoint": "三反對官員（貪污、浪費、官僚主義）；五反對工商界（行賄、偷工減料、偷稅漏稅、盜竊國財、盜竊經濟情報）。"
+    "keyPoint": "三反對官員（貪污、浪費、官僚主義）；五反對工商界（行賄、偷工減料、偷稅漏稅、盜竊國財、盜竊經濟情報）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-28",
@@ -8890,19 +13914,23 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "tf",
     "category": "概念辨析",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "1966 年 2 月，彭真以「文革五人小組」組長名義發表〈二月提綱〉，主張把批判〈海瑞罷官〉擴大至黨政軍層面，標誌文化大革命正式開展。",
     "answer": false,
     "explanation": "錯誤。彭真發表〈二月提綱〉實為主張將〈海瑞罷官〉的討論局限於學術範圍，以保護吳晗及遏止政治擴大化，隨即遭毛澤東否定。真正撤銷〈二月提綱〉、把鬥爭擴展至黨政軍層面並標誌文革正式開展的，是 1966 年 5 月 16 日通過的〈五一六通知〉。",
-    "keyPoint": "1966.2 〈二月提綱〉欲限於學術範圍；1966.5 〈五一六通知〉撤銷之並正式開展文革。"
+    "keyPoint": "1966.2 〈二月提綱〉欲限於學術範圍；1966.5 〈五一六通知〉撤銷之並正式開展文革。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "prc-29",
@@ -8910,16 +13938,20 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "tf",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2020",
       "2014",
-      "2020"
+      "2012"
     ],
     "question": "1968 年 12 月，毛澤東號召全國 1,600 萬名城市知識青年「上山下鄉」接受貧下中農再教育，此舉雖結束紅衛兵運動，卻造成家庭分離、人才斷層及文革後龐大的城市就業壓力。",
     "answer": true,
     "explanation": "正確。1968 年 8 月中央派解放軍與工宣隊解散紅衛兵，12 月毛澤東號召 1,600 萬城市知青「上山下鄉」。大批青年長期離家失學，造成整整一代人才斷層，既增加農村人口壓力，文革結束後逾千萬知青回流城市時亦帶來沉重就業壓力。",
-    "keyPoint": "1968.12 上山下鄉：1,600 萬城市知青下鄉 → 結束紅衛兵運動，但致人才斷層、家庭分離與日後就業壓力。"
+    "keyPoint": "1968.12 上山下鄉：1,600 萬城市知青下鄉 → 結束紅衛兵運動，但致人才斷層、家庭分離與日後就業壓力。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-30",
@@ -8927,19 +13959,23 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "tf",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "1976 年 4 月「四五天安門事件」被定性為「反革命政治事件」並遭鎮壓後，四人幫乘機嫁禍鄧小平，令鄧被撤銷黨內外一切職務，而華國鋒則升任中共第一副主席兼國務院總理。",
     "answer": true,
     "explanation": "正確。1976 年 1 月周恩來病逝，4 月清明期間數百萬民眾聚集天安門廣場悼周、反四人幫及促鄧接班，4 月 5 日遭武力鎮壓。4 月 7 日鄧小平被撤銷黨內外一切職務，華國鋒獲任命為中共第一副主席及國務院總理，確立接班人地位。",
-    "keyPoint": "1976.4 四五天安門事件：悼周反四人幫遭鎮壓 → 鄧小平被撤職，華國鋒成毛接班人。"
+    "keyPoint": "1976.4 四五天安門事件：悼周反四人幫遭鎮壓 → 鄧小平被撤職，華國鋒成毛接班人。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "prc-31",
@@ -8949,15 +13985,19 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2014 SP",
+      "2021",
       "2019",
-      "2021"
+      "2014 SP",
+      "2011 SP"
     ],
     "question": "毛澤東於 1976 年 9 月病逝後，鄧小平隨即接任中共中央主席及國家主席，並於同年宣布展開改革開放。",
     "answer": false,
     "explanation": "錯誤。毛逝世後由華國鋒粉碎四人幫並繼任中共中央主席及中央軍委主席，推行「兩個凡是」與「洋躍進」。鄧小平於 1977 年 7 月才復出，至 1978 年 12 月中共十一屆三中全會才成為實際最高領導人並正式展開改革開放；且鄧小平一生從未擔任黨主席或國家主席，曾任中央軍委主席。",
-    "keyPoint": "時序與職位辨析：1976.10 華國鋒掌權 → 1977.7 鄧復出 → 1978.12 十一屆三中全會開展改開（鄧任軍委主席）。"
+    "keyPoint": "時序與職位辨析：1976.10 華國鋒掌權 → 1977.7 鄧復出 → 1978.12 十一屆三中全會開展改開（鄧任軍委主席）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-32",
@@ -8967,17 +14007,21 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2012 PP",
-      "2015",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2015",
+      "2012 PP"
     ],
     "question": "1992 年鄧小平再度南巡發表「南方談話」，肯定經濟特區「姓社不姓資」，強調計劃經濟與市場經濟皆為經濟手段及「發展才是硬道理」，成功重啟並深化改革開放。",
     "answer": true,
     "explanation": "正確。1992 年鄧小平南巡發表「南方談話」，解決「姓資姓社」的意識形態爭論，明確指出計劃經濟不等於社會主義、市場經濟不等於資本主義，兩者皆是經濟手段，強調大膽試、大膽闖及「發展才是硬道理」，直接促成同年十四大確立「社會主義市場經濟體制」。",
-    "keyPoint": "1992 南方談話：經濟特區姓社不姓資、計劃與市場皆為手段、「發展才是硬道理」。"
+    "keyPoint": "1992 南方談話：經濟特區姓社不姓資、計劃與市場皆為手段、「發展才是硬道理」。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-33",
@@ -8985,13 +14029,13 @@ window.BUILTIN_QUESTIONS = [
     "topic": "社會主義建設",
     "type": "match",
     "category": "史實例子",
-    "isHot": false,
+    "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2012",
-      "2016",
+      "2021",
       "2019",
-      "2021"
+      "2016",
+      "2012",
+      "2011 SP"
     ],
     "question": "將建國初期（1950–1952）各項政治與社會運動，與其對應的核心政策或代表史實配對。",
     "pairs": [
@@ -9013,7 +14057,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "建國初期四大運動各有針對對象與成果：土改劃分地主至僱農五階級，讓 3 億多農民獲 7 億畝地；鎮反採「殺、關、管、放」肅清殘餘勢力（例：黃金榮投誠掃大街）；三反針對腐化官員（例：劉青山、張子善案）；五反整頓不法商戶並收繳退款罰款 20 億美元。",
-    "keyPoint": "建國初期鞏固政權四運動：土改（農村）、鎮反（敵對勢力）、三反（官員）、五反（工商界）。"
+    "keyPoint": "建國初期鞏固政權四運動：土改（農村）、鎮反（敵對勢力）、三反（官員）、五反（工商界）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-34",
@@ -9023,10 +14071,10 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2010 SP",
-      "2016",
+      "2023",
       "2019",
-      "2023"
+      "2016",
+      "2010 SP"
     ],
     "question": "將「一五計劃」期間農業集體化與私營企業改造的各個組織階段，與其經營及分配特徵配對。",
     "pairs": [
@@ -9048,7 +14096,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "一五計劃農業集體化分三步推進：互助組（農忙交換勞力農具）→ 初級社（20–50 戶，按股及勞動分配）→ 高級社（300–500 戶，土地歸集體，取消股份分配，扣 10% 農業稅後按勞分配）。私營工商業則改組為公私合營，資本家獲 5% 定息 10 年後完全過渡為國營企業。",
-    "keyPoint": "一五計劃改造階段：互助組 → 初級社 → 高級社（土地歸集體）；私企 → 公私合營（5% 定息 10 年）→ 國營。"
+    "keyPoint": "一五計劃改造階段：互助組 → 初級社 → 高級社（土地歸集體）；私企 → 公私合營（5% 定息 10 年）→ 國營。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-35",
@@ -9058,12 +14110,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "概念辨析",
     "isHot": true,
     "dseYears": [
-      "2013",
-      "2017",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2017",
+      "2013"
     ],
     "question": "將「三面紅旗」（1958–1960）的各項核心組成部分，與其對應的口號或具體措施配對。",
     "pairs": [
@@ -9085,7 +14137,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "三面紅旗包括：① 總路線：「鼓足幹勁、力爭上游，多快好省地建設社會主義」；② 大躍進：分工業「以鋼為綱」（全民大煉鋼、15 年超英趕美）與農業「以糧為綱」（八字憲法、深耕密植、衛星田）；③ 人民公社：「一大二公」（規模大、全社公有）及公共食堂免費供餐。",
-    "keyPoint": "三面紅旗總綱：總路線（多快好省）＋大躍進（以鋼為綱、以糧為綱）＋人民公社（一大二公、公共食堂）。"
+    "keyPoint": "三面紅旗總綱：總路線（多快好省）＋大躍進（以鋼為綱、以糧為綱）＋人民公社（一大二公、公共食堂）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-36",
@@ -9093,14 +14149,14 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "match",
     "category": "人物制度",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2014",
-      "2017",
-      "2019",
-      "2020",
+      "2026",
       "2023",
-      "2026"
+      "2020",
+      "2019",
+      "2017",
+      "2014"
     ],
     "question": "將文化大革命時序中的關鍵文獻或事件，與其歷史意義配對。",
     "pairs": [
@@ -9122,7 +14178,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1965 年 11 月姚文元評〈海瑞罷官〉揭開序幕；1966 年 5 月〈五一六通知〉撤銷〈二月提綱〉正式開展文革；1966 年 8 月〈炮打司令部〉將矛頭直指劉少奇、鄧小平；1976 年 10 月 6 日華國鋒在葉劍英、汪東興協助下發動「懷仁堂政變」逮捕四人幫，結束十年浩劫。",
-    "keyPoint": "文革四大時間地標：1965.11 評海瑞（序幕）→ 1966.5 五一六通知（開展）→ 1966.8 炮打司令部（指劉鄧）→ 1976.10 懷仁堂政變（結束）。"
+    "keyPoint": "文革四大時間地標：1965.11 評海瑞（序幕）→ 1966.5 五一六通知（開展）→ 1966.8 炮打司令部（指劉鄧）→ 1976.10 懷仁堂政變（結束）。",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-37",
@@ -9130,11 +14190,11 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "dseYears": [
-      "2012",
+      "2020",
       "2014",
-      "2020"
+      "2012"
     ],
     "question": "將文化大革命期間的典型人物或事例，與其對應的遭遇或象徵意義配對。",
     "pairs": [
@@ -9156,7 +14216,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "文革重創政治、文化、科研與教育界：1968 年劉少奇被開除出黨並斥為「叛徒、內奸、工賊」，1969 年病逝河南開封；1966 年作家老舍投湖、翻譯家傅雷自縊；1968 年「兩彈一星」元勳姚桐斌被毒打致死、趙九章自殺；1973 年張鐵生理化考 6 分獲江青讚為「反潮流的白卷英雄」，反映「知識無用論」盛行。",
-    "keyPoint": "文革影響必背人名：政治（劉少奇、彭德懷、賀龍）、文藝（老舍、傅雷、田漢）、科研（姚桐斌、趙九章）、教育（張鐵生）。"
+    "keyPoint": "文革影響必背人名：政治（劉少奇、彭德懷、賀龍）、文藝（老舍、傅雷、田漢）、科研（姚桐斌、趙九章）、教育（張鐵生）。",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
   },
   {
     "id": "prc-38",
@@ -9166,11 +14230,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "人物制度",
     "isHot": true,
     "dseYears": [
-      "2011 SP",
-      "2014 SP",
-      "2019",
+      "2023",
       "2021",
-      "2023"
+      "2019",
+      "2014 SP",
+      "2011 SP"
     ],
     "question": "將改革開放時期（1978–1992）的重要中共會議，與其確立的核心路線或發展目標配對：",
     "pairs": [
@@ -9192,7 +14256,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "1978年十一屆三中全會否定「兩個凡是」與「洋躍進」，宣布不再「以階級鬥爭為綱」並啟動改開；1982年十二大提出「建設有中國特色的社會主義」及2000年前工農業產值「翻兩番」；1987年十三大制定溫飽→小康→中等發達「三步走」戰略；1992年十四大確立「社會主義市場經濟體制」。",
-    "keyPoint": "改開四大會議：1978三中全會→1982十二大→1987十三大→1992十四大。"
+    "keyPoint": "改開四大會議：1978三中全會→1982十二大→1987十三大→1992十四大。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "制度與政策演變",
+    "isHotType": true
   },
   {
     "id": "prc-39",
@@ -9202,12 +14270,12 @@ window.BUILTIN_QUESTIONS = [
     "category": "史實例子",
     "isHot": true,
     "dseYears": [
-      "2012 PP",
-      "2015",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2015",
+      "2012 PP"
     ],
     "question": "將改革開放對外開放的四個「點、線、面、全方位」階段，與其代表地區及年份配對：",
     "pairs": [
@@ -9229,7 +14297,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "對外開放採循序漸進策略：1980年先設深、珠、汕、廈4個經濟特區作「點」；1984年開放14個沿海港口城市成「線」；1985年劃定三大經濟開放區成「面」；1988年設海南省大特區、1990年開發開放上海浦東，1993年起推向沿邊、沿江與內陸全方位開放。",
-    "keyPoint": "對外開放地理格局：1980四特區（點）→1984十四市（線）→1985三區（面）→1988海南與1990浦東。"
+    "keyPoint": "對外開放地理格局：1980四特區（點）→1984十四市（線）→1985三區（面）→1988海南與1990浦東。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-40",
@@ -9239,11 +14311,11 @@ window.BUILTIN_QUESTIONS = [
     "category": "關鍵數據",
     "isHot": true,
     "dseYears": [
-      "2015",
-      "2019",
-      "2021",
+      "2025",
       "2023",
-      "2025"
+      "2021",
+      "2019",
+      "2015"
     ],
     "question": "將改革開放時期的政策措施與其具體成效或代表事例配對：",
     "pairs": [
@@ -9265,7 +14337,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "對內改革涵蓋農村、城市國企、市場調控及科教領域：農村家庭聯產承包責任制促成1984年廢除人民公社；國企改革走向股份制與上市（例：上海飛樂音響）；1993年「宏觀調控十六條」穩定物價實現「軟著陸」；同時恢復高考與推行「科教興國」，為現代化培育大批專才。",
-    "keyPoint": "對內改革四大範疇：農村（包產到戶）、國企（股份上市）、市場（宏觀調控）、科教（恢復高考）。"
+    "keyPoint": "對內改革四大範疇：農村（包產到戶）、國企（股份上市）、市場（宏觀調控）、科教（恢復高考）。",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "立場駁論／評價",
+    "isHotType": true
   },
   {
     "id": "prc-q01",
@@ -9289,7 +14365,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "一五計劃重工業增長220%（超原定94%），輕工業增83%，農業僅增25%。",
-    "keyPoint": "一五重工增220%"
+    "keyPoint": "一五重工增220%",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-q02",
@@ -9314,7 +14394,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "彭德懷在廬山會議批評「四風」，反被打成反黨集團，令糾左變反右傾。",
-    "keyPoint": "廬山會議彭德懷萬言書"
+    "keyPoint": "廬山會議彭德懷萬言書",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-q03",
@@ -9322,7 +14406,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2026",
@@ -9339,7 +14423,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1966年5月16日中共通過〈五一六通知〉，成立中央文革小組，文革正式展開。",
-    "keyPoint": "1966〈五一六通知〉"
+    "keyPoint": "1966〈五一六通知〉",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
   },
   {
     "id": "prc-q04",
@@ -9347,7 +14435,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "mc",
     "category": "關鍵數據",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2020",
@@ -9363,7 +14451,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "文革造成經濟損失約5,000億元，相當於建國30年基建投資的80%。",
-    "keyPoint": "文革經濟損失5,000億"
+    "keyPoint": "文革經濟損失5,000億",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-q05",
@@ -9387,7 +14479,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "1978年5月《光明日報》掀起真理標準大討論，求是派壓倒凡是派奠定改開基礎。",
-    "keyPoint": "1978真理標準大討論"
+    "keyPoint": "1978真理標準大討論",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-q06",
@@ -9411,7 +14507,11 @@ window.BUILTIN_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "1980年首批特區為深圳、珠海、汕頭、廈門；海南遲至1988年才設省為特區。",
-    "keyPoint": "1980四特區深珠汕廈"
+    "keyPoint": "1980四特區深珠汕廈",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-q07",
@@ -9447,7 +14547,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "記清一五成就與大躍進浮誇及劉鄧調整史例，長答論據更精準。",
-    "keyPoint": "社會主義建設核心史例"
+    "keyPoint": "社會主義建設核心史例",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-q08",
@@ -9455,7 +14559,7 @@ window.BUILTIN_QUESTIONS = [
     "topic": "文化大革命",
     "type": "match",
     "category": "史實例子",
-    "isHot": true,
+    "isHot": false,
     "isQuick": true,
     "dseYears": [
       "2020",
@@ -9482,7 +14586,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "文革文教影響常與政治影響比較，須熟記曲阜、樣板戲、張鐵生與院士史例。",
-    "keyPoint": "文革文教影響四大史例"
+    "keyPoint": "文革文教影響四大史例",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
   },
   {
     "id": "prc-q09",
@@ -9518,7 +14626,11 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "對內改革分農村、城市、市場與科教四層，配以具體人物企業例最易奪高分。",
-    "keyPoint": "對內改革四大代表史例"
+    "keyPoint": "對內改革四大代表史例",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   },
   {
     "id": "prc-q10",
@@ -9554,6 +14666,640 @@ window.BUILTIN_QUESTIONS = [
       }
     ],
     "explanation": "對外開放按點→線→面→上海浦東與沿邊沿江內陸推進，形成全方位格局。",
-    "keyPoint": "對外開放點線面格局"
+    "keyPoint": "對外開放點線面格局",
+    "priority": 1,
+    "isHotTopic": true,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "fr-01",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "mc",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2022",
+      "2021",
+      "2016",
+      "2013"
+    ],
+    "question": "1950年2月，中蘇簽訂《中蘇友好同盟互助條約》，下列哪項屬條約的重要援助內容？",
+    "options": [
+      "蘇聯無償贈予中國5億美元並開放遠東港口",
+      "蘇聯提供3億美元低息貸款（年息1%）並締結軍事同盟",
+      "蘇聯立即歸還旅順港權利並協助中國恢復聯合國席位",
+      "蘇聯承諾在中美衝突時派兵駐守台灣海峽"
+    ],
+    "answer": 1,
+    "explanation": "1950年2月中蘇簽約，蘇聯給予3億美元年息1%低息貸款、提供國防工業技術援助、派專家顧問，並結為軍事同盟互助。",
+    "keyPoint": "一邊倒政策下《中蘇友好同盟互助條約》的經濟與軍事援助",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-02",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "mc",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2021",
+      "2013"
+    ],
+    "question": "「一五計劃」期間，蘇聯協助中國以計劃經濟模式發展，其具體援助規模與建設例子為何？",
+    "options": [
+      "派約5000名專家援建156個中心項目，如武漢長江大橋、長春第一汽車製造廠",
+      "派約1390名專家援建343個重工業項目，如鞍山鋼鐵廠、大慶油田",
+      "派約3000名專家援建257個科技項目，如坦贊鐵路、青藏鐵路",
+      "派約8000名專家援建9個國防核能項目，如長江三峽水電站"
+    ],
+    "answer": 0,
+    "explanation": "一五計劃期間蘇聯派遣約5000名專家來華，支援建設156個中心項目，代表工程包括武漢長江大橋與長春第一汽車製造廠。",
+    "keyPoint": "一五計劃中蘇聯「5000名專家、156個中心項目」的具體史例",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-03",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "mc",
+    "category": "中美關係",
+    "isHot": false,
+    "dseYears": [
+      "2022"
+    ],
+    "question": "1950年6月韓戰爆發後，美國總統杜魯門對台灣海峽的政策出現了甚麼重大轉變？",
+    "options": [
+      "宣佈承認中華人民共和國並撤走駐台美軍",
+      "發表「不介入台灣海峽爭端」聲明並維持中立不干預",
+      "改採「台灣海峽中立化」政策，命第七艦隊進入台海阻止解放軍攻台",
+      "即時與台灣簽訂《八一七公報》，限制美製武器流入台灣"
+    ],
+    "answer": 2,
+    "explanation": "1950年1月杜魯門原稱不介入台海爭端，但6月25日韓戰爆發後擔心社會主義擴張，改採「台灣海峽中立化」並派第七艦隊阻解放軍攻台。",
+    "keyPoint": "韓戰觸發美國對台政策轉向及中美關係急劇惡化",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-04",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "mc",
+    "category": "亞拉非關係",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2022"
+    ],
+    "question": "1955年4月，29個亞非國家於印尼召開萬隆會議，周恩來在會上提出哪項方針以贏得各國信任？",
+    "options": [
+      "「兩個拳頭打人」",
+      "「一條線、一大片」",
+      "「三個世界」理論",
+      "「求同存異」並重申「和平共處五項原則」"
+    ],
+    "answer": 3,
+    "explanation": "萬隆會議討論反殖民主義，周恩來呼籲撇開社會制度與意識形態差異，提出「求同存異」方針並重申和平共處五項原則。",
+    "keyPoint": "萬隆會議「求同存異」與拓展亞非外交空間",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-05",
+    "era": "近代史：新中國對外關係",
+    "topic": "外交孤立時期",
+    "type": "mc",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2021",
+      "2016",
+      "2013"
+    ],
+    "question": "1956年2月蘇共二十大成為中蘇交惡起點，赫魯曉夫在會上哪些舉動引起毛澤東強烈不滿？",
+    "options": [
+      "提出對美「三和路線」及全面否定史太林、實行「去史太林化」",
+      "批評中共大躍進冒進並公開軍援印度打擊中國",
+      "建議中國讓台灣暫時獨立並拒絕歸還中東鐵路",
+      "主張「社會主義國家有限主權」並派兵進駐阿富汗"
+    ],
+    "answer": 0,
+    "explanation": "蘇共二十大上赫魯曉夫提「和平共處、和平競賽、和平過渡」三和路線（毛斥為修正主義），又全盤否定史太林，與毛「3分錯誤、7分成績」評價相悖。",
+    "keyPoint": "1956年蘇共二十大引發中蘇意識形態與路線分歧",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-06",
+    "era": "近代史：新中國對外關係",
+    "topic": "外交孤立時期",
+    "type": "mc",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2021",
+      "2013"
+    ],
+    "question": "1960年7月哪項事件標誌中蘇衝突正式公開化，被中國批評為「背信棄義、逼債」？",
+    "options": [
+      "蘇聯在中印邊界衝突發表呼籲和平共處的中立聲明",
+      "蘇聯突然召回1390名在華專家、撕毀343項合同及終止257項科技合作",
+      "中共連續發表9篇公開文章評擊蘇共為現代修正主義分子",
+      "蘇聯在1962年中印戰爭中向印度提供軍事與經濟支持"
+    ],
+    "answer": 1,
+    "explanation": "1960年7月蘇聯單方面撤走1390名在華專家、撕毀343項合同、終止257項科技合作並停止經軍援助，中蘇衝突正式公開化。",
+    "keyPoint": "1960年蘇聯撤走專家與毀約是中蘇關係急轉直下的關鍵數據",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-07",
+    "era": "近代史：新中國對外關係",
+    "topic": "外交孤立時期",
+    "type": "mc",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2021",
+      "2016"
+    ],
+    "question": "1964年勃列日涅夫上台後中蘇邊境緊張加劇，1969年3月哪次武裝衝突使兩國關係陷入破裂邊緣？",
+    "options": [
+      "金門砲戰引發的台海危機",
+      "紅衛兵圍攻蘇聯駐華大使館事件",
+      "中國東北邊境珍寶島、八岔島爆發2次大規模流血衝突",
+      "蘇聯出兵阿富汗與中印邊境戰爭"
+    ],
+    "answer": 2,
+    "explanation": "1964年10月至1969年3月中蘇邊界糾紛達5000次，1969年3月上旬珍寶島、八岔島更爆發2次流血衝突，年底兩國陷入核戰邊緣。",
+    "keyPoint": "1969年珍寶島事件令蘇聯取代美國成為中國首要威脅",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-08",
+    "era": "近代史：新中國對外關係",
+    "topic": "文革後期",
+    "type": "mc",
+    "category": "中美關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2022",
+      "2018",
+      "2016"
+    ],
+    "question": "下列哪項正確排列了1971至1972年間中美關係正常化進程的先後次序？",
+    "options": [
+      "恢復聯合國席位 → 乒乓外交 → 基辛格秘密訪華 → 發表《上海公報》",
+      "基辛格秘密訪華 → 乒乓外交 → 發表《上海公報》 → 恢復聯合國席位",
+      "乒乓外交 → 恢復聯合國席位 → 基辛格秘密訪華 → 取消對華禁運",
+      "乒乓外交 → 基辛格秘密訪華 → 聯大2758號決議 → 尼克遜訪華簽《上海公報》"
+    ],
+    "answer": 3,
+    "explanation": "正確時序為：1971年4月乒乓外交→7月基辛格秘密訪華→10月聯大通過第2758號決議→1972年2月取消禁運及尼克遜訪華簽《上海公報》。",
+    "keyPoint": "1971–1972年中美破冰與重返聯合國的關鍵時間軸",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "fr-09",
+    "era": "近代史：新中國對外關係",
+    "topic": "文革後期",
+    "type": "mc",
+    "category": "亞拉非關係",
+    "isHot": false,
+    "dseYears": [
+      "2024"
+    ],
+    "question": "1974年2月毛澤東首次發表「三個世界」理論，當中「第二世界」與「第三世界」分別指哪些國家？",
+    "options": [
+      "日本、加拿大、澳洲等已開發國家；中國及亞拉非開發中與未開發國家",
+      "美國與蘇聯兩個超級大國；東歐及西歐的社會主義與資本主義國家",
+      "歐洲發達國家；美國、日本、中國與巴基斯坦組成的准聯盟",
+      "不結盟運動亞非國家；拉丁美洲及非洲前殖民地國家"
+    ],
+    "answer": 0,
+    "explanation": "三個世界理論將美蘇劃為第一世界，日、加、澳等已開發國家劃為第二世界，中國及亞拉非國家劃為第三世界，主張團結反霸抗蘇。",
+    "keyPoint": "毛澤東「三個世界」理論的劃分與外交戰略意義",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "因果與背景分析",
+    "isHotType": false
+  },
+  {
+    "id": "fr-10",
+    "era": "近代史：新中國對外關係",
+    "topic": "對外開放時期",
+    "type": "mc",
+    "category": "中蘇／中俄關係",
+    "isHot": false,
+    "dseYears": [
+      "2016"
+    ],
+    "question": "1985年起蘇共總書記戈爾巴喬夫對華釋出善意，願消除「三大障礙」促成中蘇復常，下列何者不屬「三大障礙」？",
+    "options": [
+      "蘇聯從中蘇、中蒙邊境撤軍",
+      "蘇聯取消對華長達20多年的經濟禁運",
+      "蘇聯從阿富汗撤軍",
+      "蘇聯停止支援越南入侵柬埔寨"
+    ],
+    "answer": 1,
+    "explanation": "「三大障礙」指蘇聯從中蘇中蒙邊境撤軍、從阿富汗撤軍、停止支援越南入侵柬埔寨；取消對華20多年禁運屬1972年美國尼克遜之舉。",
+    "keyPoint": "戈爾巴喬夫消除「三大障礙」與1989年中蘇關係正常化",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-11",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "tf",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2024",
+      "2021"
+    ],
+    "question": "判斷正誤：1949年中共建政後，蘇聯遲至1950年簽訂同盟條約時才正式與中國建交，此前雙方在國共內戰亦無軍事合作。",
+    "answer": false,
+    "explanation": "錯誤。國共內戰時蘇聯已簽《哈爾濱協定》軍援中共；1949年10月2日中共建政翌日，蘇聯即宣佈與中國建交，此後一年建交的17國多為歐亞社會主義國家。",
+    "keyPoint": "蘇聯長期支持中共並在建政翌日率先建交",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-12",
+    "era": "近代史：新中國對外關係",
+    "topic": "外交孤立時期",
+    "type": "tf",
+    "category": "中美關係",
+    "isHot": false,
+    "dseYears": [
+      "2022"
+    ],
+    "question": "判斷正誤：1960年代中美雖曾進行136次談判但無功而返，加上1961年越戰爆發後兩國分別支援北越與南越，中美關係日趨惡化。",
+    "answer": true,
+    "explanation": "正確。1961年越戰爆發後美國軍援南越、中國物資援北越，加上1966年文革號召「反美帝」，136次談判均未能打破僵局。",
+    "keyPoint": "1960年代越戰與「反美帝」令中美關係持續惡化",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-13",
+    "era": "近代史：新中國對外關係",
+    "topic": "對外開放時期",
+    "type": "tf",
+    "category": "中日關係",
+    "isHot": false,
+    "dseYears": [
+      "2018"
+    ],
+    "question": "判斷正誤：1972年日本首相田中角榮訪華促成中日建交後，周恩來於1978年10月出訪日本，成為戰後第一位訪日的中國領導人。",
+    "answer": false,
+    "explanation": "錯誤。1978年8月中日簽署《中日和平友好條約》，同年10月是鄧小平出訪日本，成為戰後第一位訪日的中國領導人。",
+    "keyPoint": "1978年鄧小平訪日鞏固中日邦交",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-14",
+    "era": "近代史：新中國對外關係",
+    "topic": "外交孤立時期",
+    "type": "match",
+    "category": "中蘇關係",
+    "isHot": false,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2021"
+    ],
+    "question": "將下列中蘇交惡時期的重要年份與對應事件配對：",
+    "pairs": [
+      {
+        "left": "1956年2月",
+        "right": "蘇共二十大提「三和路線」"
+      },
+      {
+        "left": "1958年8月",
+        "right": "解放軍砲擊金門未先通報蘇聯"
+      },
+      {
+        "left": "1963–1964年",
+        "right": "中共發表「九評蘇共」公開論戰"
+      },
+      {
+        "left": "1969年3月",
+        "right": "東北邊境爆發珍寶島流血衝突"
+      }
+    ],
+    "explanation": "中蘇由1956年路線分歧、1958年台海危機摩擦，演變至1963–64年公開論戰及1969年珍寶島武裝衝突。",
+    "keyPoint": "中蘇關係從分歧、論戰到邊境衝突的惡化歷程",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "fr-15",
+    "era": "近代史：新中國對外關係",
+    "topic": "對外開放時期",
+    "type": "match",
+    "category": "中美關係",
+    "isHot": false,
+    "dseYears": [
+      "2016"
+    ],
+    "question": "將下列中美重要外交文件／事件與其核心內容配對：",
+    "pairs": [
+      {
+        "left": "1972《上海公報》",
+        "right": "中美關係恢復正常、認台灣屬中國"
+      },
+      {
+        "left": "1978《中美建交公報》",
+        "right": "宣佈1979年1月1日正式建交"
+      },
+      {
+        "left": "1982《八一七公報》",
+        "right": "美國承諾逐步減少對台售武"
+      },
+      {
+        "left": "1997年江澤民訪美",
+        "right": "宣佈建立「建設性戰略夥伴關係」"
+      }
+    ],
+    "explanation": "中美三個聯合公報（1972、1978、1982）奠定建交與台灣問題基礎，1997年雙方更進一步建立建設性戰略夥伴關係。",
+    "keyPoint": "中美三個聯合公報與1990年代戰略夥伴關係",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": true
+  },
+  {
+    "id": "fr-16",
+    "era": "近代史：新中國對外關係",
+    "topic": "對外開放時期",
+    "type": "match",
+    "category": "中日關係",
+    "isHot": false,
+    "dseYears": [
+      "2018"
+    ],
+    "question": "將下列中日及中俄外交里程碑與對應領導人／成果配對：",
+    "pairs": [
+      {
+        "left": "1972《中日聯合聲明》",
+        "right": "田中角榮訪華促成中日邦交正常化"
+      },
+      {
+        "left": "1978《中日和平友好條約》",
+        "right": "重申和平共處、不謀求霸權"
+      },
+      {
+        "left": "1998年中日《聯合聲明》",
+        "right": "江澤民訪日建友好合作夥伴關係"
+      },
+      {
+        "left": "1996年中俄戰略協作夥伴",
+        "right": "葉利欽訪華並組建上海合作組織"
+      }
+    ],
+    "explanation": "1972、1978與1998年標誌中日由復交邁向夥伴關係；1996年中俄建立戰略協作夥伴關係並成立上海合作組織。",
+    "keyPoint": "改革開放後中日與中俄夥伴關係的演進",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "fr-q01",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "mc",
+    "category": "亞拉非關係",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2024",
+      "2022"
+    ],
+    "question": "1953年誰首提和平共處五項原則？",
+    "options": [
+      "周恩來",
+      "毛澤東",
+      "鄧小平",
+      "江澤民"
+    ],
+    "answer": 0,
+    "explanation": "1953年國務院總理兼外交部長周恩來會見印度代表團時首次正式提出。",
+    "keyPoint": "周恩來1953年首提和平共處五項原則",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-q02",
+    "era": "近代史：新中國對外關係",
+    "topic": "文革後期",
+    "type": "mc",
+    "category": "中美關係",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2022",
+      "2018"
+    ],
+    "question": "聯大哪項決議恢復中國合法席位？",
+    "options": [
+      "第2578號決議",
+      "第2758號決議",
+      "第2875號決議",
+      "第2785號決議"
+    ],
+    "answer": 1,
+    "explanation": "1971年10月聯合國大會通過第2758號決議，中華人民共和國恢復合法席位。",
+    "keyPoint": "1971年聯大第2758號決議",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-q03",
+    "era": "近代史：新中國對外關係",
+    "topic": "文革後期",
+    "type": "mc",
+    "category": "中美關係",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2022"
+    ],
+    "question": "1971年開啟中美破冰的外交事件是？",
+    "options": [
+      "萬隆會議",
+      "九評蘇共",
+      "乒乓外交",
+      "珍寶島事件"
+    ],
+    "answer": 2,
+    "explanation": "1971年4月美國乒乓球隊應邀訪華作賽，以運動打破中美多年冰封。",
+    "keyPoint": "1971年「乒乓外交」",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-q04",
+    "era": "近代史：新中國對外關係",
+    "topic": "對外開放時期",
+    "type": "mc",
+    "category": "中蘇／中俄關係",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2016"
+    ],
+    "question": "1991年底哪國解體並由俄羅斯繼承？",
+    "options": [
+      "南斯拉夫",
+      "捷克斯洛伐克",
+      "東德",
+      "蘇聯"
+    ],
+    "answer": 3,
+    "explanation": "1991年底蘇聯解體，俄羅斯繼承其原有國際地位，翌年葉利欽訪華。",
+    "keyPoint": "1991年底蘇聯解體",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "史實數據與條約",
+    "isHotType": false
+  },
+  {
+    "id": "fr-q05",
+    "era": "近代史：新中國對外關係",
+    "topic": "一邊倒時期",
+    "type": "match",
+    "category": "外交概念",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2022"
+    ],
+    "question": "配對各時期核心外交策略：",
+    "pairs": [
+      {
+        "left": "一邊倒時期",
+        "right": "聯蘇抗美"
+      },
+      {
+        "left": "外交孤立時期",
+        "right": "兩個拳頭打人"
+      },
+      {
+        "left": "文革後期",
+        "right": "一條線一大片"
+      },
+      {
+        "left": "對外開放時期",
+        "right": "多元夥伴外交"
+      }
+    ],
+    "explanation": "新中國外交由建國初「一邊倒」、文革初「反帝反修」，轉向1970年代「一條線、一大片」及改革開放後多元夥伴外交。",
+    "keyPoint": "新中國四個時期的外交主軸",
+    "priority": 3,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
+  },
+  {
+    "id": "fr-q06",
+    "era": "近代史：新中國對外關係",
+    "topic": "外交孤立時期",
+    "type": "match",
+    "category": "中蘇關係",
+    "isHot": false,
+    "isQuick": true,
+    "dseYears": [
+      "2026",
+      "2024",
+      "2021",
+      "2013"
+    ],
+    "question": "配對蘇聯領導人與關鍵事件：",
+    "pairs": [
+      {
+        "left": "史太林",
+        "right": "簽中蘇友好同盟條約"
+      },
+      {
+        "left": "赫魯曉夫",
+        "right": "召回專家與去史太林化"
+      },
+      {
+        "left": "勃列日涅夫",
+        "right": "珍寶島事件與邊境陳兵"
+      },
+      {
+        "left": "戈爾巴喬夫",
+        "right": "消除三大障礙訪華復常"
+      }
+    ],
+    "explanation": "四位蘇聯領導人分別對應中蘇結盟（史太林）、交惡毀約（赫魯曉夫）、武裝衝突（勃列日涅夫）與復常（戈爾巴喬夫）。",
+    "keyPoint": "歷任蘇聯領導人與中蘇關係演變",
+    "priority": 2,
+    "isHotTopic": false,
+    "examType": "跨課綜合／時序地圖",
+    "isHotType": true
   }
 ];
