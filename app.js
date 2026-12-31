@@ -7,7 +7,8 @@
     REMOVED_IDS: 'dse_chist_removed_ids_v1',
     PROGRESS: 'dse_chist_progress_v1',
     DRILL_STATE: 'dse_chist_drill_state_v7',
-    SAVED_EXAMPLES: 'dse_chist_saved_examples_v8'
+    SAVED_EXAMPLES: 'dse_chist_saved_examples_v8',
+    NOTES_STATE: 'dse_chist_notes_state_v11'
   };
 
   // ---------- State ----------
@@ -15,9 +16,11 @@
   let flashcards = [];
   let examDrills = [];
   let examples = [];
+  let notesBooks = [];
   let progress = loadProgress();
   let drillUserState = loadDrillUserState();
   let savedExampleIds = loadSavedExamples();
+  let notesState = loadNotesState();
 
   let currentTopicFilter = 'all';
   let fcKindFilter = 'all';
@@ -44,12 +47,19 @@
   let mockTimerPaused = false;
   let mockTimerInterval = null;
 
+  // Offline Notes Reader state (v11)
+  let activeNoteBook = null;
+  let activeNotePageIdx = 0;
+  let noteZoomPct = 100;
+  let noteScrollMode = false;
+
   // ---------- Init ----------
   function init() {
     loadQuestions();
     loadFlashcards();
     loadExamDrills();
     loadExamples();
+    loadNotesBooks();
     registerSW();
     bindEvents();
     renderAll();
@@ -109,6 +119,25 @@
 
   function loadExamples() {
     examples = Array.isArray(window.BUILTIN_EXAMPLES) ? window.BUILTIN_EXAMPLES.slice() : [];
+  }
+
+  function loadNotesState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.NOTES_STATE);
+      return raw ? JSON.parse(raw) : { lastPages: {}, bookmarks: {} };
+    } catch {
+      return { lastPages: {}, bookmarks: {} };
+    }
+  }
+
+  function saveNotesState() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.NOTES_STATE, JSON.stringify(notesState));
+    } catch {}
+  }
+
+  function loadNotesBooks() {
+    notesBooks = Array.isArray(window.BUILTIN_NOTES) ? window.BUILTIN_NOTES.slice() : [];
   }
 
   function loadDrillUserState() {
@@ -321,6 +350,7 @@
     renderMistakes();
     renderManage();
     renderExamplesTab();
+    renderNotesShelf();
   }
 
   function renderHeader() {
@@ -411,6 +441,11 @@
     const homeExSub = document.getElementById('homeExSub');
     if (homeExSub) {
       homeExSub.textContent = `只收錄數據・條約・人物・制度 · 共 ${examples.length} 條（已收藏 ${exSavedCount}）`;
+    }
+    const homeNotesSub = document.getElementById('homeNotesSub');
+    if (homeNotesSub) {
+      const totalPages = notesBooks.reduce((s, b) => s + (b.pages?.length || 0), 0);
+      homeNotesSub.textContent = `無需連網・支援縮放跳頁 · 已收錄 ${notesBooks.length} 冊（共 ${totalPages} 頁）`;
     }
 
     const drillBadge = document.getElementById('navDrillBadge');
@@ -2102,6 +2137,143 @@
     });
   }
 
+  // ---------- NEW v11: Offline In-App Reading Room ----------
+  function openNotesTab() {
+    const activeNav = document.querySelector('.nav-item.active');
+    if (activeNav?.dataset?.target) {
+      lastActiveTab = activeNav.dataset.target;
+    }
+    document.querySelectorAll('.nav-item').forEach((b) => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === 'notes'));
+    document.getElementById('btnHeaderExamples')?.classList.remove('active');
+    const backBtn = document.getElementById('btnNotesBack');
+    if (backBtn) {
+      backBtn.textContent = `← 返回${TAB_LABELS[lastActiveTab] || '主頁'}`;
+    }
+    renderNotesShelf();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function renderNotesShelf() {
+    const shelf = document.getElementById('notesShelf');
+    if (!shelf) return;
+    document.getElementById('notesHeroStat').textContent = `已收錄 ${notesBooks.length} 冊`;
+    document.getElementById('notesCountInfo').textContent = `共 ${notesBooks.length} 冊可離線查閱`;
+
+    if (notesBooks.length === 0) {
+      shelf.innerHTML = `<div class="empty-state"><div class="empty-emoji">📖</div><p>暫未收錄離線精讀冊數。</p></div>`;
+      return;
+    }
+
+    shelf.innerHTML = '';
+    notesBooks.forEach((book) => {
+      const total = (book.pages || []).length;
+      const lastPage = (notesState.lastPages?.[book.id] || 0) + 1;
+      const bmCount = (notesState.bookmarks?.[book.id] || []).length;
+      const card = document.createElement('div');
+      card.className = 'note-book-card';
+      card.innerHTML = `
+        <img class="note-book-cover" src="${escapeHtml(book.cover)}" alt="${escapeHtml(book.title)}" loading="lazy" />
+        <div class="note-book-info">
+          <div class="ex-card-tags">
+            ${priorityBadgeHtml(book.priority || 2)}
+            <span class="tag tag-era">${escapeHtml(book.section)}</span>
+          </div>
+          <h3 class="note-book-title">${escapeHtml(book.title)}</h3>
+          <p class="note-book-sub">${escapeHtml(book.subtitle)}</p>
+          <div class="muted-text" style="font-size:11.5px;margin-bottom:8px;">共 ${total} 頁 · 上次讀至第 ${Math.min(lastPage, total)} 頁${bmCount > 0 ? ` · ⭐ ${bmCount} 書籤` : ''}</div>
+          <button class="btn btn-primary btn-sm btn-open-note-book">📖 離線打開閱讀</button>
+        </div>
+      `;
+      card.querySelector('.btn-open-note-book').addEventListener('click', () => openNoteReader(book.id));
+      shelf.appendChild(card);
+    });
+  }
+
+  function openNoteReader(bookId) {
+    const book = notesBooks.find((b) => b.id === bookId);
+    if (!book || !Array.isArray(book.pages) || book.pages.length === 0) return;
+    activeNoteBook = book;
+    activeNotePageIdx = Math.max(0, Math.min(notesState.lastPages?.[book.id] || 0, book.pages.length - 1));
+    noteZoomPct = 100;
+    noteScrollMode = false;
+
+    document.getElementById('noteReaderTitle').textContent = book.title;
+    const toc = document.getElementById('noteTocSelect');
+    toc.innerHTML = book.pages.map((p, idx) =>
+      `<option value="${idx}">P${p.page} · ${escapeHtml(p.title)}</option>`
+    ).join('');
+
+    // Warm offline cache for all pages in background if Cache API available
+    if ('caches' in window) {
+      caches.open('dse-chist-daily10-v11').then((cache) => {
+        book.pages.forEach((p) => {
+          cache.match(p.img).then((hit) => { if (!hit) cache.add(p.img).catch(() => {}); });
+        });
+      }).catch(() => {});
+    }
+
+    document.getElementById('noteReaderOverlay').classList.remove('hidden');
+    renderNoteReaderView();
+  }
+
+  function renderNoteReaderView() {
+    if (!activeNoteBook) return;
+    const pages = activeNoteBook.pages;
+    const cur = pages[activeNotePageIdx];
+    const total = pages.length;
+
+    notesState.lastPages = notesState.lastPages || {};
+    notesState.lastPages[activeNoteBook.id] = activeNotePageIdx;
+    saveNotesState();
+
+    document.getElementById('noteReaderPageNum').textContent = `${activeNotePageIdx + 1} / ${total}`;
+    document.getElementById('noteTocSelect').value = String(activeNotePageIdx);
+    document.getElementById('noteZoomVal').textContent = `${noteZoomPct}%`;
+    document.getElementById('btnNoteModeToggle').textContent = noteScrollMode ? '單頁翻閱' : '連續捲動';
+
+    const bms = notesState.bookmarks?.[activeNoteBook.id] || [];
+    const isBm = bms.includes(activeNotePageIdx);
+    const bmBtn = document.getElementById('btnNoteBookmark');
+    bmBtn.textContent = isBm ? '★' : '☆';
+    bmBtn.classList.toggle('saved', isBm);
+
+    const singleStage = document.getElementById('noteSingleStage');
+    const scrollStage = document.getElementById('noteScrollStage');
+    const footer = document.getElementById('noteReaderFooter');
+
+    if (noteScrollMode) {
+      singleStage.classList.add('hidden');
+      scrollStage.classList.remove('hidden');
+      footer.classList.add('hidden');
+      if (scrollStage.dataset.bookId !== activeNoteBook.id) {
+        scrollStage.dataset.bookId = activeNoteBook.id;
+        scrollStage.innerHTML = pages.map((p, idx) => `
+          <div class="note-scroll-item" id="note-scroll-p-${idx}">
+            <div class="note-scroll-cap">第 ${p.page} / ${total} 頁 · ${escapeHtml(p.title)}</div>
+            <img class="note-page-img" src="${escapeHtml(p.img)}" alt="${escapeHtml(p.title)}" loading="lazy" style="width:${noteZoomPct}%" />
+          </div>
+        `).join('');
+      } else {
+        scrollStage.querySelectorAll('.note-page-img').forEach((img) => {
+          img.style.width = `${noteZoomPct}%`;
+        });
+      }
+      document.getElementById(`note-scroll-p-${activeNotePageIdx}`)?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    } else {
+      singleStage.classList.remove('hidden');
+      scrollStage.classList.add('hidden');
+      footer.classList.remove('hidden');
+      const img = document.getElementById('noteSingleImg');
+      img.src = cur.img;
+      img.alt = cur.title;
+      img.style.width = `${noteZoomPct}%`;
+      document.getElementById('btnNotePrev').disabled = activeNotePageIdx === 0;
+      document.getElementById('btnNoteNext').disabled = activeNotePageIdx === total - 1;
+      document.getElementById('noteReaderViewport').scrollTop = 0;
+    }
+  }
+
   // ---------- Events ----------
   function bindEvents() {
     document.querySelectorAll('.nav-item').forEach((btn) => {
@@ -2112,6 +2284,57 @@
 
     document.getElementById('btnHeaderExamples')?.addEventListener('click', openExamplesTab);
     document.getElementById('btnGoExamples')?.addEventListener('click', openExamplesTab);
+    document.getElementById('btnGoNotes')?.addEventListener('click', openNotesTab);
+    document.getElementById('btnNotesBack')?.addEventListener('click', () => {
+      switchToTab(lastActiveTab || 'home');
+    });
+    document.getElementById('btnCloseNoteReader')?.addEventListener('click', () => {
+      document.getElementById('noteReaderOverlay').classList.add('hidden');
+      renderNotesShelf();
+    });
+    document.getElementById('noteTocSelect')?.addEventListener('change', (e) => {
+      activeNotePageIdx = Number(e.target.value || 0);
+      renderNoteReaderView();
+    });
+    document.getElementById('btnNotePrev')?.addEventListener('click', () => {
+      if (activeNoteBook && activeNotePageIdx > 0) {
+        activeNotePageIdx--;
+        renderNoteReaderView();
+      }
+    });
+    document.getElementById('btnNoteNext')?.addEventListener('click', () => {
+      if (activeNoteBook && activeNotePageIdx < activeNoteBook.pages.length - 1) {
+        activeNotePageIdx++;
+        renderNoteReaderView();
+      }
+    });
+    document.getElementById('btnNoteZoomIn')?.addEventListener('click', () => {
+      noteZoomPct = Math.min(200, noteZoomPct + 25);
+      renderNoteReaderView();
+    });
+    document.getElementById('btnNoteZoomOut')?.addEventListener('click', () => {
+      noteZoomPct = Math.max(75, noteZoomPct - 25);
+      renderNoteReaderView();
+    });
+    document.getElementById('btnNoteModeToggle')?.addEventListener('click', () => {
+      noteScrollMode = !noteScrollMode;
+      renderNoteReaderView();
+    });
+    document.getElementById('btnNoteBookmark')?.addEventListener('click', () => {
+      if (!activeNoteBook) return;
+      notesState.bookmarks = notesState.bookmarks || {};
+      const list = notesState.bookmarks[activeNoteBook.id] || [];
+      if (list.includes(activeNotePageIdx)) {
+        notesState.bookmarks[activeNoteBook.id] = list.filter((x) => x !== activeNotePageIdx);
+        showToast('已移除本頁書籤');
+      } else {
+        list.push(activeNotePageIdx);
+        notesState.bookmarks[activeNoteBook.id] = list;
+        showToast(`★ 已收藏第 ${activeNotePageIdx + 1} 頁`);
+      }
+      saveNotesState();
+      renderNoteReaderView();
+    });
     document.getElementById('btnExBackHome')?.addEventListener('click', () => {
       switchToTab(lastActiveTab || 'home');
     });

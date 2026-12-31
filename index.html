@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css?v=10" />
+  <link rel="stylesheet" href="./styles.css?v=11" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -89,6 +89,18 @@
             </div>
           </div>
           <span class="ex-banner-arrow">速查 →</span>
+        </button>
+
+        <!-- NEW v11: Offline In-App Reading Room Banner -->
+        <button class="notes-home-banner" id="btnGoNotes">
+          <div class="fc-banner-left">
+            <span class="ex-banner-icon">📖</span>
+            <div>
+              <div class="notes-banner-title">離線閱讀室（App 內直接查閱）</div>
+              <div class="notes-banner-sub" id="homeNotesSub">無需連網・支援縮放跳頁 · 已收錄 1 冊</div>
+            </div>
+          </div>
+          <span class="notes-banner-arrow">閱讀 →</span>
         </button>
 
         <!-- 7-Day Check-in Strip -->
@@ -520,6 +532,25 @@
 
         <div id="exList" class="ex-list"></div>
       </section>
+
+      <!-- TAB 8 (NEW v11): OFFLINE IN-APP READING ROOM -->
+      <section class="tab-panel" id="tab-notes" data-tab="notes">
+        <div class="notes-hero-card">
+          <div class="drill-hero-top">
+            <span class="drill-hero-badge">📖 離線閱讀室</span>
+            <span class="drill-hero-stat" id="notesHeroStat">已收錄 1 冊</span>
+          </div>
+          <h2 class="drill-hero-title">App 內直接查閱・完全離線</h2>
+          <p class="drill-hero-desc">所有頁面已內嵌於程式內，無需連網或跳轉外部雲端。支援章節目錄跳頁、放大細看圖表、連續捲動及自動記錄上次閱讀頁數。</p>
+        </div>
+
+        <div class="drill-list-bar">
+          <span class="muted-text" id="notesCountInfo">共 1 冊可離線查閱</span>
+          <button class="btn btn-outline btn-sm" id="btnNotesBack">← 返回上一頁</button>
+        </div>
+
+        <div id="notesShelf" class="notes-shelf"></div>
+      </section>
     </main>
 
     <!-- Bottom Tab Navigation (6 compact tabs) -->
@@ -781,15 +812,57 @@
       </div>
     </div>
 
+    <!-- NEW v11: Full-Screen Offline Reader Modal -->
+    <div class="quiz-overlay hidden" id="noteReaderOverlay" role="dialog" aria-modal="true">
+      <div class="quiz-shell note-reader-shell">
+        <div class="quiz-header note-reader-header">
+          <button class="icon-btn" id="btnCloseNoteReader" aria-label="關閉閱讀器">✕</button>
+          <div class="quiz-progress-wrap">
+            <div class="quiz-meta-row">
+              <span class="quiz-mode-label" id="noteReaderTitle">甲部：秦漢</span>
+              <span class="quiz-counter" id="noteReaderPageNum">1 / 25</span>
+            </div>
+          </div>
+          <button class="btn btn-ghost btn-xs" id="btnNoteModeToggle">連續捲動</button>
+        </div>
+
+        <!-- Reader Controls Strip: TOC Jump + Zoom + Bookmark -->
+        <div class="note-reader-toolbar">
+          <select id="noteTocSelect" class="input note-toc-select" aria-label="章節目錄跳頁"></select>
+          <div class="note-zoom-group">
+            <button class="btn btn-outline btn-xs" id="btnNoteZoomOut" aria-label="縮小">－</button>
+            <span class="note-zoom-val" id="noteZoomVal">100%</span>
+            <button class="btn btn-outline btn-xs" id="btnNoteZoomIn" aria-label="放大">＋</button>
+            <button class="btn btn-outline btn-xs" id="btnNoteBookmark" aria-label="書籤">☆</button>
+          </div>
+        </div>
+
+        <!-- Single-Page & Continuous Scroll Canvas -->
+        <div class="note-reader-viewport" id="noteReaderViewport">
+          <div class="note-single-stage" id="noteSingleStage">
+            <img id="noteSingleImg" class="note-page-img" alt="離線閱讀頁" />
+          </div>
+          <div class="note-scroll-stage hidden" id="noteScrollStage"></div>
+        </div>
+
+        <!-- Footer Navigation (Single-Page Mode) -->
+        <div class="quiz-footer note-reader-footer" id="noteReaderFooter">
+          <button class="btn btn-outline" id="btnNotePrev">← 上一頁</button>
+          <button class="btn btn-primary" id="btnNoteNext">下一頁 →</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Toast Notification -->
     <div class="toast hidden" id="toast"></div>
   </div>
 
-  <script src="./questions.js?v=10"></script>
-  <script src="./flashcards.js?v=10"></script>
-  <script src="./exam_drill.js?v=10"></script>
-  <script src="./examples.js?v=10"></script>
-  <script src="./ai_grader_mock.js?v=10"></script>
-  <script src="./app.js?v=10"></script>
+  <script src="./questions.js?v=11"></script>
+  <script src="./flashcards.js?v=11"></script>
+  <script src="./exam_drill.js?v=11"></script>
+  <script src="./examples.js?v=11"></script>
+  <script src="./notes_data.js?v=11"></script>
+  <script src="./ai_grader_mock.js?v=11"></script>
+  <script src="./app.js?v=11"></script>
 </body>
 </html>
