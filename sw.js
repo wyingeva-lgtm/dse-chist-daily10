@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dse-chist-daily10-v12';
+const CACHE_NAME = 'dse-chist-daily10-v13';
 const ASSETS = [
   './',
   './index.html',

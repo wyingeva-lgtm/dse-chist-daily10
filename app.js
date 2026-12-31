@@ -83,7 +83,7 @@
     document.body.classList.toggle('layout-wide', isWide);
     const btn = document.getElementById('btnToggleLayout');
     if (btn) {
-      btn.textContent = isWide ? '📱 手機版' : '💻 寬屏';
+      btn.textContent = isWide ? '📱 手機版' : '💻 電腦／iPad';
       btn.classList.toggle('active', isWide);
       btn.title = isWide ? '切換回手機單欄介面' : '切換為電腦／iPad 寬屏介面';
     }
@@ -381,7 +381,7 @@
     const d = new Date();
     const weekdays = ['日', '一', '二', '三', '四', '五', '六'];
     document.getElementById('headerDate').textContent =
-      `${d.getMonth() + 1}月${d.getDate()}日（星期${weekdays[d.getDay()]}）· 試卷一（歷代發展）`;
+      `${d.getMonth() + 1}月${d.getDate()}日（週${weekdays[d.getDay()]}）· 試卷一`;
     const streak = computeStreak();
     document.getElementById('streakCount').textContent = streak;
   }
@@ -2047,6 +2047,7 @@
     document.querySelectorAll('.nav-item').forEach((b) => b.classList.toggle('active', b.dataset.target === target));
     document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === target));
     document.getElementById('btnHeaderExamples')?.classList.remove('active');
+    document.getElementById('btnHeaderNotes')?.classList.remove('active');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
@@ -2063,6 +2064,7 @@
     document.querySelectorAll('.nav-item').forEach((b) => b.classList.remove('active'));
     document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === 'examples'));
     document.getElementById('btnHeaderExamples')?.classList.add('active');
+    document.getElementById('btnHeaderNotes')?.classList.remove('active');
     const backBtn = document.getElementById('btnExBackHome');
     if (backBtn) {
       backBtn.textContent = `← 返回${TAB_LABELS[lastActiveTab] || '上一頁'}`;
@@ -2161,8 +2163,13 @@
     });
   }
 
-  // ---------- NEW v11: Offline In-App Reading Room ----------
+  // ---------- NEW v11/v13: Notes Reading Room ----------
   function openNotesTab() {
+    const notesPanel = document.getElementById('tab-notes');
+    if (notesPanel && notesPanel.classList.contains('active')) {
+      switchToTab(lastActiveTab || 'home');
+      return;
+    }
     const activeNav = document.querySelector('.nav-item.active');
     if (activeNav?.dataset?.target) {
       lastActiveTab = activeNav.dataset.target;
@@ -2170,6 +2177,7 @@
     document.querySelectorAll('.nav-item').forEach((b) => b.classList.remove('active'));
     document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === 'notes'));
     document.getElementById('btnHeaderExamples')?.classList.remove('active');
+    document.getElementById('btnHeaderNotes')?.classList.add('active');
     const backBtn = document.getElementById('btnNotesBack');
     if (backBtn) {
       backBtn.textContent = `← 返回${TAB_LABELS[lastActiveTab] || '主頁'}`;
@@ -2230,7 +2238,7 @@
 
     // Warm offline cache for all pages in background if Cache API available
     if ('caches' in window) {
-      caches.open('dse-chist-daily10-v12').then((cache) => {
+      caches.open('dse-chist-daily10-v13').then((cache) => {
         book.pages.forEach((p) => {
           cache.match(p.img).then((hit) => { if (!hit) cache.add(p.img).catch(() => {}); });
         });
@@ -2315,6 +2323,7 @@
       showToast(layoutMode === 'wide' ? '💻 已切換為電腦／iPad 寬屏介面' : '📱 已切換為手機版介面');
     });
 
+    document.getElementById('btnHeaderNotes')?.addEventListener('click', openNotesTab);
     document.getElementById('btnHeaderExamples')?.addEventListener('click', openExamplesTab);
     document.getElementById('btnGoExamples')?.addEventListener('click', openExamplesTab);
     document.getElementById('btnGoNotes')?.addEventListener('click', openNotesTab);
@@ -2342,13 +2351,76 @@
       }
     });
     document.getElementById('btnNoteZoomIn')?.addEventListener('click', () => {
-      noteZoomPct = Math.min(200, noteZoomPct + 25);
+      noteZoomPct = Math.min(350, noteZoomPct + 25);
       renderNoteReaderView();
     });
     document.getElementById('btnNoteZoomOut')?.addEventListener('click', () => {
       noteZoomPct = Math.max(75, noteZoomPct - 25);
       renderNoteReaderView();
     });
+
+    // NEW v13: 2-Finger Pinch-to-Zoom + Double-Tap Zoom in Notes Reader
+    const noteViewport = document.getElementById('noteReaderViewport');
+    if (noteViewport) {
+      let pinchStartDist = 0;
+      let pinchStartZoom = 100;
+      let lastTapTime = 0;
+
+      function touchDist(t1, t2) {
+        const dx = t1.clientX - t2.clientX;
+        const dy = t1.clientY - t2.clientY;
+        return Math.hypot(dx, dy);
+      }
+
+      function applyLiveNoteZoom(pct) {
+        noteZoomPct = Math.max(75, Math.min(350, Math.round(pct)));
+        const zEl = document.getElementById('noteZoomVal');
+        if (zEl) zEl.textContent = `${noteZoomPct}%`;
+        if (noteScrollMode) {
+          document.querySelectorAll('#noteScrollStage .note-page-img').forEach((img) => {
+            img.style.width = `${noteZoomPct}%`;
+            img.style.maxWidth = noteZoomPct > 100 ? 'none' : '';
+          });
+        } else {
+          const img = document.getElementById('noteSingleImg');
+          if (img) {
+            img.style.width = `${noteZoomPct}%`;
+            img.style.maxWidth = noteZoomPct > 100 ? 'none' : '';
+          }
+        }
+      }
+
+      noteViewport.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 2) {
+          pinchStartDist = touchDist(e.touches[0], e.touches[1]);
+          pinchStartZoom = noteZoomPct;
+        } else if (e.touches.length === 1) {
+          const now = Date.now();
+          if (now - lastTapTime < 280) {
+            e.preventDefault();
+            applyLiveNoteZoom(noteZoomPct > 120 ? 100 : 185);
+            lastTapTime = 0;
+          } else {
+            lastTapTime = now;
+          }
+        }
+      }, { passive: false });
+
+      noteViewport.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 2 && pinchStartDist > 10) {
+          e.preventDefault();
+          const curDist = touchDist(e.touches[0], e.touches[1]);
+          const scale = curDist / pinchStartDist;
+          applyLiveNoteZoom(pinchStartZoom * scale);
+        }
+      }, { passive: false });
+
+      noteViewport.addEventListener('touchend', (e) => {
+        if (e.touches.length < 2) {
+          pinchStartDist = 0;
+        }
+      });
+    }
     document.getElementById('btnNoteModeToggle')?.addEventListener('click', () => {
       noteScrollMode = !noteScrollMode;
       renderNoteReaderView();

@@ -2,7 +2,7 @@
 <html lang="zh-Hant-HK">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
   <meta name="theme-color" content="#9E2A2B" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -11,27 +11,30 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css?v=12" />
+  <link rel="stylesheet" href="./styles.css?v=13" />
 </head>
 <body>
   <div id="app" class="app-shell">
-    <!-- Top Header -->
+    <!-- Top Header (Spacious 2-row on Mobile, 1-row on Wide) -->
     <header class="app-header">
-      <div class="header-brand">
-        <span class="seal-badge" aria-hidden="true">史</span>
-        <div>
-          <h1 class="app-title">DSE 中史每日十題</h1>
-          <p class="app-subtitle" id="headerDate">HKDSE 中國歷史 試卷一（歷代發展）</p>
+      <div class="header-top-row">
+        <div class="header-brand">
+          <span class="seal-badge" aria-hidden="true">史</span>
+          <div class="header-title-wrap">
+            <h1 class="app-title">DSE 中史每日十題</h1>
+            <p class="app-subtitle" id="headerDate">試卷一（歷代發展）</p>
+          </div>
         </div>
-      </div>
-      <div class="header-right-actions">
-        <button class="header-layout-btn" id="btnToggleLayout" title="切換手機／電腦及iPad介面">💻 寬屏</button>
-        <button class="header-ex-btn" id="btnHeaderExamples" title="打開史實例子速查庫">📚 史例</button>
         <div class="streak-pill" id="headerStreak" title="每日連勝天數">
           <span class="streak-flame">🔥</span>
           <span id="streakCount">0</span>
           <span class="streak-unit">天</span>
         </div>
+      </div>
+      <div class="header-quick-bar">
+        <button class="header-pill-btn pill-notes" id="btnHeaderNotes" title="打開筆記閱讀室">📖 筆記</button>
+        <button class="header-pill-btn pill-ex" id="btnHeaderExamples" title="打開史實例子速查庫">📚 史例</button>
+        <button class="header-pill-btn pill-layout" id="btnToggleLayout" title="切換手機／電腦及iPad介面">💻 電腦／iPad</button>
       </div>
     </header>
 
@@ -855,12 +858,12 @@
     <div class="toast hidden" id="toast"></div>
   </div>
 
-  <script src="./questions.js?v=12"></script>
-  <script src="./flashcards.js?v=12"></script>
-  <script src="./exam_drill.js?v=12"></script>
-  <script src="./examples.js?v=12"></script>
-  <script src="./notes_data.js?v=12"></script>
-  <script src="./ai_grader_mock.js?v=12"></script>
-  <script src="./app.js?v=12"></script>
+  <script src="./questions.js?v=13"></script>
+  <script src="./flashcards.js?v=13"></script>
+  <script src="./exam_drill.js?v=13"></script>
+  <script src="./examples.js?v=13"></script>
+  <script src="./notes_data.js?v=13"></script>
+  <script src="./ai_grader_mock.js?v=13"></script>
+  <script src="./app.js?v=13"></script>
 </body>
 </html>
