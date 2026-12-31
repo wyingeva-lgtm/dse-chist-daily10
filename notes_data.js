@@ -1,11 +1,11 @@
-// HKDSE 中國歷史 試卷一（歷代發展）— 離線精讀講義資料庫（v11，完全離線內嵌查閱）
+// HKDSE 中國歷史 試卷一（歷代發展）— 筆記閱讀室書庫（v12）
 window.BUILTIN_NOTES = [
   {
     id: 'p1-qinhan',
     section: '甲部：上古至十九世紀中葉',
     era: '甲部：秦漢',
     title: '甲部：秦漢',
-    subtitle: '第一課：秦始皇統治政策・第二課：漢武帝統治政策',
+    subtitle: '秦始皇統治政策・漢武帝統治政策',
     priority: 2,
     cover: './notes/p1-qinhan/p01.jpg',
     pages: [
@@ -30,10 +30,48 @@ window.BUILTIN_NOTES = [
       { page: 19, img: './notes/p1-qinhan/p19.jpg', title: '漢武帝：新經濟政策（下）算緡告緡與五銖錢' },
       { page: 20, img: './notes/p1-qinhan/p20.jpg', title: '漢武帝：晚年重農輪台之詔 vs 耗用國庫四項' },
       { page: 21, img: './notes/p1-qinhan/p21.jpg', title: '漢武帝：對外征戰（四方開拓與成敗評價）' },
-      { page: 22, img: './notes/p1-qinhan/p22.jpg', title: '總溫習：Study 重點標記（一）' },
-      { page: 23, img: './notes/p1-qinhan/p23.jpg', title: '總溫習：Study 重點標記（二）' },
+      { page: 22, img: './notes/p1-qinhan/p22.jpg', title: '總溫習：重點標記（一）' },
+      { page: 23, img: './notes/p1-qinhan/p23.jpg', title: '總溫習：重點標記（二）' },
       { page: 24, img: './notes/p1-qinhan/p24.jpg', title: '總溫習：史實例子清單（一）' },
       { page: 25, img: './notes/p1-qinhan/p25.jpg', title: '總溫習：史實例子清單（二）' }
+    ]
+  },
+  {
+    id: 'p2-prc',
+    section: '乙部：十九世紀中葉至二十世紀末',
+    era: '乙部：新中國',
+    title: '乙部：新中國',
+    subtitle: '社會主義建設・文化大革命・改革開放',
+    priority: 1,
+    cover: './notes/p2-prc/p01.jpg',
+    pages: [
+      { page: 1, img: './notes/p2-prc/p01.jpg', title: '封面與考情總覽' },
+      { page: 2, img: './notes/p2-prc/p02.jpg', title: '社會主義建設（1950–1961）脈絡' },
+      { page: 3, img: './notes/p2-prc/p03.jpg', title: '建國初期鞏固政權（土改・鎮反・三反五反）' },
+      { page: 4, img: './notes/p2-prc/p04.jpg', title: '第一個五年計劃（1953–1956）上' },
+      { page: 5, img: './notes/p2-prc/p05.jpg', title: '第一個五年計劃（1953–1956）下' },
+      { page: 6, img: './notes/p2-prc/p06.jpg', title: '鳴放反右（1957–1958）' },
+      { page: 7, img: './notes/p2-prc/p07.jpg', title: '三面紅旗（1958–1960）上' },
+      { page: 8, img: './notes/p2-prc/p08.jpg', title: '三面紅旗（1958–1960）下' },
+      { page: 9, img: './notes/p2-prc/p09.jpg', title: '三面紅旗後續影響與調整' },
+      { page: 10, img: './notes/p2-prc/p10.jpg', title: '文化大革命（1966–1976）總覽' },
+      { page: 11, img: './notes/p2-prc/p11.jpg', title: '文化大革命背景' },
+      { page: 12, img: './notes/p2-prc/p12.jpg', title: '文革經過（第一階段時序）' },
+      { page: 13, img: './notes/p2-prc/p13.jpg', title: '文革經過（第二、三階段）' },
+      { page: 14, img: './notes/p2-prc/p14.jpg', title: '文革影響（政治 vs 社會）' },
+      { page: 15, img: './notes/p2-prc/p15.jpg', title: '文革影響（經濟 vs 文教科研）' },
+      { page: 16, img: './notes/p2-prc/p16.jpg', title: '文革責任（立場題必溫）' },
+      { page: 17, img: './notes/p2-prc/p17.jpg', title: '改革開放（1978–1990 年代）背景' },
+      { page: 18, img: './notes/p2-prc/p18.jpg', title: '對內改革（農村）' },
+      { page: 19, img: './notes/p2-prc/p19.jpg', title: '對內改革（城市工商業）' },
+      { page: 20, img: './notes/p2-prc/p20.jpg', title: '對內改革（市場與科教）' },
+      { page: 21, img: './notes/p2-prc/p21.jpg', title: '對外開放（點 → 線 → 面）' },
+      { page: 22, img: './notes/p2-prc/p22.jpg', title: '對外開放成果與 90 年代深化' },
+      { page: 23, img: './notes/p2-prc/p23.jpg', title: '改革開放問題與挑戰' },
+      { page: 24, img: './notes/p2-prc/p24.jpg', title: '總溫習：重點標記（一）' },
+      { page: 25, img: './notes/p2-prc/p25.jpg', title: '總溫習：重點標記（二）' },
+      { page: 26, img: './notes/p2-prc/p26.jpg', title: '總溫習：史實例子清單（一）' },
+      { page: 27, img: './notes/p2-prc/p27.jpg', title: '總溫習：史實例子清單（二）' }
     ]
   }
 ];

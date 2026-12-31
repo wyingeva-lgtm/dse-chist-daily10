@@ -8,7 +8,8 @@
     PROGRESS: 'dse_chist_progress_v1',
     DRILL_STATE: 'dse_chist_drill_state_v7',
     SAVED_EXAMPLES: 'dse_chist_saved_examples_v8',
-    NOTES_STATE: 'dse_chist_notes_state_v11'
+    NOTES_STATE: 'dse_chist_notes_state_v11',
+    LAYOUT_MODE: 'dse_chist_layout_mode_v12'
   };
 
   // ---------- State ----------
@@ -52,9 +53,11 @@
   let activeNotePageIdx = 0;
   let noteZoomPct = 100;
   let noteScrollMode = false;
+  let layoutMode = loadLayoutMode();
 
   // ---------- Init ----------
   function init() {
+    applyLayoutMode();
     loadQuestions();
     loadFlashcards();
     loadExamDrills();
@@ -63,6 +66,27 @@
     registerSW();
     bindEvents();
     renderAll();
+  }
+
+  function loadLayoutMode() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEYS.LAYOUT_MODE);
+      if (saved === 'wide' || saved === 'mobile') return saved;
+      return window.innerWidth >= 768 ? 'wide' : 'mobile';
+    } catch {
+      return 'mobile';
+    }
+  }
+
+  function applyLayoutMode() {
+    const isWide = layoutMode === 'wide';
+    document.body.classList.toggle('layout-wide', isWide);
+    const btn = document.getElementById('btnToggleLayout');
+    if (btn) {
+      btn.textContent = isWide ? '📱 手機版' : '💻 寬屏';
+      btn.classList.toggle('active', isWide);
+      btn.title = isWide ? '切換回手機單欄介面' : '切換為電腦／iPad 寬屏介面';
+    }
   }
 
   function registerSW() {
@@ -381,7 +405,7 @@
       dailyTag.textContent = '今日挑戰';
       dailyProgText.textContent = `0 / ${Math.min(10, questions.length)} 題`;
       dailyProgBar.style.width = '0%';
-      dailyHeroDesc.textContent = '對應考評局試卷一（歷代發展）：涵蓋甲部（上古至十九世紀中葉）及乙部（十九世紀中葉至二十世紀末）共 14 大時期核心考點與必背史例。';
+      dailyHeroDesc.textContent = '甲部（上古至十九世紀中葉）＋ 乙部（十九世紀中葉至二十世紀末）';
       btnStartDaily.textContent = '開始今日十題';
     }
 
@@ -445,7 +469,7 @@
     const homeNotesSub = document.getElementById('homeNotesSub');
     if (homeNotesSub) {
       const totalPages = notesBooks.reduce((s, b) => s + (b.pages?.length || 0), 0);
-      homeNotesSub.textContent = `無需連網・支援縮放跳頁 · 已收錄 ${notesBooks.length} 冊（共 ${totalPages} 頁）`;
+      homeNotesSub.textContent = `已收錄 ${notesBooks.length} 冊（共 ${totalPages} 頁）`;
     }
 
     const drillBadge = document.getElementById('navDrillBadge');
@@ -2158,7 +2182,7 @@
     const shelf = document.getElementById('notesShelf');
     if (!shelf) return;
     document.getElementById('notesHeroStat').textContent = `已收錄 ${notesBooks.length} 冊`;
-    document.getElementById('notesCountInfo').textContent = `共 ${notesBooks.length} 冊可離線查閱`;
+    document.getElementById('notesCountInfo').textContent = `共 ${notesBooks.length} 冊`;
 
     if (notesBooks.length === 0) {
       shelf.innerHTML = `<div class="empty-state"><div class="empty-emoji">📖</div><p>暫未收錄離線精讀冊數。</p></div>`;
@@ -2206,7 +2230,7 @@
 
     // Warm offline cache for all pages in background if Cache API available
     if ('caches' in window) {
-      caches.open('dse-chist-daily10-v11').then((cache) => {
+      caches.open('dse-chist-daily10-v12').then((cache) => {
         book.pages.forEach((p) => {
           cache.match(p.img).then((hit) => { if (!hit) cache.add(p.img).catch(() => {}); });
         });
@@ -2280,6 +2304,15 @@
       btn.addEventListener('click', () => {
         switchToTab(btn.dataset.target);
       });
+    });
+
+    document.getElementById('btnToggleLayout')?.addEventListener('click', () => {
+      layoutMode = layoutMode === 'wide' ? 'mobile' : 'wide';
+      try {
+        localStorage.setItem(STORAGE_KEYS.LAYOUT_MODE, layoutMode);
+      } catch {}
+      applyLayoutMode();
+      showToast(layoutMode === 'wide' ? '💻 已切換為電腦／iPad 寬屏介面' : '📱 已切換為手機版介面');
     });
 
     document.getElementById('btnHeaderExamples')?.addEventListener('click', openExamplesTab);

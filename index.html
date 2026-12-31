@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css?v=11" />
+  <link rel="stylesheet" href="./styles.css?v=12" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -25,6 +25,7 @@
         </div>
       </div>
       <div class="header-right-actions">
+        <button class="header-layout-btn" id="btnToggleLayout" title="切換手機／電腦及iPad介面">💻 寬屏</button>
         <button class="header-ex-btn" id="btnHeaderExamples" title="打開史實例子速查庫">📚 史例</button>
         <div class="streak-pill" id="headerStreak" title="每日連勝天數">
           <span class="streak-flame">🔥</span>
@@ -45,7 +46,7 @@
             <span class="hero-count" id="dailyProgressText">0 / 10 題</span>
           </div>
           <h2 class="hero-title">每日十題打卡</h2>
-          <p class="hero-desc" id="dailyHeroDesc">對應考評局試卷一（歷代發展）：涵蓋甲部（上古至十九世紀中葉）及乙部（十九世紀中葉至二十世紀末）共 14 大時期，每日 3 分鐘保持手感。</p>
+          <p class="hero-desc" id="dailyHeroDesc">甲部（上古至十九世紀中葉）＋ 乙部（十九世紀中葉至二十世紀末）</p>
           <div class="progress-track hero-progress">
             <div class="progress-fill" id="dailyProgressBar" style="width: 0%"></div>
           </div>
@@ -91,13 +92,13 @@
           <span class="ex-banner-arrow">速查 →</span>
         </button>
 
-        <!-- NEW v11: Offline In-App Reading Room Banner -->
+        <!-- NEW v11/v12: Notes Reading Room Banner -->
         <button class="notes-home-banner" id="btnGoNotes">
           <div class="fc-banner-left">
             <span class="ex-banner-icon">📖</span>
             <div>
-              <div class="notes-banner-title">離線閱讀室（App 內直接查閱）</div>
-              <div class="notes-banner-sub" id="homeNotesSub">無需連網・支援縮放跳頁 · 已收錄 1 冊</div>
+              <div class="notes-banner-title">筆記閱讀室</div>
+              <div class="notes-banner-sub" id="homeNotesSub">已收錄 2 冊</div>
             </div>
           </div>
           <span class="notes-banner-arrow">閱讀 →</span>
@@ -196,7 +197,6 @@
             <span class="drill-hero-stat" id="drillHeroStat">已掌握 0 / 0 題</span>
           </div>
           <h2 class="drill-hero-title">速寫 Point 名 ＋ 史例快檢</h2>
-          <p class="drill-hero-desc">按考評局試卷一結構編排：整合歷屆真題與 2027 高危預測題。每題只需寫出核心 Point 及例子，系統即時比對關鍵詞並展示 5** 評分框架。</p>
           <div class="hkeaa-dist-box">
             <div class="hkeaa-dist-title">🏛️ 考評局卷一考核分佈（佔全科 70% · 2小時15分）</div>
             <div class="hkeaa-dist-row">• <strong>第一部分（必答題）</strong>：1 題涵蓋甲、乙部（佔 40 分）</div>
@@ -499,7 +499,6 @@
             <span class="drill-hero-stat" id="exHeroStat">已收藏 0 / 0 條</span>
           </div>
           <h2 class="drill-hero-title">只收錄具體史實・數據・條約・人物</h2>
-          <p class="drill-hero-desc">專為 DSE 論述舉例打造，覆蓋甲乙部 14 大時期。可開啟「背誦遮罩」自測記憶，或一鍵收藏考前必背史例。</p>
           <div class="drill-hero-actions">
             <button class="btn btn-ex-primary" id="btnExToggleMask">🙈 開啟背誦遮罩</button>
             <button class="btn btn-drill-ghost" id="btnExStartQuiz">🎲 史例快測 10 題</button>
@@ -533,19 +532,18 @@
         <div id="exList" class="ex-list"></div>
       </section>
 
-      <!-- TAB 8 (NEW v11): OFFLINE IN-APP READING ROOM -->
+      <!-- TAB 8 (NEW v11/v12): NOTES READING ROOM -->
       <section class="tab-panel" id="tab-notes" data-tab="notes">
         <div class="notes-hero-card">
           <div class="drill-hero-top">
-            <span class="drill-hero-badge">📖 離線閱讀室</span>
-            <span class="drill-hero-stat" id="notesHeroStat">已收錄 1 冊</span>
+            <span class="drill-hero-badge">📖 筆記閱讀室</span>
+            <span class="drill-hero-stat" id="notesHeroStat">已收錄 2 冊</span>
           </div>
-          <h2 class="drill-hero-title">App 內直接查閱・完全離線</h2>
-          <p class="drill-hero-desc">所有頁面已內嵌於程式內，無需連網或跳轉外部雲端。支援章節目錄跳頁、放大細看圖表、連續捲動及自動記錄上次閱讀頁數。</p>
+          <h2 class="drill-hero-title" style="margin-bottom:0;">試卷一（歷代發展）精讀冊</h2>
         </div>
 
         <div class="drill-list-bar">
-          <span class="muted-text" id="notesCountInfo">共 1 冊可離線查閱</span>
+          <span class="muted-text" id="notesCountInfo">共 2 冊</span>
           <button class="btn btn-outline btn-sm" id="btnNotesBack">← 返回上一頁</button>
         </div>
 
@@ -857,12 +855,12 @@
     <div class="toast hidden" id="toast"></div>
   </div>
 
-  <script src="./questions.js?v=11"></script>
-  <script src="./flashcards.js?v=11"></script>
-  <script src="./exam_drill.js?v=11"></script>
-  <script src="./examples.js?v=11"></script>
-  <script src="./notes_data.js?v=11"></script>
-  <script src="./ai_grader_mock.js?v=11"></script>
-  <script src="./app.js?v=11"></script>
+  <script src="./questions.js?v=12"></script>
+  <script src="./flashcards.js?v=12"></script>
+  <script src="./exam_drill.js?v=12"></script>
+  <script src="./examples.js?v=12"></script>
+  <script src="./notes_data.js?v=12"></script>
+  <script src="./ai_grader_mock.js?v=12"></script>
+  <script src="./app.js?v=12"></script>
 </body>
 </html>
