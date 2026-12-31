@@ -1,8 +1,8 @@
-// HKDSE 中國歷史最少字速背閃卡（14 大時期，共 330 張，含應溫重要程度、大熱課題及大熱題型標記）
+// HKDSE 中國歷史 試卷一（歷代發展）最少字速背閃卡（甲、乙兩部 14 大時期，共 330 張）
 window.BUILTIN_FLASHCARDS = [
   {
     "id": "fc-zh-01",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "kind": "point",
     "isHot": false,
@@ -25,7 +25,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-02",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "kind": "point",
     "isHot": false,
@@ -47,7 +47,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-03",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "kind": "point",
     "isHot": false,
@@ -71,7 +71,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-04",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "kind": "point",
     "isHot": false,
@@ -94,7 +94,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-05",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "kind": "point",
     "isHot": false,
@@ -115,7 +115,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-06",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "kind": "point",
     "isHot": false,
@@ -135,7 +135,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-07",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "kind": "point",
     "isHot": false,
@@ -156,7 +156,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-08",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周分封影響",
     "kind": "point",
     "isHot": false,
@@ -177,7 +177,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-09",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "封建秩序崩壞背景",
     "kind": "point",
     "isHot": false,
@@ -199,7 +199,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-10",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "kind": "point",
     "isHot": false,
@@ -227,7 +227,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-11",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "kind": "point",
     "isHot": false,
@@ -251,7 +251,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-12",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "point",
     "isHot": false,
@@ -278,7 +278,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-13",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "point",
     "isHot": false,
@@ -303,7 +303,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-14",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "point",
     "isHot": false,
@@ -327,7 +327,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-15",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "kind": "example",
     "isHot": false,
@@ -350,7 +350,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-16",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "kind": "example",
     "isHot": false,
@@ -374,7 +374,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-17",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "kind": "example",
     "isHot": false,
@@ -394,7 +394,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-18",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "kind": "example",
     "isHot": false,
@@ -414,7 +414,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-19",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周分封影響",
     "kind": "example",
     "isHot": false,
@@ -434,7 +434,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-20",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "封建秩序崩壞背景",
     "kind": "example",
     "isHot": false,
@@ -457,7 +457,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-21",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "kind": "example",
     "isHot": false,
@@ -479,7 +479,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-22",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "kind": "example",
     "isHot": false,
@@ -502,7 +502,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-23",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "kind": "example",
     "isHot": false,
@@ -525,7 +525,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-24",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "kind": "example",
     "isHot": false,
@@ -548,7 +548,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-25",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "example",
     "isHot": false,
@@ -571,7 +571,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-26",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "example",
     "isHot": false,
@@ -594,7 +594,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-27",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "example",
     "isHot": false,
@@ -617,7 +617,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-zh-28",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "kind": "example",
     "isHot": false,
@@ -640,7 +640,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-01",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治背景",
     "kind": "point",
     "isHot": false,
@@ -662,7 +662,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-02",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "point",
     "isHot": false,
@@ -687,7 +687,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-03",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "point",
     "isHot": false,
@@ -711,7 +711,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-04",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "point",
     "isHot": false,
@@ -736,7 +736,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-05",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "point",
     "isHot": false,
@@ -760,7 +760,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-06",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "kind": "point",
     "isHot": false,
@@ -781,7 +781,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-07",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "kind": "point",
     "isHot": false,
@@ -802,7 +802,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-08",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "kind": "point",
     "isHot": false,
@@ -826,7 +826,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-09",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "point",
     "isHot": false,
@@ -851,7 +851,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-10",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "point",
     "isHot": false,
@@ -874,7 +874,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-11",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "point",
     "isHot": false,
@@ -899,7 +899,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-12",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "point",
     "isHot": false,
@@ -922,7 +922,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-13",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "point",
     "isHot": false,
@@ -945,7 +945,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-14",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "point",
     "isHot": false,
@@ -968,7 +968,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-15",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治背景",
     "kind": "example",
     "isHot": false,
@@ -990,7 +990,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-16",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "example",
     "isHot": false,
@@ -1013,7 +1013,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-17",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "example",
     "isHot": false,
@@ -1037,7 +1037,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-18",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "example",
     "isHot": false,
@@ -1061,7 +1061,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-19",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "kind": "example",
     "isHot": false,
@@ -1085,7 +1085,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-20",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "kind": "example",
     "isHot": false,
@@ -1106,7 +1106,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-21",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "kind": "example",
     "isHot": false,
@@ -1130,7 +1130,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-22",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "kind": "example",
     "isHot": false,
@@ -1154,7 +1154,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-23",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "example",
     "isHot": false,
@@ -1178,7 +1178,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-24",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "example",
     "isHot": false,
@@ -1202,7 +1202,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-25",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "example",
     "isHot": false,
@@ -1226,7 +1226,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-26",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "example",
     "isHot": false,
@@ -1250,7 +1250,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-27",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "example",
     "isHot": false,
@@ -1274,7 +1274,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-qh-28",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "kind": "example",
     "isHot": false,
@@ -1298,7 +1298,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-01",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "point",
     "isHot": false,
@@ -1320,7 +1320,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-02",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "point",
     "isHot": false,
@@ -1342,7 +1342,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-03",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "point",
     "isHot": false,
@@ -1363,7 +1363,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-04",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "point",
     "isHot": false,
@@ -1384,7 +1384,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-05",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "point",
     "isHot": false,
@@ -1405,7 +1405,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-06",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "point",
     "isHot": false,
@@ -1427,7 +1427,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-07",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "point",
     "isHot": false,
@@ -1448,7 +1448,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-08",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "point",
     "isHot": false,
@@ -1470,7 +1470,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-09",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "point",
     "isHot": false,
@@ -1491,7 +1491,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-10",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "example",
     "isHot": false,
@@ -1513,7 +1513,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-11",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "example",
     "isHot": false,
@@ -1535,7 +1535,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-12",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "example",
     "isHot": false,
@@ -1557,7 +1557,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-13",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "example",
     "isHot": false,
@@ -1580,7 +1580,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-14",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "kind": "example",
     "isHot": false,
@@ -1603,7 +1603,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-15",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "example",
     "isHot": false,
@@ -1624,7 +1624,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-16",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "example",
     "isHot": false,
@@ -1646,7 +1646,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-17",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "example",
     "isHot": false,
@@ -1668,7 +1668,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wm-18",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "kind": "example",
     "isHot": false,
@@ -1690,7 +1690,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-01",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "point",
     "front": "孝文帝漢化四大背景",
@@ -1718,7 +1718,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-02",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "point",
     "front": "遷都洛陽之利與弊",
@@ -1746,7 +1746,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-03",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "point",
     "front": "均田・三長・租調配合",
@@ -1774,7 +1774,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-04",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "point",
     "front": "孝文帝漢化覆蓋局限",
@@ -1801,7 +1801,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-05",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "point",
     "front": "漢化致北魏衰亡脈絡",
@@ -1829,7 +1829,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-06",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "point",
     "front": "兩漢魏晉士族萌芽",
@@ -1855,7 +1855,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-07",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "point",
     "front": "東晉士族興起關鍵",
@@ -1881,7 +1881,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-08",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "point",
     "front": "東晉士庶階級分野",
@@ -1906,7 +1906,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-09",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "point",
     "front": "東晉士族政治利弊",
@@ -1931,7 +1931,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-10",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "point",
     "front": "南朝士族沒落兩主因",
@@ -1956,7 +1956,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-11",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "example",
     "front": "遷都反抗與北魏分裂",
@@ -1984,7 +1984,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-12",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "example",
     "front": "班祿・官制與定姓族",
@@ -2012,7 +2012,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-13",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "example",
     "front": "北魏重農成效數據",
@@ -2039,7 +2039,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-14",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "example",
     "front": "移風易俗與血緣通婚",
@@ -2067,7 +2067,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-15",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "kind": "example",
     "front": "鮮卑文教成就與腐化",
@@ -2094,7 +2094,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-16",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "example",
     "front": "經學世家與占田蔭戶",
@@ -2119,7 +2119,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-17",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "example",
     "front": "王導安撫南北士族例",
@@ -2145,7 +2145,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-18",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "example",
     "front": "北伐・淝水與土斷例",
@@ -2171,7 +2171,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-19",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "example",
     "front": "南朝君主壓制士族例",
@@ -2197,7 +2197,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-wj-20",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "kind": "example",
     "front": "南朝士族腐化與侯景",
@@ -2223,7 +2223,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-01",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "kind": "point",
     "isHot": true,
@@ -2248,7 +2248,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-02",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "kind": "point",
     "isHot": true,
@@ -2273,7 +2273,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-03",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "kind": "point",
     "isHot": true,
@@ -2297,7 +2297,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-04",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "kind": "point",
     "isHot": true,
@@ -2324,7 +2324,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-05",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "kind": "point",
     "isHot": true,
@@ -2349,7 +2349,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-06",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "kind": "point",
     "isHot": true,
@@ -2373,7 +2373,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-07",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "kind": "point",
     "isHot": true,
@@ -2396,7 +2396,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-08",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "kind": "point",
     "isHot": true,
@@ -2419,7 +2419,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-09",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "隋唐三朝比較與晚年失政",
     "kind": "point",
     "isHot": true,
@@ -2441,7 +2441,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-10",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "kind": "point",
     "isHot": false,
@@ -2466,7 +2466,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-11",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "kind": "point",
     "isHot": false,
@@ -2491,7 +2491,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-12",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "kind": "point",
     "isHot": false,
@@ -2515,7 +2515,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-13",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "kind": "point",
     "isHot": false,
@@ -2537,7 +2537,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-14",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "kind": "point",
     "isHot": false,
@@ -2560,7 +2560,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-15",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "kind": "example",
     "isHot": true,
@@ -2583,7 +2583,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-16",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "kind": "example",
     "isHot": true,
@@ -2606,7 +2606,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-17",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "kind": "example",
     "isHot": true,
@@ -2630,7 +2630,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-18",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "kind": "example",
     "isHot": true,
@@ -2654,7 +2654,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-19",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "kind": "example",
     "isHot": true,
@@ -2678,7 +2678,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-20",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "kind": "example",
     "isHot": true,
@@ -2701,7 +2701,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-21",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "kind": "example",
     "isHot": true,
@@ -2724,7 +2724,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-22",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "隋唐三朝比較與晚年失政",
     "kind": "example",
     "isHot": true,
@@ -2746,7 +2746,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-23",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "kind": "example",
     "isHot": false,
@@ -2770,7 +2770,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-24",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "kind": "example",
     "isHot": false,
@@ -2793,7 +2793,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-25",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "kind": "example",
     "isHot": false,
@@ -2817,7 +2817,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-26",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "kind": "example",
     "isHot": false,
@@ -2840,7 +2840,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-27",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "kind": "example",
     "isHot": false,
@@ -2862,7 +2862,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-st-28",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "kind": "example",
     "isHot": false,
@@ -2884,7 +2884,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-01",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "kind": "point",
     "front": "宋代集權三大背景",
@@ -2908,7 +2908,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-02",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "point",
     "front": "二府三司制架構",
@@ -2933,7 +2933,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-03",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "point",
     "front": "北宋削弱六大相權",
@@ -2958,7 +2958,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-04",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "point",
     "front": "官職差遣制度",
@@ -2983,7 +2983,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-05",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "point",
     "front": "台諫監察制度",
@@ -3008,7 +3008,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-06",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "point",
     "front": "壓抑武將五大措施",
@@ -3033,7 +3033,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-07",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "kind": "point",
     "front": "地方四監司與通判",
@@ -3057,7 +3057,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-08",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "kind": "point",
     "front": "禁軍與廂兵制度",
@@ -3081,7 +3081,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-09",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "kind": "point",
     "front": "收束地方財權與司法",
@@ -3105,7 +3105,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-10",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "kind": "example",
     "front": "五代君弱臣強史例",
@@ -3129,7 +3129,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-11",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "kind": "example",
     "front": "十國割據與陳橋兵變",
@@ -3153,7 +3153,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-12",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "example",
     "front": "范鎮評二府三司",
@@ -3178,7 +3178,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-13",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "example",
     "front": "削相權史例與王安石",
@@ -3203,7 +3203,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-14",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "example",
     "front": "台諫彈劾與黨爭史例",
@@ -3228,7 +3228,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-15",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "example",
     "front": "以文制武與狄青史例",
@@ -3253,7 +3253,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-16",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "kind": "example",
     "front": "雍熙北伐與更戍法弊",
@@ -3278,7 +3278,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-17",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "kind": "example",
     "front": "北宋積貧軍費數據",
@@ -3302,7 +3302,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-sg-18",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "kind": "example",
     "front": "地方貧弱與靖康之禍",
@@ -3326,7 +3326,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-01",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "元代中央集權背景",
     "kind": "point",
     "front": "元代中央集權兩大背景",
@@ -3344,7 +3344,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-02",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "point",
     "front": "犬牙交錯劃分與影響",
@@ -3367,7 +3367,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-03",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "point",
     "front": "四級地方制利弊",
@@ -3390,7 +3390,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-04",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "point",
     "front": "以蒙制漢與交參任用",
@@ -3413,7 +3413,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-05",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "point",
     "front": "權力大而不專：行政用人",
@@ -3436,7 +3436,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-06",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "point",
     "front": "權力大而不專：軍政財法",
@@ -3459,7 +3459,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-07",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "point",
     "front": "行省職權制約正反影響",
@@ -3482,7 +3482,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-08",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "地方監察制度",
     "kind": "point",
     "front": "地方三區監察網",
@@ -3505,7 +3505,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-09",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "元代中央集權背景",
     "kind": "example",
     "front": "元代疆域四至與人口",
@@ -3523,7 +3523,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-10",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "腹裏與秦嶺歸陝西史例",
@@ -3546,7 +3546,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-11",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "魏源《聖武記》引文",
@@ -3569,7 +3569,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-12",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "錢穆論行省性質引文",
@@ -3592,7 +3592,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-13",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "李治安行省長官數據",
@@ -3615,7 +3615,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-14",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "宋濂《元史》與平亂史例",
@@ -3638,7 +3638,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-15",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "行省財賦與軍事分區",
@@ -3661,7 +3661,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-yn-16",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "kind": "example",
     "front": "曹元用與中書省批評",
@@ -3684,7 +3684,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-01",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "point",
     "isHot": false,
@@ -3707,7 +3707,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-02",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "point",
     "isHot": false,
@@ -3731,7 +3731,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-03",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "point",
     "isHot": false,
@@ -3754,7 +3754,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-04",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "point",
     "isHot": false,
@@ -3779,7 +3779,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-05",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "point",
     "isHot": false,
@@ -3802,7 +3802,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-06",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "point",
     "isHot": true,
@@ -3827,7 +3827,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-07",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "point",
     "isHot": true,
@@ -3852,7 +3852,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-08",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "point",
     "isHot": true,
@@ -3876,7 +3876,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-09",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "point",
     "isHot": true,
@@ -3899,7 +3899,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-10",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "point",
     "isHot": true,
@@ -3923,7 +3923,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-11",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "point",
     "isHot": true,
@@ -3947,7 +3947,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-12",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "point",
     "isHot": true,
@@ -3972,7 +3972,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-13",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "point",
     "isHot": true,
@@ -3996,7 +3996,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-14",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "point",
     "isHot": true,
@@ -4020,7 +4020,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-15",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "example",
     "isHot": false,
@@ -4044,7 +4044,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-16",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "example",
     "isHot": false,
@@ -4068,7 +4068,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-17",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "example",
     "isHot": false,
@@ -4091,7 +4091,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-18",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "example",
     "isHot": false,
@@ -4115,7 +4115,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-19",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "kind": "example",
     "isHot": false,
@@ -4138,7 +4138,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-20",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "example",
     "isHot": true,
@@ -4162,7 +4162,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-21",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "example",
     "isHot": true,
@@ -4186,7 +4186,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-22",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "kind": "example",
     "isHot": true,
@@ -4210,7 +4210,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-23",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "example",
     "isHot": true,
@@ -4234,7 +4234,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-24",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "example",
     "isHot": true,
@@ -4258,7 +4258,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-25",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "example",
     "isHot": true,
@@ -4282,7 +4282,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-26",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "example",
     "isHot": true,
@@ -4306,7 +4306,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-27",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "example",
     "isHot": true,
@@ -4330,7 +4330,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-mq-28",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "kind": "example",
     "isHot": true,
@@ -4354,7 +4354,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-01",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "point",
     "isHot": false,
@@ -4378,7 +4378,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-02",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "point",
     "isHot": false,
@@ -4403,7 +4403,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-03",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "point",
     "isHot": false,
@@ -4426,7 +4426,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-04",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "kind": "point",
     "isHot": false,
@@ -4449,7 +4449,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-05",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "kind": "point",
     "isHot": false,
@@ -4472,7 +4472,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-06",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "point",
     "isHot": true,
@@ -4493,7 +4493,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-07",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "point",
     "isHot": true,
@@ -4517,7 +4517,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-08",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "point",
     "isHot": true,
@@ -4543,7 +4543,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-09",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "kind": "point",
     "isHot": true,
@@ -4566,7 +4566,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-10",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "kind": "point",
     "isHot": true,
@@ -4587,7 +4587,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-11",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "kind": "point",
     "isHot": true,
@@ -4610,7 +4610,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-12",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "kind": "point",
     "isHot": true,
@@ -4631,7 +4631,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-13",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "point",
     "isHot": false,
@@ -4652,7 +4652,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-14",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "point",
     "isHot": true,
@@ -4673,7 +4673,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-15",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "example",
     "isHot": false,
@@ -4696,7 +4696,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-16",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "example",
     "isHot": false,
@@ -4719,7 +4719,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-17",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "example",
     "isHot": false,
@@ -4743,7 +4743,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-18",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "kind": "example",
     "isHot": false,
@@ -4766,7 +4766,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-19",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -4789,7 +4789,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-20",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -4812,7 +4812,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-21",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -4835,7 +4835,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-22",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "example",
     "isHot": true,
@@ -4857,7 +4857,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-23",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "example",
     "isHot": true,
@@ -4880,7 +4880,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-24",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "example",
     "isHot": true,
@@ -4902,7 +4902,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-25",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "example",
     "isHot": true,
@@ -4926,7 +4926,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-26",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "kind": "example",
     "isHot": true,
@@ -4947,7 +4947,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-27",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "kind": "example",
     "isHot": true,
@@ -4970,7 +4970,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq1-28",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "kind": "example",
     "isHot": true,
@@ -4991,7 +4991,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-01",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "point",
     "isHot": false,
@@ -5014,7 +5014,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-02",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "point",
     "isHot": false,
@@ -5039,7 +5039,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-03",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "point",
     "isHot": false,
@@ -5063,7 +5063,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-04",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -5084,7 +5084,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-05",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -5106,7 +5106,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-06",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -5130,7 +5130,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-07",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "kind": "example",
     "isHot": false,
@@ -5152,7 +5152,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-08",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "point",
     "isHot": false,
@@ -5175,7 +5175,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-09",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "point",
     "isHot": false,
@@ -5200,7 +5200,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-10",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "point",
     "isHot": false,
@@ -5222,7 +5222,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-11",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "point",
     "isHot": false,
@@ -5245,7 +5245,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-12",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "example",
     "isHot": false,
@@ -5267,7 +5267,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-13",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "example",
     "isHot": false,
@@ -5290,7 +5290,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-14",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "example",
     "isHot": false,
@@ -5313,7 +5313,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-15",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "kind": "example",
     "isHot": false,
@@ -5336,7 +5336,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-16",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "point",
     "isHot": false,
@@ -5361,7 +5361,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-17",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "point",
     "isHot": false,
@@ -5385,7 +5385,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-18",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "point",
     "isHot": false,
@@ -5411,7 +5411,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-19",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "point",
     "isHot": false,
@@ -5432,7 +5432,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-20",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "example",
     "isHot": false,
@@ -5456,7 +5456,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-21",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "example",
     "isHot": false,
@@ -5480,7 +5480,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-22",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "kind": "example",
     "isHot": false,
@@ -5504,7 +5504,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-23",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "kind": "point",
     "isHot": false,
@@ -5530,7 +5530,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-24",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "kind": "point",
     "isHot": false,
@@ -5550,7 +5550,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-25",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "kind": "point",
     "isHot": false,
@@ -5568,7 +5568,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-26",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "kind": "example",
     "isHot": false,
@@ -5591,7 +5591,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-27",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "kind": "example",
     "isHot": false,
@@ -5614,7 +5614,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-lq2-28",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "kind": "example",
     "isHot": false,
@@ -5636,7 +5636,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-01",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "kind": "point",
     "front": "《臨時約法》牽制袁氏",
@@ -5659,7 +5659,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-02",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "kind": "point",
     "front": "袁氏獨裁稱帝步驟",
@@ -5684,7 +5684,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-03",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗原因",
     "kind": "point",
     "front": "袁世凱稱帝失敗主因",
@@ -5706,7 +5706,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-04",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "kind": "point",
     "front": "袁死後三大政治動盪",
@@ -5729,7 +5729,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-05",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "kind": "point",
     "front": "軍閥割據四大禍害",
@@ -5753,7 +5753,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-06",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動背景",
     "kind": "point",
     "front": "五四運動四大背景",
@@ -5776,7 +5776,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-07",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "kind": "point",
     "front": "五四政治影響與局限",
@@ -5799,7 +5799,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-08",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "kind": "point",
     "front": "五四經濟影響與局限",
@@ -5822,7 +5822,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-09",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "kind": "point",
     "front": "五四社會文化與局限",
@@ -5845,7 +5845,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-10",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "kind": "example",
     "front": "善後大借款與二次革命",
@@ -5868,7 +5868,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-11",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "kind": "example",
     "front": "籌安會與洪憲帝制",
@@ -5892,7 +5892,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-12",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗原因",
     "kind": "example",
     "front": "護國之役與眾叛親離",
@@ -5914,7 +5914,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-13",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗原因",
     "kind": "example",
     "front": "列強反對與稱帝財困",
@@ -5936,7 +5936,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-14",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "kind": "example",
     "front": "軍閥派系與依附列強",
@@ -5958,7 +5958,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-15",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "kind": "example",
     "front": "軍閥混戰與民生數據",
@@ -5981,7 +5981,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-16",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動背景",
     "kind": "example",
     "front": "西原借款與日經濟侵略",
@@ -6004,7 +6004,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-17",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "kind": "example",
     "front": "五四經過與罷工數據",
@@ -6027,7 +6027,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-eroc-18",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "kind": "example",
     "front": "新文化與女權實例",
@@ -6050,7 +6050,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-01",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "point",
     "isHot": false,
@@ -6074,7 +6074,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-02",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "point",
     "isHot": false,
@@ -6099,7 +6099,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-03",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "point",
     "isHot": false,
@@ -6122,7 +6122,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-04",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "point",
     "isHot": false,
@@ -6145,7 +6145,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-05",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "point",
     "isHot": false,
@@ -6168,7 +6168,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-06",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "point",
     "isHot": false,
@@ -6191,7 +6191,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-07",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "point",
     "isHot": false,
@@ -6215,7 +6215,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-08",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "point",
     "isHot": false,
@@ -6233,7 +6233,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-09",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "point",
     "isHot": false,
@@ -6256,7 +6256,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-10",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "point",
     "isHot": false,
@@ -6281,7 +6281,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-11",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "point",
     "isHot": false,
@@ -6304,7 +6304,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-12",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "point",
     "isHot": false,
@@ -6327,7 +6327,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-13",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "point",
     "isHot": false,
@@ -6350,7 +6350,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-14",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "point",
     "isHot": false,
@@ -6372,7 +6372,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-15",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "example",
     "isHot": false,
@@ -6395,7 +6395,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-16",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "example",
     "isHot": false,
@@ -6418,7 +6418,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-17",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "example",
     "isHot": false,
@@ -6440,7 +6440,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-18",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "kind": "example",
     "isHot": false,
@@ -6463,7 +6463,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-19",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "example",
     "isHot": false,
@@ -6486,7 +6486,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-20",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "example",
     "isHot": false,
@@ -6510,7 +6510,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-21",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "example",
     "isHot": false,
@@ -6533,7 +6533,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-22",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "example",
     "isHot": false,
@@ -6556,7 +6556,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-23",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "kind": "example",
     "isHot": false,
@@ -6575,7 +6575,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-24",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "example",
     "isHot": false,
@@ -6598,7 +6598,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-25",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "example",
     "isHot": false,
@@ -6620,7 +6620,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-26",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "example",
     "isHot": false,
@@ -6644,7 +6644,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-27",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "example",
     "isHot": false,
@@ -6668,7 +6668,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-roc-28",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "kind": "example",
     "isHot": false,
@@ -6692,7 +6692,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-01",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "point",
     "isHot": true,
@@ -6716,7 +6716,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-02",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "point",
     "isHot": true,
@@ -6739,7 +6739,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-03",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "point",
     "isHot": true,
@@ -6763,7 +6763,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-04",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "point",
     "isHot": true,
@@ -6785,7 +6785,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-05",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "point",
     "isHot": true,
@@ -6811,7 +6811,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-06",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "point",
     "isHot": false,
@@ -6837,7 +6837,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-07",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "point",
     "isHot": false,
@@ -6862,7 +6862,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-08",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "point",
     "isHot": false,
@@ -6885,7 +6885,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-09",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "point",
     "isHot": false,
@@ -6908,7 +6908,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-10",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "point",
     "isHot": false,
@@ -6932,7 +6932,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-11",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "point",
     "isHot": true,
@@ -6956,7 +6956,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-12",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "point",
     "isHot": true,
@@ -6981,7 +6981,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-13",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "point",
     "isHot": true,
@@ -7007,7 +7007,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-14",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "point",
     "isHot": true,
@@ -7029,7 +7029,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-15",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "example",
     "isHot": true,
@@ -7052,7 +7052,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-16",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "example",
     "isHot": true,
@@ -7075,7 +7075,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-17",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "example",
     "isHot": true,
@@ -7099,7 +7099,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-18",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "example",
     "isHot": true,
@@ -7121,7 +7121,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-19",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "example",
     "isHot": true,
@@ -7146,7 +7146,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-20",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "kind": "example",
     "isHot": true,
@@ -7170,7 +7170,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-21",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "example",
     "isHot": false,
@@ -7194,7 +7194,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-22",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "example",
     "isHot": false,
@@ -7218,7 +7218,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-23",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "example",
     "isHot": false,
@@ -7241,7 +7241,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-24",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "kind": "example",
     "isHot": false,
@@ -7264,7 +7264,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-25",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "example",
     "isHot": true,
@@ -7288,7 +7288,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-26",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "example",
     "isHot": true,
@@ -7311,7 +7311,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-27",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "example",
     "isHot": true,
@@ -7335,7 +7335,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-prc-28",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "kind": "example",
     "isHot": true,
@@ -7357,7 +7357,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-01",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "kind": "point",
     "front": "一邊倒政策背景",
@@ -7383,7 +7383,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-02",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "kind": "point",
     "front": "和平共處五項原則",
@@ -7409,7 +7409,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-03",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "kind": "point",
     "front": "中蘇路線三大分歧",
@@ -7434,7 +7434,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-04",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "kind": "point",
     "front": "兩個中間地帶主張",
@@ -7460,7 +7460,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-05",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "kind": "point",
     "front": "文革後期中美破冰原因",
@@ -7484,7 +7484,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-06",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "kind": "point",
     "front": "三個世界理論劃分",
@@ -7509,7 +7509,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-07",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "kind": "point",
     "front": "中蘇復常三大障礙",
@@ -7531,7 +7531,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-08",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "kind": "point",
     "front": "中日關係主要障礙",
@@ -7553,7 +7553,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-09",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "kind": "example",
     "front": "中蘇友好同盟條約",
@@ -7579,7 +7579,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-10",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "kind": "example",
     "front": "蘇聯援華一五計劃",
@@ -7605,7 +7605,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-11",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "kind": "example",
     "front": "1955年萬隆會議",
@@ -7631,7 +7631,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-12",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "kind": "example",
     "front": "1960年蘇聯撤走專家",
@@ -7657,7 +7657,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-13",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "kind": "example",
     "front": "1969年珍寶島事件",
@@ -7683,7 +7683,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-14",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "kind": "example",
     "front": "1971–72中美破冰",
@@ -7708,7 +7708,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-15",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "kind": "example",
     "front": "中美三個聯合公報",
@@ -7730,7 +7730,7 @@ window.BUILTIN_FLASHCARDS = [
   },
   {
     "id": "fc-fr-16",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "kind": "example",
     "front": "中非鐵路與邦交成果",

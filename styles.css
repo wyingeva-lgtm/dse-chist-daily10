@@ -2059,6 +2059,567 @@ html, body {
   font-size: 13.5px;
 }
 
+/* NEW v8: Pure Historical Examples Vault */
+.header-right-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-ex-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #B7DEC9;
+  background: #ECFDF5;
+  color: #065F46;
+  font-size: 12.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.header-ex-btn:active {
+  transform: scale(0.96);
+}
+
+.header-ex-btn.active {
+  background: #065F46;
+  border-color: #065F46;
+  color: #FFFFFF;
+}
+
+.ex-home-banner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 15px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  border: 1.5px solid #A7F3D0;
+  background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+  cursor: pointer;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(6, 95, 70, 0.08);
+}
+
+.ex-banner-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.ex-banner-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #064E3B;
+}
+
+.ex-banner-sub {
+  font-size: 12px;
+  color: #047857;
+  margin-top: 2px;
+  font-weight: 600;
+}
+
+.ex-banner-arrow {
+  font-size: 13px;
+  font-weight: 800;
+  color: #065F46;
+  white-space: nowrap;
+}
+
+.ex-hero-card {
+  background: linear-gradient(140deg, #0F766E 0%, #065F46 65%, #064E3B 100%);
+  color: #FFFDF9;
+  border-radius: 20px;
+  padding: 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 10px 24px rgba(6, 78, 59, 0.24);
+}
+
+.btn-ex-primary {
+  background: #FDE68A;
+  color: #064E3B;
+  border: none;
+  font-weight: 800;
+}
+
+.ex-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 12px;
+}
+
+.ex-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(31, 36, 41, 0.04);
+}
+
+.ex-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ex-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tag-ex-kind {
+  background: #ECFDF5;
+  color: #065F46;
+  border: 1px solid #A7F3D0;
+  font-weight: 700;
+}
+
+.ex-bookmark-btn {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink-soft);
+  border-radius: 10px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ex-bookmark-btn.saved {
+  background: #FEF3C7;
+  border-color: #F59E0B;
+  color: #92400E;
+}
+
+.ex-card-title {
+  margin: 4px 0 4px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.ex-card-sub {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+
+.ex-facts-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ex-facts-list li {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-left: 3.5px solid #0F766E;
+  border-radius: 9px;
+  padding: 7px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.ex-facts-wrap.masked .ex-facts-list {
+  display: none;
+}
+
+.ex-mask-cover {
+  display: none;
+  background: #F1F5F9;
+  border: 1.5px dashed #94A3B8;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+  cursor: pointer;
+}
+
+.ex-facts-wrap.masked .ex-mask-cover {
+  display: block;
+}
+
+/* HKEAA Paper 1 Official Distribution Box (v9) */
+.hkeaa-dist-box {
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hkeaa-dist-title {
+  font-weight: 800;
+  color: #FDE68A;
+  margin-bottom: 4px;
+}
+
+.hkeaa-dist-row {
+  color: rgba(255, 253, 249, 0.94);
+}
+
+.tag-part1 {
+  background: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FCA5A5;
+  font-weight: 700;
+}
+
+.tag-part2 {
+  background: #EFF6FF;
+  color: #1E40AF;
+  border: 1px solid #BFDBFE;
+  font-weight: 700;
+}
+
+/* NEW v10: AI HKEAA Rubric Grader & 90-Mark Full Paper Mock Exam */
+.drill-hero-actions-wrap {
+  flex-wrap: wrap;
+}
+
+.btn-mock-primary {
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #FFFDF9;
+  border: none;
+  font-weight: 800;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.35);
+}
+
+.mock-history-card {
+  margin-bottom: 12px;
+}
+
+.mock-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mock-hist-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 11px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.ai-rubric-report {
+  background: #FFFDF9;
+  border: 1.5px solid #D8C7AE;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 10px rgba(31, 36, 41, 0.05);
+}
+
+.rubric-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.rubric-score-big {
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--red-dark);
+  line-height: 1.1;
+}
+
+.rubric-score-big span {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.rubric-grade-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.rubric-grade-pill.lvl-top { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+.rubric-grade-pill.lvl-high { background: #DBEAFE; color: #1E40AF; border: 1px solid #93C5FD; }
+.rubric-grade-pill.lvl-mid { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+.rubric-grade-pill.lvl-low { background: #FEE2E2; color: #991B1B; border: 1px solid #FCA5A5; }
+
+.rubric-mode-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+
+.rubric-dims {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 10px 0 12px;
+}
+
+.rubric-dim-row {
+  font-size: 12.5px;
+}
+
+.rubric-dim-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.rubric-dim-bar {
+  height: 7px;
+  border-radius: 999px;
+  background: #EFE8DC;
+  overflow: hidden;
+}
+
+.rubric-dim-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #B91C1C, #D97706);
+}
+
+.rubric-section {
+  margin-top: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.rubric-section h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.rubric-section ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.rubric-upgrade-box {
+  margin-top: 10px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  font-size: 12.5px;
+  color: #166534;
+  line-height: 1.5;
+}
+
+/* Mock Exam Full-Paper Modal */
+.mock-timer-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mock-timer-pill {
+  background: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FCA5A5;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 12.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-xs {
+  padding: 3px 8px;
+  font-size: 11.5px;
+}
+
+.mock-toolbar-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.mock-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.mock-step {
+  padding: 8px 4px;
+  border-radius: 11px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--ink-soft);
+  text-align: center;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.mock-step span {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.mock-step.active {
+  background: #7C1E22;
+  border-color: #7C1E22;
+  color: #FFFDF9;
+}
+
+.mock-step.answered:not(.active) {
+  background: #ECFDF5;
+  border-color: #6EE7B7;
+  color: #065F46;
+}
+
+.mock-choose-wrap {
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: 14px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.mock-choose-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #92400E;
+  margin-bottom: 8px;
+}
+
+.mock-choose-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mock-choice-btn {
+  width: 100%;
+  text-align: left;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1.5px solid #E5D6B8;
+  background: #FFFFFF;
+  cursor: pointer;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.mock-choice-btn.selected {
+  border-color: #9E2A2B;
+  background: #FFF5F5;
+  box-shadow: 0 0 0 2px rgba(158, 42, 43, 0.12);
+}
+
+.mock-q-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 13px;
+  margin-bottom: 12px;
+}
+
+.mock-textarea {
+  min-height: 165px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.mock-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mock-footer .btn {
+  flex: 1;
+}
+
+.mock-report-hero {
+  background: linear-gradient(135deg, #7C1E22 0%, #4C1014 100%);
+  color: #FFFDF9;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.mock-report-score {
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 6px 0;
+}
+
+.mock-report-parts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.mock-part-report-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 15px;
+  padding: 13px;
+}
+
+.mock-report-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 16px;
+}
+
+.ai-key-sheet {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 18px;
+  width: min(92vw, 420px);
+  margin: auto;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
 .hidden {
   display: none !important;
 }

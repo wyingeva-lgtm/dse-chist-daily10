@@ -1,8 +1,8 @@
-// HKDSE 中國歷史每日十題內建題庫（14 大時期，共 516 題，含應溫重要程度、大熱課題及大熱題型標記）
+// HKDSE 中國歷史 試卷一（歷代發展）題庫（甲部：上古至十九世紀中葉／乙部：十九世紀中葉至二十世紀末，共 516 題）
 window.BUILTIN_QUESTIONS = [
   {
     "id": "zh-01",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "關鍵數據",
@@ -30,7 +30,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-02",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "人物制度",
@@ -57,7 +57,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-03",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "因果影響",
@@ -85,7 +85,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-04",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "史實例子",
@@ -112,7 +112,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-05",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "人物制度",
@@ -140,7 +140,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-06",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "關鍵數據",
@@ -165,7 +165,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-07",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "概念辨析",
@@ -190,7 +190,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-08",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "人物制度",
@@ -215,7 +215,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-09",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "概念辨析",
@@ -240,7 +240,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-10",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周分封影響",
     "type": "mc",
     "category": "因果影響",
@@ -265,7 +265,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-11",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "封建秩序崩壞背景",
     "type": "mc",
     "category": "關鍵數據",
@@ -292,7 +292,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-12",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "史實例子",
@@ -322,7 +322,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-13",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "概念辨析",
@@ -350,7 +350,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-14",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "史實例子",
@@ -379,7 +379,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-15",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "人物制度",
@@ -407,7 +407,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-16",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "史實例子",
@@ -434,7 +434,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-17",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "因果影響",
@@ -463,7 +463,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-18",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "史實例子",
@@ -492,7 +492,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-19",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "tf",
     "category": "概念辨析",
@@ -513,7 +513,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-20",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "tf",
     "category": "概念辨析",
@@ -532,7 +532,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-21",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "封建秩序崩壞背景",
     "type": "tf",
     "category": "因果影響",
@@ -553,7 +553,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-22",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "tf",
     "category": "概念辨析",
@@ -575,7 +575,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-23",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "tf",
     "category": "史實例子",
@@ -597,7 +597,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-24",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "tf",
     "category": "關鍵數據",
@@ -619,7 +619,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-25",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "match",
     "category": "人物制度",
@@ -658,7 +658,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-26",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "match",
     "category": "概念辨析",
@@ -694,7 +694,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-27",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "match",
     "category": "史實例子",
@@ -734,7 +734,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-28",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "match",
     "category": "人物制度",
@@ -773,7 +773,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-29",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "match",
     "category": "人物制度",
@@ -812,7 +812,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-30",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "match",
     "category": "史實例子",
@@ -852,7 +852,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q01",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "人物制度",
@@ -880,7 +880,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q02",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "mc",
     "category": "關鍵數據",
@@ -909,7 +909,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q03",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "mc",
     "category": "關鍵數據",
@@ -935,7 +935,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q04",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "mc",
     "category": "史實例子",
@@ -963,7 +963,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q05",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "人物制度",
@@ -991,7 +991,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q06",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "mc",
     "category": "史實例子",
@@ -1020,7 +1020,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q07",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周兩次分封",
     "type": "match",
     "category": "史實例子",
@@ -1060,7 +1060,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q08",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "西周封建與輔行制度",
     "type": "match",
     "category": "關鍵數據",
@@ -1097,7 +1097,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q09",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國政治變動",
     "type": "match",
     "category": "史實例子",
@@ -1138,7 +1138,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "zh-q10",
-    "era": "古代史：西周春秋",
+    "era": "甲部：西周春秋",
     "topic": "春秋戰國社會變動",
     "type": "match",
     "category": "史實例子",
@@ -1178,7 +1178,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-01",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治背景",
     "type": "mc",
     "category": "史實例子",
@@ -1206,7 +1206,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-02",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治背景",
     "type": "mc",
     "category": "人物制度",
@@ -1234,7 +1234,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-03",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "人物制度",
@@ -1264,7 +1264,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-04",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -1294,7 +1294,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-05",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -1324,7 +1324,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-06",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "人物制度",
@@ -1354,7 +1354,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-07",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -1384,7 +1384,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-08",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -1414,7 +1414,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-09",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -1444,7 +1444,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-10",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "人物制度",
@@ -1474,7 +1474,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-11",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "type": "mc",
     "category": "史實例子",
@@ -1499,7 +1499,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-12",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "type": "mc",
     "category": "因果影響",
@@ -1524,7 +1524,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-13",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "tf",
     "category": "概念辨析",
@@ -1548,7 +1548,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-14",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "tf",
     "category": "因果影響",
@@ -1572,7 +1572,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-15",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "tf",
     "category": "概念辨析",
@@ -1596,7 +1596,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-16",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "type": "tf",
     "category": "因果影響",
@@ -1615,7 +1615,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-17",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治背景",
     "type": "match",
     "category": "人物制度",
@@ -1654,7 +1654,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-18",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "史實例子",
@@ -1695,7 +1695,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-19",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "人物制度",
@@ -1736,7 +1736,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-20",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "概念辨析",
@@ -1777,7 +1777,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-21",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "type": "mc",
     "category": "史實例子",
@@ -1807,7 +1807,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-22",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "type": "mc",
     "category": "概念辨析",
@@ -1837,7 +1837,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-23",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "人物制度",
@@ -1867,7 +1867,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-24",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "因果影響",
@@ -1897,7 +1897,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-25",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "人物制度",
@@ -1927,7 +1927,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-26",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -1957,7 +1957,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-27",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -1987,7 +1987,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-28",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -2017,7 +2017,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-29",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -2047,7 +2047,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-30",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -2077,7 +2077,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-31",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -2107,7 +2107,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-32",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -2137,7 +2137,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-33",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "type": "tf",
     "category": "概念辨析",
@@ -2161,7 +2161,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-34",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "tf",
     "category": "因果影響",
@@ -2185,7 +2185,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-35",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "tf",
     "category": "概念辨析",
@@ -2209,7 +2209,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-36",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "tf",
     "category": "因果影響",
@@ -2233,7 +2233,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-37",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治背景",
     "type": "match",
     "category": "概念辨析",
@@ -2274,7 +2274,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-38",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "人物制度",
@@ -2315,7 +2315,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-39",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "史實例子",
@@ -2356,7 +2356,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-40",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "人物制度",
@@ -2397,7 +2397,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q01",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -2425,7 +2425,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q02",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -2453,7 +2453,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q03",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦代速亡原因",
     "type": "mc",
     "category": "關鍵數據",
@@ -2479,7 +2479,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q04",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -2507,7 +2507,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q05",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "史實例子",
@@ -2535,7 +2535,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q06",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "mc",
     "category": "Point名速記",
@@ -2563,7 +2563,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q07",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "秦始皇統治政策",
     "type": "match",
     "category": "Point名速記",
@@ -2602,7 +2602,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q08",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "Point名速記",
@@ -2641,7 +2641,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q09",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "史實例子",
@@ -2680,7 +2680,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "qh-q10",
-    "era": "古代史：秦漢",
+    "era": "甲部：秦漢",
     "topic": "漢武帝統治政策",
     "type": "match",
     "category": "史實例子",
@@ -2719,7 +2719,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-01",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "人物制度",
@@ -2746,7 +2746,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-02",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "關鍵數據",
@@ -2773,7 +2773,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-03",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "史實例子",
@@ -2800,7 +2800,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-04",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "概念辨析",
@@ -2827,7 +2827,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-05",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "史實例子",
@@ -2854,7 +2854,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-06",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -2880,7 +2880,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-07",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "人物制度",
@@ -2906,7 +2906,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-08",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "因果影響",
@@ -2932,7 +2932,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-09",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -2958,7 +2958,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-10",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "因果影響",
@@ -2984,7 +2984,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-11",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "tf",
     "category": "概念辨析",
@@ -3005,7 +3005,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-12",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "tf",
     "category": "史實例子",
@@ -3026,7 +3026,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-13",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "tf",
     "category": "人物制度",
@@ -3046,7 +3046,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-14",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "match",
     "category": "Point名速記",
@@ -3084,7 +3084,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-15",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "match",
     "category": "人物制度",
@@ -3121,7 +3121,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-16",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "match",
     "category": "因果影響",
@@ -3158,7 +3158,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q01",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "關鍵數據",
@@ -3185,7 +3185,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q02",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "史實例子",
@@ -3212,7 +3212,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q03",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "mc",
     "category": "人物制度",
@@ -3239,7 +3239,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q04",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -3266,7 +3266,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q05",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "mc",
     "category": "史實例子",
@@ -3293,7 +3293,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q06",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "王莽篡漢",
     "type": "match",
     "category": "關鍵數據",
@@ -3331,7 +3331,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q07",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "match",
     "category": "人物制度",
@@ -3369,7 +3369,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wm-q08",
-    "era": "古代史：王莽與東漢戚宦",
+    "era": "甲部：王莽與東漢戚宦",
     "topic": "東漢戚宦相爭",
     "type": "match",
     "category": "史實例子",
@@ -3407,7 +3407,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-01",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化背景",
@@ -3434,7 +3434,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-02",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化背景",
@@ -3461,7 +3461,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-03",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -3492,7 +3492,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-04",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -3522,7 +3522,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-05",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -3553,7 +3553,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-06",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -3583,7 +3583,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-07",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "士族萌芽",
@@ -3609,7 +3609,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-08",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "東晉士族興起",
@@ -3637,7 +3637,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-09",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "東晉士族政治利弊",
@@ -3660,7 +3660,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-10",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "南朝士族沒落",
@@ -3687,7 +3687,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-11",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "南朝士族沒落",
@@ -3714,7 +3714,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-12",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "士庶分野",
@@ -3739,7 +3739,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-13",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "tf",
     "category": "漢化政策與成敗",
@@ -3760,7 +3760,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-14",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "tf",
     "category": "漢化背景",
@@ -3781,7 +3781,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-15",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "tf",
     "category": "南朝士族沒落",
@@ -3801,7 +3801,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-16",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "tf",
     "category": "東晉士族政治利弊",
@@ -3818,7 +3818,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-17",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "match",
     "category": "漢化政策與成敗",
@@ -3860,7 +3860,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-18",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "match",
     "category": "漢化政策與成敗",
@@ -3898,7 +3898,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-19",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "match",
     "category": "東晉士族興起",
@@ -3937,7 +3937,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-20",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "match",
     "category": "南朝士族沒落",
@@ -3975,7 +3975,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q01",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -4003,7 +4003,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q02",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -4031,7 +4031,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q03",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "mc",
     "category": "漢化政策與成敗",
@@ -4058,7 +4058,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q04",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "士族萌芽",
@@ -4085,7 +4085,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q05",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "mc",
     "category": "士庶分野",
@@ -4112,7 +4112,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q06",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "北魏孝文帝漢化",
     "type": "match",
     "category": "漢化政策與成敗",
@@ -4151,7 +4151,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q07",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "match",
     "category": "東晉士族興起",
@@ -4190,7 +4190,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "wj-q08",
-    "era": "古代史：魏晉南北朝",
+    "era": "甲部：魏晉南北朝",
     "topic": "東晉南朝士族寒門",
     "type": "match",
     "category": "東晉士族政治利弊",
@@ -4228,7 +4228,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-01",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "人物制度",
@@ -4257,7 +4257,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-02",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "關鍵數據",
@@ -4285,7 +4285,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-03",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "史實例子",
@@ -4313,7 +4313,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-04",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "人物制度",
@@ -4340,7 +4340,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-05",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "概念辨析",
@@ -4368,7 +4368,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-06",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "史實例子",
@@ -4395,7 +4395,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-07",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "mc",
     "category": "人物制度",
@@ -4425,7 +4425,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-08",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "mc",
     "category": "關鍵數據",
@@ -4453,7 +4453,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-09",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "mc",
     "category": "關鍵數據",
@@ -4481,7 +4481,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-10",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "mc",
     "category": "史實例子",
@@ -4510,7 +4510,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-11",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "type": "mc",
     "category": "關鍵數據",
@@ -4537,7 +4537,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-12",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "type": "mc",
     "category": "史實例子",
@@ -4564,7 +4564,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-13",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "隋唐三朝比較與晚年失政",
     "type": "mc",
     "category": "因果影響",
@@ -4593,7 +4593,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-14",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "type": "mc",
     "category": "關鍵數據",
@@ -4622,7 +4622,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-15",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "type": "mc",
     "category": "因果影響",
@@ -4651,7 +4651,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-16",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "type": "mc",
     "category": "概念辨析",
@@ -4681,7 +4681,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-17",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "type": "mc",
     "category": "史實例子",
@@ -4710,7 +4710,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-18",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "type": "mc",
     "category": "關鍵數據",
@@ -4736,7 +4736,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-19",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "tf",
     "category": "概念辨析",
@@ -4757,7 +4757,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-20",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "tf",
     "category": "史實例子",
@@ -4779,7 +4779,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-21",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "type": "tf",
     "category": "概念辨析",
@@ -4800,7 +4800,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-22",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "type": "tf",
     "category": "概念辨析",
@@ -4822,7 +4822,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-23",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "type": "tf",
     "category": "關鍵數據",
@@ -4844,7 +4844,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-24",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "type": "tf",
     "category": "因果影響",
@@ -4864,7 +4864,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-25",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "match",
     "category": "人物制度",
@@ -4903,7 +4903,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-26",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "match",
     "category": "人物制度",
@@ -4943,7 +4943,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-27",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "type": "match",
     "category": "人物制度",
@@ -4981,7 +4981,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-28",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "隋唐三朝比較與晚年失政",
     "type": "match",
     "category": "概念辨析",
@@ -5019,7 +5019,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-29",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "type": "match",
     "category": "概念辨析",
@@ -5059,7 +5059,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-30",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "type": "match",
     "category": "史實例子",
@@ -5097,7 +5097,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q01",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "mc",
     "category": "人物制度",
@@ -5125,7 +5125,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q02",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "mc",
     "category": "關鍵數據",
@@ -5153,7 +5153,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q03",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "mc",
     "category": "史實例子",
@@ -5180,7 +5180,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q04",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開元之治",
     "type": "mc",
     "category": "史實例子",
@@ -5208,7 +5208,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q05",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂背景",
     "type": "mc",
     "category": "關鍵數據",
@@ -5236,7 +5236,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q06",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "type": "mc",
     "category": "人物制度",
@@ -5264,7 +5264,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q07",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "開皇之治",
     "type": "match",
     "category": "史實例子",
@@ -5303,7 +5303,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q08",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "貞觀之治",
     "type": "match",
     "category": "史實例子",
@@ -5342,7 +5342,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q09",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "安史之亂影響與唐代衰亡",
     "type": "match",
     "category": "史實例子",
@@ -5381,7 +5381,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "st-q10",
-    "era": "古代史：隋唐",
+    "era": "甲部：隋唐",
     "topic": "唐代延祚原因",
     "type": "match",
     "category": "史實例子",
@@ -5419,7 +5419,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-01",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "type": "mc",
     "category": "背景",
@@ -5448,7 +5448,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-02",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "type": "mc",
     "category": "背景",
@@ -5476,7 +5476,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-03",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "type": "match",
     "category": "背景",
@@ -5513,7 +5513,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-04",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "政治",
@@ -5541,7 +5541,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-05",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "政治",
@@ -5568,7 +5568,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-06",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "政治",
@@ -5596,7 +5596,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-07",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "政治",
@@ -5624,7 +5624,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-08",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "tf",
     "category": "軍事",
@@ -5645,7 +5645,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-09",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "軍事",
@@ -5673,7 +5673,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-10",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "軍事",
@@ -5700,7 +5700,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-11",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "match",
     "category": "政治",
@@ -5738,7 +5738,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-12",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "tf",
     "category": "軍事",
@@ -5759,7 +5759,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-13",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "mc",
     "category": "政治",
@@ -5787,7 +5787,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-14",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "match",
     "category": "政治",
@@ -5826,7 +5826,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-15",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "mc",
     "category": "軍事",
@@ -5855,7 +5855,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-16",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "mc",
     "category": "軍事",
@@ -5883,7 +5883,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-17",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "tf",
     "category": "政治",
@@ -5903,7 +5903,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-18",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "match",
     "category": "影響",
@@ -5942,7 +5942,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q01",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "type": "mc",
     "category": "概念",
@@ -5969,7 +5969,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q02",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "政治",
@@ -5997,7 +5997,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q03",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "mc",
     "category": "政治",
@@ -6025,7 +6025,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q04",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "mc",
     "category": "軍事",
@@ -6054,7 +6054,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q05",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋中央集權",
     "type": "mc",
     "category": "軍事",
@@ -6081,7 +6081,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q06",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "match",
     "category": "政治",
@@ -6119,7 +6119,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q07",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "北宋君主集權",
     "type": "match",
     "category": "政治",
@@ -6158,7 +6158,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "sg-q08",
-    "era": "古代史：兩宋",
+    "era": "甲部：兩宋",
     "topic": "宋代集權背景",
     "type": "match",
     "category": "背景",
@@ -6197,7 +6197,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-01",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "元代中央集權背景",
     "type": "mc",
     "category": "政治",
@@ -6220,7 +6220,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-02",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "元代中央集權背景",
     "type": "mc",
     "category": "社會",
@@ -6243,7 +6243,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-03",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "政治",
@@ -6271,7 +6271,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-04",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "政治",
@@ -6299,7 +6299,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-05",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "社會",
@@ -6327,7 +6327,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-06",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "政治",
@@ -6355,7 +6355,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-07",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "軍事",
@@ -6383,7 +6383,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-08",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "經濟",
@@ -6411,7 +6411,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-09",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "政治",
@@ -6439,7 +6439,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-10",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "地方監察制度",
     "type": "mc",
     "category": "政治",
@@ -6467,7 +6467,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-11",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "tf",
     "category": "政治",
@@ -6489,7 +6489,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-12",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "tf",
     "category": "政治",
@@ -6511,7 +6511,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-13",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "tf",
     "category": "政治",
@@ -6533,7 +6533,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-14",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "match",
     "category": "軍事",
@@ -6572,7 +6572,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-15",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "match",
     "category": "政治",
@@ -6611,7 +6611,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-16",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "地方監察制度",
     "type": "match",
     "category": "政治",
@@ -6650,7 +6650,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-q01",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "元代中央集權背景",
     "type": "mc",
     "category": "政治",
@@ -6674,7 +6674,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-q02",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "政治",
@@ -6703,7 +6703,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-q03",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "經濟",
@@ -6732,7 +6732,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-q04",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "mc",
     "category": "軍事",
@@ -6761,7 +6761,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-q05",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "元代中央集權背景",
     "type": "match",
     "category": "社會",
@@ -6796,7 +6796,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "yn-q06",
-    "era": "古代史：元代",
+    "era": "甲部：元代",
     "topic": "行中書省制度",
     "type": "match",
     "category": "政治",
@@ -6836,7 +6836,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-01",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "人物制度",
@@ -6864,7 +6864,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-02",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "關鍵數據",
@@ -6892,7 +6892,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-03",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "因果影響",
@@ -6920,7 +6920,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-04",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "史實例子",
@@ -6947,7 +6947,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-05",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "人物制度",
@@ -6974,7 +6974,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-06",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "概念辨析",
@@ -7002,7 +7002,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-07",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "tf",
     "category": "概念辨析",
@@ -7023,7 +7023,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-08",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "tf",
     "category": "史實例子",
@@ -7045,7 +7045,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-09",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "match",
     "category": "史實例子",
@@ -7084,7 +7084,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-10",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "match",
     "category": "人物制度",
@@ -7122,7 +7122,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-11",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "人物制度",
@@ -7150,7 +7150,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-12",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "因果影響",
@@ -7179,7 +7179,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-13",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "關鍵數據",
@@ -7207,7 +7207,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-14",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "人物制度",
@@ -7235,7 +7235,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-15",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "史實例子",
@@ -7263,7 +7263,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-16",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "概念辨析",
@@ -7290,7 +7290,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-17",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "tf",
     "category": "人物制度",
@@ -7311,7 +7311,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-18",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "tf",
     "category": "史實例子",
@@ -7332,7 +7332,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-19",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "match",
     "category": "史實例子",
@@ -7371,7 +7371,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-20",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "match",
     "category": "概念辨析",
@@ -7410,7 +7410,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-21",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "關鍵數據",
@@ -7439,7 +7439,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-22",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "史實例子",
@@ -7468,7 +7468,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-23",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "史實例子",
@@ -7496,7 +7496,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-24",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "概念辨析",
@@ -7524,7 +7524,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-25",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "人物制度",
@@ -7552,7 +7552,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-26",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "因果影響",
@@ -7580,7 +7580,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-27",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "tf",
     "category": "概念辨析",
@@ -7601,7 +7601,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-28",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "tf",
     "category": "史實例子",
@@ -7623,7 +7623,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-29",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "match",
     "category": "概念辨析",
@@ -7662,7 +7662,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-30",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "match",
     "category": "史實例子",
@@ -7701,7 +7701,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q01",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "關鍵數據",
@@ -7729,7 +7729,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q02",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "mc",
     "category": "人物制度",
@@ -7757,7 +7757,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q03",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "人物制度",
@@ -7785,7 +7785,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q04",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "mc",
     "category": "關鍵數據",
@@ -7813,7 +7813,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q05",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "史實例子",
@@ -7841,7 +7841,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q06",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "mc",
     "category": "人物制度",
@@ -7869,7 +7869,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q07",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "明代君主集權",
     "type": "match",
     "category": "史實例子",
@@ -7908,7 +7908,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q08",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清代君主集權",
     "type": "match",
     "category": "史實例子",
@@ -7947,7 +7947,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q09",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "match",
     "category": "史實例子",
@@ -7986,7 +7986,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "mq-q10",
-    "era": "古代史：明清",
+    "era": "甲部：明清",
     "topic": "清初民族政策",
     "type": "match",
     "category": "史實例子",
@@ -8025,7 +8025,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-01",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -8053,7 +8053,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-02",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "人物制度",
@@ -8081,7 +8081,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-03",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -8109,7 +8109,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-04",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -8137,7 +8137,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-05",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "因果影響",
@@ -8164,7 +8164,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-06",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "人物制度",
@@ -8191,7 +8191,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-07",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "tf",
     "category": "概念辨析",
@@ -8213,7 +8213,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-08",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "tf",
     "category": "人物制度",
@@ -8235,7 +8235,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-09",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "match",
     "category": "人物制度",
@@ -8274,7 +8274,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-10",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "match",
     "category": "因果影響",
@@ -8313,7 +8313,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-11",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
@@ -8340,7 +8340,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-12",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
@@ -8367,7 +8367,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-13",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
@@ -8394,7 +8394,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-14",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "人物制度",
@@ -8421,7 +8421,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-15",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
@@ -8448,7 +8448,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-16",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
@@ -8475,7 +8475,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-17",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "tf",
     "category": "概念辨析",
@@ -8496,7 +8496,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-18",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "tf",
     "category": "史實例子",
@@ -8516,7 +8516,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-19",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "match",
     "category": "人物制度",
@@ -8554,7 +8554,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-20",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "match",
     "category": "因果影響",
@@ -8592,7 +8592,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-21",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -8618,7 +8618,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-22",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -8645,7 +8645,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-23",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -8671,7 +8671,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-24",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "人物制度",
@@ -8698,7 +8698,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-25",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "因果影響",
@@ -8725,7 +8725,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-26",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -8754,7 +8754,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-27",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "因果影響",
@@ -8783,7 +8783,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-28",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -8810,7 +8810,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-29",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "tf",
     "category": "概念辨析",
@@ -8831,7 +8831,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-30",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "tf",
     "category": "史實例子",
@@ -8852,7 +8852,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-31",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "match",
     "category": "人物制度",
@@ -8889,7 +8889,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-32",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "match",
     "category": "史實例子",
@@ -8928,7 +8928,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-33",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "mc",
     "category": "史實例子",
@@ -8955,7 +8955,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-34",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "mc",
     "category": "史實例子",
@@ -8982,7 +8982,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-35",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "mc",
     "category": "關鍵數據",
@@ -9008,7 +9008,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-36",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "mc",
     "category": "人物制度",
@@ -9034,7 +9034,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-37",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "tf",
     "category": "概念辨析",
@@ -9055,7 +9055,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-38",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "tf",
     "category": "因果影響",
@@ -9075,7 +9075,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-39",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "match",
     "category": "史實例子",
@@ -9113,7 +9113,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-40",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "match",
     "category": "概念辨析",
@@ -9150,7 +9150,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q01",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -9178,7 +9178,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q02",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
@@ -9206,7 +9206,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q03",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "mc",
     "category": "史實例子",
@@ -9233,7 +9233,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q04",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -9261,7 +9261,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q05",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "mc",
     "category": "Point名速記",
@@ -9288,7 +9288,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q06",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "mc",
     "category": "史實例子",
@@ -9315,7 +9315,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q07",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "鴉片戰爭",
     "type": "match",
     "category": "Point名速記",
@@ -9354,7 +9354,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q08",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "英法聯軍之役",
     "type": "match",
     "category": "Point名速記",
@@ -9393,7 +9393,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q09",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "中日甲午戰爭",
     "type": "match",
     "category": "Point名速記",
@@ -9431,7 +9431,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq1-q10",
-    "era": "近代史：晚清（上）",
+    "era": "乙部：晚清（上）",
     "topic": "列強劃分勢力範圍與門戶開放",
     "type": "match",
     "category": "史實例子",
@@ -9470,7 +9470,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-01",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "史實例子",
@@ -9497,7 +9497,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-02",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "因果影響",
@@ -9524,7 +9524,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-03",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
@@ -9552,7 +9552,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-04",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "人物制度",
@@ -9579,7 +9579,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-05",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "因果影響",
@@ -9607,7 +9607,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-06",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "概念辨析",
@@ -9635,7 +9635,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-07",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "tf",
     "category": "概念辨析",
@@ -9656,7 +9656,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-08",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "tf",
     "category": "關鍵數據",
@@ -9678,7 +9678,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-09",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "match",
     "category": "因果影響",
@@ -9717,7 +9717,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-10",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "match",
     "category": "人物制度",
@@ -9756,7 +9756,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-11",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "人物制度",
@@ -9783,7 +9783,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-12",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "關鍵數據",
@@ -9812,7 +9812,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-13",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "史實例子",
@@ -9841,7 +9841,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-14",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "關鍵數據",
@@ -9869,7 +9869,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-15",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "史實例子",
@@ -9896,7 +9896,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-16",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "概念辨析",
@@ -9923,7 +9923,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-17",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "tf",
     "category": "史實例子",
@@ -9945,7 +9945,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-18",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "tf",
     "category": "概念辨析",
@@ -9966,7 +9966,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-19",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "match",
     "category": "人物制度",
@@ -10005,7 +10005,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-20",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "match",
     "category": "史實例子",
@@ -10043,7 +10043,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-21",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "史實例子",
@@ -10071,7 +10071,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-22",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "人物制度",
@@ -10100,7 +10100,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-23",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "關鍵數據",
@@ -10129,7 +10129,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-24",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "史實例子",
@@ -10158,7 +10158,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-25",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "因果影響",
@@ -10187,7 +10187,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-26",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "人物制度",
@@ -10215,7 +10215,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-27",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "tf",
     "category": "史實例子",
@@ -10238,7 +10238,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-28",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "tf",
     "category": "史實例子",
@@ -10260,7 +10260,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-29",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "match",
     "category": "因果影響",
@@ -10300,7 +10300,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-30",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "match",
     "category": "人物制度",
@@ -10339,7 +10339,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-31",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "人物制度",
@@ -10368,7 +10368,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-32",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
@@ -10396,7 +10396,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-33",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
@@ -10422,7 +10422,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-34",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "因果影響",
@@ -10450,7 +10450,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-35",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "史實例子",
@@ -10476,7 +10476,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-36",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
@@ -10499,7 +10499,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-37",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "tf",
     "category": "概念辨析",
@@ -10519,7 +10519,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-38",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "tf",
     "category": "概念辨析",
@@ -10541,7 +10541,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-39",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "match",
     "category": "人物制度",
@@ -10581,7 +10581,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-40",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "match",
     "category": "因果影響",
@@ -10615,7 +10615,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q01",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "關鍵數據",
@@ -10644,7 +10644,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q02",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "mc",
     "category": "史實例子",
@@ -10672,7 +10672,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q03",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "史實例子",
@@ -10700,7 +10700,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q04",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "mc",
     "category": "Point名速記",
@@ -10729,7 +10729,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q05",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "mc",
     "category": "史實例子",
@@ -10757,7 +10757,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q06",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "mc",
     "category": "關鍵數據",
@@ -10785,7 +10785,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q07",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "八國聯軍之役",
     "type": "match",
     "category": "Point名速記",
@@ -10825,7 +10825,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q08",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "洋務運動",
     "type": "match",
     "category": "Point名速記",
@@ -10865,7 +10865,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q09",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "維新運動",
     "type": "match",
     "category": "Point名速記",
@@ -10906,7 +10906,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "lq2-q10",
-    "era": "近代史：晚清（下）",
+    "era": "乙部：晚清（下）",
     "topic": "辛亥革命",
     "type": "match",
     "category": "Point名速記",
@@ -10945,7 +10945,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-01",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "mc",
     "category": "史實記憶",
@@ -10974,7 +10974,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-02",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "mc",
     "category": "制度演變",
@@ -11003,7 +11003,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-03",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "mc",
     "category": "史實記憶",
@@ -11032,7 +11032,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-04",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗原因",
     "type": "mc",
     "category": "因果分析",
@@ -11058,7 +11058,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-05",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗原因",
     "type": "mc",
     "category": "數據史實",
@@ -11084,7 +11084,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-06",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "mc",
     "category": "史實記憶",
@@ -11112,7 +11112,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-07",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "mc",
     "category": "數據史實",
@@ -11139,7 +11139,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-08",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動背景",
     "type": "mc",
     "category": "因果分析",
@@ -11166,7 +11166,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-09",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "type": "mc",
     "category": "史實記憶",
@@ -11193,7 +11193,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-10",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "type": "mc",
     "category": "歷史評價",
@@ -11220,7 +11220,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-11",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "tf",
     "category": "概念辨析",
@@ -11241,7 +11241,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-12",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "tf",
     "category": "史實記憶",
@@ -11262,7 +11262,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-13",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "type": "tf",
     "category": "歷史評價",
@@ -11283,7 +11283,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-14",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "match",
     "category": "時序配對",
@@ -11323,7 +11323,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-15",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "match",
     "category": "史實記憶",
@@ -11361,7 +11361,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-16",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "type": "match",
     "category": "人物配對",
@@ -11399,7 +11399,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q01",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "mc",
     "category": "數據史實",
@@ -11427,7 +11427,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q02",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗原因",
     "type": "mc",
     "category": "數據史實",
@@ -11454,7 +11454,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q03",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "mc",
     "category": "數據史實",
@@ -11482,7 +11482,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q04",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動背景",
     "type": "mc",
     "category": "史實記憶",
@@ -11510,7 +11510,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q05",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "五四運動經過與影響",
     "type": "mc",
     "category": "數據史實",
@@ -11538,7 +11538,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q06",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "match",
     "category": "人物配對",
@@ -11577,7 +11577,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q07",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱稱帝失敗影響與軍閥割據",
     "type": "match",
     "category": "地理配對",
@@ -11616,7 +11616,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "eroc-q08",
-    "era": "近代史：民初政局",
+    "era": "乙部：民初政局",
     "topic": "袁世凱帝制運動始末",
     "type": "match",
     "category": "時序配對",
@@ -11655,7 +11655,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-01",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
@@ -11685,7 +11685,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-02",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "人物制度",
@@ -11715,7 +11715,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-03",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
@@ -11745,7 +11745,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-04",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "因果影響",
@@ -11775,7 +11775,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-05",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "史實例子",
@@ -11801,7 +11801,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-06",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
@@ -11827,7 +11827,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-07",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "史實例子",
@@ -11857,7 +11857,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-08",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "人物制度",
@@ -11884,7 +11884,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-09",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -11907,7 +11907,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-10",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "人物制度",
@@ -11936,7 +11936,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-11",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -11966,7 +11966,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-12",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -11996,7 +11996,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-13",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "因果影響",
@@ -12026,7 +12026,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-14",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -12055,7 +12055,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-15",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -12084,7 +12084,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-16",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "人物制度",
@@ -12107,7 +12107,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-17",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "史實例子",
@@ -12134,7 +12134,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-18",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "概念辨析",
@@ -12162,7 +12162,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-19",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "關鍵數據",
@@ -12188,7 +12188,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-20",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "人物制度",
@@ -12217,7 +12217,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-21",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "關鍵數據",
@@ -12246,7 +12246,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-22",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "史實例子",
@@ -12275,7 +12275,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-23",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "因果影響",
@@ -12304,7 +12304,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-24",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "因果影響",
@@ -12333,7 +12333,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-25",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "tf",
     "category": "概念辨析",
@@ -12357,7 +12357,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-26",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "tf",
     "category": "史實例子",
@@ -12377,7 +12377,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-27",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "tf",
     "category": "概念辨析",
@@ -12401,7 +12401,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-28",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "tf",
     "category": "史實例子",
@@ -12424,7 +12424,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-29",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "tf",
     "category": "概念辨析",
@@ -12448,7 +12448,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-30",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "tf",
     "category": "因果影響",
@@ -12472,7 +12472,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-31",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "tf",
     "category": "概念辨析",
@@ -12495,7 +12495,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-32",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "tf",
     "category": "史實例子",
@@ -12515,7 +12515,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-33",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "match",
     "category": "人物制度",
@@ -12556,7 +12556,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-34",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "match",
     "category": "史實例子",
@@ -12593,7 +12593,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-35",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "match",
     "category": "史實例子",
@@ -12633,7 +12633,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-36",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "match",
     "category": "史實例子",
@@ -12673,7 +12673,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-37",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "match",
     "category": "史實例子",
@@ -12714,7 +12714,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-38",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "match",
     "category": "人物制度",
@@ -12754,7 +12754,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-39",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "match",
     "category": "史實例子",
@@ -12791,7 +12791,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-40",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "match",
     "category": "因果影響",
@@ -12831,7 +12831,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q01",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "關鍵數據",
@@ -12859,7 +12859,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q02",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "mc",
     "category": "史實例子",
@@ -12886,7 +12886,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q03",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "史實例子",
@@ -12914,7 +12914,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q04",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "mc",
     "category": "關鍵數據",
@@ -12942,7 +12942,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q05",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "關鍵數據",
@@ -12970,7 +12970,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q06",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "mc",
     "category": "史實例子",
@@ -12997,7 +12997,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q07",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共分合",
     "type": "match",
     "category": "Point名速記",
@@ -13036,7 +13036,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q08",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "抗日戰爭",
     "type": "match",
     "category": "Point名速記",
@@ -13075,7 +13075,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q09",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "match",
     "category": "Point名速記",
@@ -13115,7 +13115,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "roc-q10",
-    "era": "近代史：民國",
+    "era": "乙部：民國",
     "topic": "國共內戰",
     "type": "match",
     "category": "史實例子",
@@ -13153,7 +13153,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-01",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "關鍵數據",
@@ -13182,7 +13182,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-02",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "史實例子",
@@ -13209,7 +13209,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-03",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "人物制度",
@@ -13237,7 +13237,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-04",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "關鍵數據",
@@ -13265,7 +13265,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-05",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "史實例子",
@@ -13291,7 +13291,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-06",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "關鍵數據",
@@ -13321,7 +13321,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-07",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "史實例子",
@@ -13351,7 +13351,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-08",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "因果影響",
@@ -13381,7 +13381,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-09",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
@@ -13411,7 +13411,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-10",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "人物制度",
@@ -13441,7 +13441,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-11",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
@@ -13471,7 +13471,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-12",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "人物制度",
@@ -13501,7 +13501,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-13",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
@@ -13531,7 +13531,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-14",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "關鍵數據",
@@ -13558,7 +13558,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-15",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "因果影響",
@@ -13585,7 +13585,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-16",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "概念辨析",
@@ -13613,7 +13613,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-17",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "人物制度",
@@ -13641,7 +13641,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-18",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "史實例子",
@@ -13670,7 +13670,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-19",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "概念辨析",
@@ -13699,7 +13699,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-20",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "人物制度",
@@ -13728,7 +13728,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-21",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "因果影響",
@@ -13757,7 +13757,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-22",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "史實例子",
@@ -13787,7 +13787,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-23",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "關鍵數據",
@@ -13817,7 +13817,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-24",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "因果影響",
@@ -13843,7 +13843,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-25",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "tf",
     "category": "概念辨析",
@@ -13865,7 +13865,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-26",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "tf",
     "category": "人物制度",
@@ -13889,7 +13889,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-27",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "tf",
     "category": "關鍵數據",
@@ -13910,7 +13910,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-28",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "tf",
     "category": "概念辨析",
@@ -13934,7 +13934,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-29",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "tf",
     "category": "關鍵數據",
@@ -13955,7 +13955,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-30",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "tf",
     "category": "史實例子",
@@ -13979,7 +13979,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-31",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "tf",
     "category": "人物制度",
@@ -14001,7 +14001,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-32",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "tf",
     "category": "史實例子",
@@ -14025,7 +14025,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-33",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "match",
     "category": "史實例子",
@@ -14065,7 +14065,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-34",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "match",
     "category": "人物制度",
@@ -14104,7 +14104,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-35",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "match",
     "category": "概念辨析",
@@ -14145,7 +14145,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-36",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "match",
     "category": "人物制度",
@@ -14186,7 +14186,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-37",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "match",
     "category": "史實例子",
@@ -14224,7 +14224,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-38",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "match",
     "category": "人物制度",
@@ -14264,7 +14264,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-39",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "match",
     "category": "史實例子",
@@ -14305,7 +14305,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-40",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "match",
     "category": "關鍵數據",
@@ -14345,7 +14345,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q01",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "關鍵數據",
@@ -14373,7 +14373,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q02",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "mc",
     "category": "史實例子",
@@ -14402,7 +14402,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q03",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "史實例子",
@@ -14431,7 +14431,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q04",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "mc",
     "category": "關鍵數據",
@@ -14459,7 +14459,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q05",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "Point名速記",
@@ -14487,7 +14487,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q06",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "mc",
     "category": "史實例子",
@@ -14515,7 +14515,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q07",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "社會主義建設",
     "type": "match",
     "category": "Point名速記",
@@ -14555,7 +14555,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q08",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "文化大革命",
     "type": "match",
     "category": "史實例子",
@@ -14594,7 +14594,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q09",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "match",
     "category": "Point名速記",
@@ -14634,7 +14634,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "prc-q10",
-    "era": "近代史：新中國",
+    "era": "乙部：新中國",
     "topic": "改革開放",
     "type": "match",
     "category": "Point名速記",
@@ -14674,7 +14674,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-01",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "mc",
     "category": "中蘇關係",
@@ -14704,7 +14704,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-02",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "mc",
     "category": "中蘇關係",
@@ -14732,7 +14732,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-03",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "mc",
     "category": "中美關係",
@@ -14757,7 +14757,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-04",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "mc",
     "category": "亞拉非關係",
@@ -14783,7 +14783,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-05",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "type": "mc",
     "category": "中蘇關係",
@@ -14812,7 +14812,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-06",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "type": "mc",
     "category": "中蘇關係",
@@ -14840,7 +14840,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-07",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "type": "mc",
     "category": "中蘇關係",
@@ -14868,7 +14868,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-08",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "type": "mc",
     "category": "中美關係",
@@ -14897,7 +14897,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-09",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "type": "mc",
     "category": "亞拉非關係",
@@ -14922,7 +14922,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-10",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "type": "mc",
     "category": "中蘇／中俄關係",
@@ -14947,7 +14947,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-11",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "tf",
     "category": "中蘇關係",
@@ -14967,7 +14967,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-12",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "type": "tf",
     "category": "中美關係",
@@ -14986,7 +14986,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-13",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "type": "tf",
     "category": "中日關係",
@@ -15005,7 +15005,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-14",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "type": "match",
     "category": "中蘇關係",
@@ -15043,7 +15043,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-15",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "type": "match",
     "category": "中美關係",
@@ -15079,7 +15079,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-16",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "type": "match",
     "category": "中日關係",
@@ -15115,7 +15115,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-q01",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "mc",
     "category": "亞拉非關係",
@@ -15142,7 +15142,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-q02",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "type": "mc",
     "category": "中美關係",
@@ -15171,7 +15171,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-q03",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "文革後期",
     "type": "mc",
     "category": "中美關係",
@@ -15199,7 +15199,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-q04",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "對外開放時期",
     "type": "mc",
     "category": "中蘇／中俄關係",
@@ -15225,7 +15225,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-q05",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "一邊倒時期",
     "type": "match",
     "category": "外交概念",
@@ -15264,7 +15264,7 @@ window.BUILTIN_QUESTIONS = [
   },
   {
     "id": "fr-q06",
-    "era": "近代史：新中國對外關係",
+    "era": "乙部：新中國對外關係",
     "topic": "外交孤立時期",
     "type": "match",
     "category": "中蘇關係",

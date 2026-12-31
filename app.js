@@ -6,15 +6,18 @@
     CUSTOM_BANK: 'dse_chist_custom_bank_v1',
     REMOVED_IDS: 'dse_chist_removed_ids_v1',
     PROGRESS: 'dse_chist_progress_v1',
-    DRILL_STATE: 'dse_chist_drill_state_v7'
+    DRILL_STATE: 'dse_chist_drill_state_v7',
+    SAVED_EXAMPLES: 'dse_chist_saved_examples_v8'
   };
 
   // ---------- State ----------
   let questions = [];
   let flashcards = [];
   let examDrills = [];
+  let examples = [];
   let progress = loadProgress();
   let drillUserState = loadDrillUserState();
+  let savedExampleIds = loadSavedExamples();
 
   let currentTopicFilter = 'all';
   let fcKindFilter = 'all';
@@ -28,11 +31,25 @@
   let drillEraFilter = 'all';
   let drillSession = null; // { list, index, modeLabel, freeMode }
 
+  // Pure Historical Examples Vault UI state (v8)
+  let exFilter = 'all';
+  let exEraFilter = 'all';
+  let exMaskMode = false;
+  let lastActiveTab = 'home';
+
+  // Full Paper 1 Mock Exam state (v10)
+  let mockPaper = null;
+  let mockStep = 0; // 0: 1A, 1: 1B, 2: 2A (3 choose 1), 3: 2B (3 choose 1)
+  let mockRemainingSec = 135 * 60;
+  let mockTimerPaused = false;
+  let mockTimerInterval = null;
+
   // ---------- Init ----------
   function init() {
     loadQuestions();
     loadFlashcards();
     loadExamDrills();
+    loadExamples();
     registerSW();
     bindEvents();
     renderAll();
@@ -75,6 +92,23 @@
 
   function saveProgress() {
     localStorage.setItem(STORAGE_KEYS.PROGRESS, JSON.stringify(progress));
+  }
+
+  function loadSavedExamples() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.SAVED_EXAMPLES);
+      return raw ? JSON.parse(raw) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveSavedExamples() {
+    localStorage.setItem(STORAGE_KEYS.SAVED_EXAMPLES, JSON.stringify(savedExampleIds));
+  }
+
+  function loadExamples() {
+    examples = Array.isArray(window.BUILTIN_EXAMPLES) ? window.BUILTIN_EXAMPLES.slice() : [];
   }
 
   function loadDrillUserState() {
@@ -286,13 +320,14 @@
     renderTopics();
     renderMistakes();
     renderManage();
+    renderExamplesTab();
   }
 
   function renderHeader() {
     const d = new Date();
     const weekdays = ['日', '一', '二', '三', '四', '五', '六'];
     document.getElementById('headerDate').textContent =
-      `${d.getMonth() + 1}月${d.getDate()}日（星期${weekdays[d.getDay()]}）· HKDSE 中國歷史`;
+      `${d.getMonth() + 1}月${d.getDate()}日（星期${weekdays[d.getDay()]}）· 試卷一（歷代發展）`;
     const streak = computeStreak();
     document.getElementById('streakCount').textContent = streak;
   }
@@ -316,7 +351,7 @@
       dailyTag.textContent = '今日挑戰';
       dailyProgText.textContent = `0 / ${Math.min(10, questions.length)} 題`;
       dailyProgBar.style.width = '0%';
-      dailyHeroDesc.textContent = '完整涵蓋甲部（西周至明清）及乙部（晚清至新中國及對外關係）共 14 大時期核心考點與必背史例，3 分鐘輕鬆溫習。';
+      dailyHeroDesc.textContent = '對應考評局試卷一（歷代發展）：涵蓋甲部（上古至十九世紀中葉）及乙部（十九世紀中葉至二十世紀末）共 14 大時期核心考點與必背史例。';
       btnStartDaily.textContent = '開始今日十題';
     }
 
@@ -372,6 +407,12 @@
     document.getElementById('homeDrillSub').textContent =
       `含 ${predictCnt} 題 2027 預測 · 已掌握 ${drillMastered} / ${examDrills.length} 題`;
 
+    const exSavedCount = savedExampleIds.filter((id) => examples.some((e) => e.id === id)).length;
+    const homeExSub = document.getElementById('homeExSub');
+    if (homeExSub) {
+      homeExSub.textContent = `只收錄數據・條約・人物・制度 · 共 ${examples.length} 條（已收藏 ${exSavedCount}）`;
+    }
+
     const drillBadge = document.getElementById('navDrillBadge');
     if (drillReviewCount > 0) {
       drillBadge.textContent = drillReviewCount > 99 ? '99+' : drillReviewCount;
@@ -416,8 +457,10 @@
       if (drillFilter === 'predict2027' && d.sourceType !== 'predict2027') return false;
       if (drillFilter === 'pastpaper' && d.sourceType !== 'pastpaper') return false;
       if (drillFilter === 'p1' && (d.priority || 3) !== 1) return false;
-      if (drillFilter === 'secA' && d.section !== '甲部古代史') return false;
-      if (drillFilter === 'secB' && d.section !== '乙部近代史') return false;
+      if (drillFilter === 'part1' && d.paperPart !== 'part1') return false;
+      if (drillFilter === 'part2' && d.paperPart !== 'part2') return false;
+      if (drillFilter === 'secA' && d.section !== '甲部：上古至十九世紀中葉') return false;
+      if (drillFilter === 'secB' && d.section !== '乙部：十九世紀中葉至二十世紀末') return false;
       if (drillFilter === 'review' && !reviewSet.has(d.id)) return false;
       if (drillFilter === 'unpracticed' && (masteredSet.has(d.id) || reviewSet.has(d.id) || hasDrillDraft(d.id))) return false;
 
@@ -464,6 +507,7 @@
 
     const filtered = getFilteredDrills();
     document.getElementById('drillCountInfo').textContent = `顯示 ${filtered.length} / ${examDrills.length} 題`;
+    renderMockHistoryCard();
 
     const listEl = document.getElementById('drillList');
     if (filtered.length === 0) {
@@ -485,9 +529,13 @@
 
       const card = document.createElement('div');
       card.className = `drill-card ${isPred ? 'is-predict' : 'is-pastpaper'} ${isMastered ? 'is-mastered' : ''}`;
+      const partTagHtml = d.paperPart === 'part1'
+        ? '<span class="tag tag-part1">📌 第一部分・必答</span>'
+        : '<span class="tag tag-part2">📝 第二部分・選答</span>';
       card.innerHTML = `
         <div class="drill-card-tags">
           <span class="tag ${isPred ? 'tag-predict' : 'tag-pp'}">${escapeHtml(d.sourceLabel)}</span>
+          ${partTagHtml}
           ${priorityBadgeHtml(d.priority || 2)}
           <span class="tag tag-marks">${escapeHtml(d.marks)} 分</span>
           <span class="tag tag-era">${escapeHtml(d.era)}</span>
@@ -659,61 +707,102 @@
       .replace(/[\s，。、；：「」『』（）()【】\[\].,!?:;'"\-—–\/]/g, '');
   }
 
-  function evaluateDrillAnswer(directReveal = false) {
+  function renderRubricReportHtml(res, showGeminiPrompt = true) {
+    const modeBadge = res.mode === 'gemini'
+      ? '✨ Gemini 2.5 Flash 考評局深度批改'
+      : '🤖 考評局試卷一評分準則自動批改（離線引擎）';
+    const dimsHtml = (res.dimensions || []).map((dm) => {
+      const w = dm.max > 0 ? Math.round((dm.score / dm.max) * 100) : 0;
+      return `
+        <div class="rubric-dim-row">
+          <div class="rubric-dim-head"><span>${escapeHtml(dm.name)}</span><span>${dm.score} / ${dm.max}%</span></div>
+          <div class="rubric-dim-bar"><div class="rubric-dim-fill" style="width:${w}%"></div></div>
+        </div>
+      `;
+    }).join('');
+    const strHtml = (res.strengths || []).length > 0
+      ? `<div class="rubric-section"><h4>✅ 得分亮點（優點）</h4><ul>${res.strengths.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ul></div>`
+      : '';
+    const weakHtml = (res.weaknesses || []).length > 0
+      ? `<div class="rubric-section"><h4>⚠️ 失分原因與待補史例</h4><ul>${res.weaknesses.map((w) => `<li>${escapeHtml(w)}</li>`).join('')}</ul></div>`
+      : '';
+    const errNote = res.geminiError
+      ? `<div class="muted-text small-info" style="color:#B45309;">⚠️ ${escapeHtml(res.geminiError)}</div>`
+      : '';
+    const apiTip = showGeminiPrompt && res.mode !== 'gemini'
+      ? `<div style="margin-top:8px;text-align:right;"><button class="btn btn-ghost btn-xs btn-open-key-inline">🔑 連接 Gemini API 升級深度評改（可選）</button></div>`
+      : '';
+    return `
+      <div class="rubric-mode-tag">${modeBadge}</div>
+      ${errNote}
+      <div class="rubric-top-row">
+        <div>
+          <div class="rubric-score-big">${res.score} <span>/ ${res.maxMarks} 分（${res.pct}%）</span></div>
+        </div>
+        <span class="rubric-grade-pill ${res.level.cls}">${escapeHtml(res.level.band)} · 預測 ${escapeHtml(res.level.grade)}</span>
+      </div>
+      <p style="margin:0 0 8px;font-size:13.5px;line-height:1.5;font-weight:600;">${escapeHtml(res.overallComment)}</p>
+      <div class="rubric-dims">${dimsHtml}</div>
+      ${strHtml}
+      ${weakHtml}
+      <div class="rubric-upgrade-box"><strong>🚀 升 Grade 建議：</strong>${escapeHtml(res.upgradeAdvice)}</div>
+      ${apiTip}
+    `;
+  }
+
+  async function evaluateDrillAnswer(directReveal = false) {
     if (!drillSession) return;
     const d = drillSession.list[drillSession.index];
     const userRaw = collectUserDrillAnswerText();
     const normUser = normalizeForMatch(userRaw);
 
     if (!directReveal && !normUser) {
-      showToast('先寫幾個 Point 名或關鍵詞，或按「直接展開參考」');
+      showToast('先寫幾個 Point 名或史例，或按「直接展開參考」');
       return;
     }
 
-    const points = d.modelPoints || [];
-    let hitPointCount = 0;
-    let totalKwCount = 0;
-    let matchedKwCount = 0;
-
-    const evaluated = points.map((mp) => {
-      const kws = Array.isArray(mp.keywords) ? mp.keywords : [];
-      totalKwCount += kws.length;
-      const kwStatus = kws.map((kw) => {
-        const nk = normalizeForMatch(kw);
-        const matched = Boolean(nk && normUser.includes(nk));
-        if (matched) matchedKwCount++;
-        return { kw, matched };
-      });
-      const hitThisPoint = kwStatus.some((k) => k.matched);
-      if (hitThisPoint) hitPointCount++;
-      return { mp, kwStatus, hitThisPoint };
-    });
-
     const banner = document.getElementById('drillScoreBanner');
+    const rubricEl = document.getElementById('drillRubricReport');
     banner.className = 'drill-score-banner';
 
+    let res = null;
     if (directReveal || !normUser) {
+      res = window.HkeaaAiEngine.gradeLocalHkeaa(d, '', d.marks);
       banner.classList.add('info');
       banner.innerHTML = `
-        <div class="drill-score-title">📖 參考評分框架（共 ${points.length} 個核心 Point）</div>
-        <div class="drill-score-sub">建議先口頭或用上方欄位默寫一次關鍵詞，再對照下方史例鞏固記憶。</div>
+        <div class="drill-score-title">📖 參考評分框架（共 ${(d.modelPoints || []).length} 個核心 Point · ${d.marks} 分）</div>
+        <div class="drill-score-sub">建議先用上方欄位默寫 Point 與史例，再按「AI 考評局自動批改」獲取分數與評語。</div>
       `;
+      rubricEl.classList.add('hidden');
     } else {
-      const ratio = points.length > 0 ? hitPointCount / points.length : 0;
-      banner.classList.add(ratio >= 0.7 ? 'good' : 'mid');
-      const verdict = ratio >= 0.75
-        ? '🎯 命中率極高！答題方向與史例非常準確'
-        : ratio >= 0.5
-          ? '👍 方向不錯！補齊未命中的 Point 與史例即可升 Grade'
-          : '💡 已檢出部分要點，重點背熟下方紅框遺漏的 Point 與史例';
+      const hasKey = Boolean(window.HkeaaAiEngine.getApiKey());
+      const btnCheck = document.getElementById('btnCheckDrill');
+      if (hasKey && btnCheck) {
+        btnCheck.disabled = true;
+        btnCheck.textContent = '🤖 Gemini AI 正在按考評局準則批改...';
+      }
+      try {
+        res = hasKey
+          ? await window.HkeaaAiEngine.gradeWithGemini(d, userRaw, d.marks)
+          : window.HkeaaAiEngine.gradeLocalHkeaa(d, userRaw, d.marks);
+      } finally {
+        if (btnCheck) {
+          btnCheck.disabled = false;
+          btnCheck.textContent = '🤖 AI 考評局自動批改（給分＋評語）';
+        }
+      }
+      banner.classList.add(res.pct >= 66 ? 'good' : 'mid');
       banner.innerHTML = `
-        <div class="drill-score-title">${verdict}</div>
-        <div class="drill-score-sub">命中 <strong>${hitPointCount} / ${points.length}</strong> 個核心 Point 方向 · 偵測到 <strong>${matchedKwCount} / ${totalKwCount}</strong> 個高頻關鍵詞</div>
+        <div class="drill-score-title">🤖 考評局自動批改完成：${res.score} / ${res.maxMarks} 分（${res.level.band} · 預測 ${res.level.grade}）</div>
+        <div class="drill-score-sub">命中 <strong>${res.hitPoints.length} / ${(d.modelPoints || []).length}</strong> 個核心 Point · 詳見下方四維評分及失分分析</div>
       `;
+      rubricEl.innerHTML = renderRubricReportHtml(res, true);
+      rubricEl.classList.remove('hidden');
+      rubricEl.querySelector('.btn-open-key-inline')?.addEventListener('click', openAiKeyModal);
     }
 
     const listEl = document.getElementById('drillModelList');
-    listEl.innerHTML = evaluated.map(({ mp, kwStatus, hitThisPoint }, idx) => {
+    listEl.innerHTML = (res.evaluatedPoints || []).map(({ mp, kwStatus, hitThisPoint }, idx) => {
       const cardCls = directReveal ? '' : (hitThisPoint ? 'hit' : 'miss');
       const badgeHtml = directReveal
         ? ''
@@ -751,6 +840,266 @@
     setTimeout(() => {
       fb.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 60);
+  }
+
+  // ---------- NEW v10: 90-Mark Full Paper 1 Mock Exam ----------
+  function renderMockHistoryCard() {
+    const card = document.getElementById('mockHistoryCard');
+    const listEl = document.getElementById('mockHistoryList');
+    if (!card || !listEl || !window.HkeaaAiEngine) return;
+    const hist = window.HkeaaAiEngine.loadMockHistory();
+    if (hist.length === 0) {
+      card.classList.add('hidden');
+      return;
+    }
+    card.classList.remove('hidden');
+    document.getElementById('mockHistoryCount').textContent = `${hist.length} 份`;
+    listEl.innerHTML = hist.slice(0, 3).map((h) => `
+      <div class="mock-hist-row">
+        <div>
+          <strong>${escapeHtml(h.paperCode)}</strong>
+          <div class="muted-text" style="font-size:11.5px;">${escapeHtml(h.date)} · 用時 ${escapeHtml(h.timeUsed)}</div>
+        </div>
+        <div style="text-align:right;">
+          <strong style="color:var(--red-dark);">${h.totalScore} / 90 分（${h.pct}%）</strong>
+          <div style="font-size:11.5px;font-weight:700;color:#065F46;">預測 ${escapeHtml(h.grade)}</div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function formatTimerSec(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    return `${h}:${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+  }
+
+  function startMockTimer() {
+    clearInterval(mockTimerInterval);
+    mockTimerInterval = setInterval(() => {
+      if (mockTimerPaused || !mockPaper) return;
+      if (mockRemainingSec > 0) mockRemainingSec--;
+      const el = document.getElementById('mockTimerDisplay');
+      if (el) el.textContent = formatTimerSec(mockRemainingSec);
+    }, 1000);
+  }
+
+  function openFullMockExam(forceNew = false) {
+    if (!window.HkeaaAiEngine || examDrills.length < 8) {
+      showToast('題庫載入中，請稍候再試');
+      return;
+    }
+    if (!mockPaper || forceNew) {
+      mockPaper = window.HkeaaAiEngine.generateFullMockPaper(examDrills);
+      mockStep = 0;
+      mockRemainingSec = 135 * 60;
+      mockTimerPaused = false;
+    }
+    document.getElementById('mockOverlay').classList.remove('hidden');
+    document.getElementById('mockExamView').classList.remove('hidden');
+    document.getElementById('mockExamFooter').classList.remove('hidden');
+    document.getElementById('mockReportView').classList.add('hidden');
+    document.getElementById('mockTimerDisplay').textContent = formatTimerSec(mockRemainingSec);
+    document.getElementById('btnToggleMockTimer').textContent = mockTimerPaused ? '繼續' : '暫停';
+    renderMockStep();
+    startMockTimer();
+  }
+
+  function closeFullMockExam() {
+    saveMockCurrentAnswer();
+    clearInterval(mockTimerInterval);
+    document.getElementById('mockOverlay').classList.add('hidden');
+    renderMockHistoryCard();
+  }
+
+  function getMockStepKey(stepIdx) {
+    return ['part1A', 'part1B', 'part2A', 'part2B'][stepIdx] || 'part1A';
+  }
+
+  function getActiveMockQuestion(stepIdx) {
+    if (!mockPaper) return null;
+    if (stepIdx === 0) return mockPaper.part1A;
+    if (stepIdx === 1) return mockPaper.part1B;
+    if (stepIdx === 2) return mockPaper.part2AOptions[mockPaper.selected2AIdx];
+    return mockPaper.part2BOptions[mockPaper.selected2BIdx];
+  }
+
+  function saveMockCurrentAnswer() {
+    if (!mockPaper) return;
+    const ta = document.getElementById('mockAnswerTextarea');
+    if (ta) {
+      mockPaper.answers[getMockStepKey(mockStep)] = ta.value;
+    }
+  }
+
+  function renderMockStep() {
+    if (!mockPaper) return;
+    document.getElementById('mockPaperCodeLabel').textContent = `2027 預測卷編號：${mockPaper.paperCode}`;
+
+    // Update stepper states
+    document.querySelectorAll('#mockStepper .mock-step').forEach((btn, idx) => {
+      const hasAns = Boolean((mockPaper.answers[getMockStepKey(idx)] || '').trim());
+      btn.classList.toggle('active', idx === mockStep);
+      btn.classList.toggle('answered', hasAns);
+    });
+
+    // 3-choose-1 selector for steps 2 & 3
+    const chooseWrap = document.getElementById('mockChooseWrap');
+    const chooseList = document.getElementById('mockChooseList');
+    if (mockStep === 2 || mockStep === 3) {
+      const isA = mockStep === 2;
+      const opts = isA ? mockPaper.part2AOptions : mockPaper.part2BOptions;
+      const selIdx = isA ? mockPaper.selected2AIdx : mockPaper.selected2BIdx;
+      document.getElementById('mockChooseTitle').textContent = isA
+        ? '第二部分・甲部（上古至十九世紀中葉）：以下三題選答一題（25 分）'
+        : '第二部分・乙部（十九世紀中葉至二十世紀末）：以下三題選答一題（25 分）';
+      chooseList.innerHTML = '';
+      opts.forEach((opt, i) => {
+        const b = document.createElement('button');
+        b.className = `mock-choice-btn ${i === selIdx ? 'selected' : ''}`;
+        b.innerHTML = `<strong>第 ${opt.qNum} 題（${escapeHtml(opt.era)}）</strong>：${escapeHtml(opt.topic)}`;
+        b.addEventListener('click', () => {
+          saveMockCurrentAnswer();
+          if (isA) mockPaper.selected2AIdx = i;
+          else mockPaper.selected2BIdx = i;
+          renderMockStep();
+        });
+        chooseList.appendChild(b);
+      });
+      chooseWrap.classList.remove('hidden');
+    } else {
+      chooseWrap.classList.add('hidden');
+    }
+
+    const q = getActiveMockQuestion(mockStep);
+    if (!q) return;
+
+    document.getElementById('mockActiveTags').innerHTML = `
+      <span class="tag ${mockStep < 2 ? 'tag-part1' : 'tag-part2'}">${escapeHtml(q.mockLabel)}</span>
+      ${priorityBadgeHtml(q.priority || 1)}
+      <span class="tag tag-era">${escapeHtml(q.era)}</span>
+    `;
+    const srcEl = document.getElementById('mockActiveSource');
+    if (q.sourceMaterial) {
+      srcEl.innerHTML = `<strong>📜 試卷資料：</strong>${escapeHtml(q.sourceMaterial)}`;
+      srcEl.classList.remove('hidden');
+    } else {
+      srcEl.classList.add('hidden');
+    }
+    document.getElementById('mockActivePrompt').textContent = q.prompt.replace(/（\d+分）\s*$/, `（${q.mockMarks}分）`);
+
+    const ta = document.getElementById('mockAnswerTextarea');
+    ta.value = mockPaper.answers[getMockStepKey(mockStep)] || '';
+    document.getElementById('mockCharCount').textContent = `${ta.value.trim().length} 字`;
+
+    document.getElementById('btnMockPrev').disabled = mockStep === 0;
+    document.getElementById('btnMockNext').classList.toggle('hidden', mockStep === 3);
+    document.getElementById('btnMockSubmit').classList.toggle('hidden', mockStep !== 3);
+    document.getElementById('mockExamView').scrollTop = 0;
+  }
+
+  async function submitFullMockPaper() {
+    saveMockCurrentAnswer();
+    if (!mockPaper) return;
+    const parts = [
+      { key: 'part1A', q: mockPaper.part1A, ans: mockPaper.answers.part1A || '' },
+      { key: 'part1B', q: mockPaper.part1B, ans: mockPaper.answers.part1B || '' },
+      { key: 'part2A', q: mockPaper.part2AOptions[mockPaper.selected2AIdx], ans: mockPaper.answers.part2A || '' },
+      { key: 'part2B', q: mockPaper.part2BOptions[mockPaper.selected2BIdx], ans: mockPaper.answers.part2B || '' }
+    ];
+
+    const anyAnswered = parts.some((p) => p.ans.trim().length > 0);
+    if (!anyAnswered) {
+      showToast('請最少作答其中一部分再交卷！');
+      return;
+    }
+
+    const btnSub = document.getElementById('btnMockSubmit');
+    const hasKey = Boolean(window.HkeaaAiEngine.getApiKey());
+    if (btnSub) {
+      btnSub.disabled = true;
+      btnSub.textContent = hasKey ? '🤖 Gemini AI 正在逐題批改全卷...' : '🤖 正在按考評局評分準則批改全卷...';
+    }
+
+    const results = [];
+    try {
+      for (const p of parts) {
+        const r = hasKey && p.ans.trim()
+          ? await window.HkeaaAiEngine.gradeWithGemini(p.q, p.ans, p.q.mockMarks)
+          : window.HkeaaAiEngine.gradeLocalHkeaa(p.q, p.ans, p.q.mockMarks);
+        results.push({ ...p, res: r });
+      }
+    } finally {
+      if (btnSub) {
+        btnSub.disabled = false;
+        btnSub.textContent = '🤖 交卷・AI 批改全卷 (90分)';
+      }
+    }
+
+    mockTimerPaused = true;
+    const totalScore = results.reduce((sum, x) => sum + x.res.score, 0);
+    const pct = Math.round((totalScore / 90) * 100);
+    const level = window.HkeaaAiEngine.getHkeaaLevel(pct);
+    const usedSec = Math.max(0, 135 * 60 - mockRemainingSec);
+    const timeUsed = `${Math.floor(usedSec / 60)} 分 ${usedSec % 60} 秒`;
+
+    window.HkeaaAiEngine.saveMockHistory({
+      paperCode: mockPaper.paperCode,
+      date: todayStr(),
+      totalScore,
+      pct,
+      grade: level.grade,
+      timeUsed
+    });
+    renderMockHistoryCard();
+
+    document.getElementById('mockReportHero').innerHTML = `
+      <div style="font-size:12.5px;opacity:0.9;">📋 考評局試卷一（歷代發展）全卷評分報告 · ${escapeHtml(mockPaper.paperCode)}</div>
+      <div class="mock-report-score">${totalScore} <span style="font-size:18px;font-weight:700;">/ 90 分（${pct}%）</span></div>
+      <div style="font-size:15px;font-weight:800;color:#FDE68A;">預測試卷一等級：${escapeHtml(level.grade)}（${escapeHtml(level.band)}）</div>
+      <div style="font-size:12px;opacity:0.88;margin-top:6px;">
+        必答甲 ${results[0].res.score}/20 · 必答乙 ${results[1].res.score}/20 · 選答甲 ${results[2].res.score}/25 · 選答乙 ${results[3].res.score}/25 · 用時 ${escapeHtml(timeUsed)}
+      </div>
+    `;
+
+    document.getElementById('mockReportParts').innerHTML = results.map(({ q, res }) => {
+      const modelHtml = (q.modelPoints || []).map((mp, idx) => `
+        <div class="drill-model-card" style="margin-top:8px;">
+          <div class="drill-model-point">Point ${idx + 1}：${escapeHtml(mp.point)}</div>
+          <ul class="drill-example-list">${(mp.examples || []).map((e) => `<li>${escapeHtml(e)}</li>`).join('')}</ul>
+        </div>
+      `).join('');
+      return `
+        <div class="mock-part-report-card">
+          <div class="q-tags" style="margin-bottom:6px;">
+            <span class="tag ${q.mockMarks === 20 ? 'tag-part1' : 'tag-part2'}">${escapeHtml(q.mockLabel)}</span>
+            <span class="tag tag-era">${escapeHtml(q.era)}</span>
+          </div>
+          <h4 style="margin:0 0 8px;font-size:14.5px;">${escapeHtml(q.topic)}</h4>
+          <div class="ai-rubric-report" style="margin-bottom:8px;">${renderRubricReportHtml(res, false)}</div>
+          <details>
+            <summary style="cursor:pointer;font-size:13px;font-weight:800;color:var(--red-dark);">👁️ 展開本題 5** 參考 Point 與史例</summary>
+            ${modelHtml}
+          </details>
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('mockExamView').classList.add('hidden');
+    document.getElementById('mockExamFooter').classList.add('hidden');
+    document.getElementById('mockReportView').classList.remove('hidden');
+    document.getElementById('mockReportView').scrollTop = 0;
+  }
+
+  function openAiKeyModal() {
+    const key = window.HkeaaAiEngine?.getApiKey() || '';
+    document.getElementById('aiKeyInput').value = key;
+    document.getElementById('aiKeyStatus').textContent = key
+      ? '目前模式：✨ Gemini 2.5 Flash 實時深度評改（已連接 API Key）'
+      : '目前模式：🤖 內建考評局評分引擎（免費離線）';
+    document.getElementById('aiKeyOverlay').classList.remove('hidden');
   }
 
   // ---------- Existing Flashcards / Topics / Mistakes / Manage ----------
@@ -1624,15 +1973,242 @@
     document.getElementById('addFieldsMatch').classList.toggle('hidden', t !== 'match');
   }
 
+  // ---------- NEW v8/v10: Pure Historical Examples Vault ----------
+  const TAB_LABELS = {
+    home: '主頁',
+    drill: '操卷',
+    flashcards: '閃卡',
+    topics: '課題',
+    mistakes: '錯題',
+    manage: '題庫'
+  };
+
+  function switchToTab(target) {
+    lastActiveTab = target;
+    document.querySelectorAll('.nav-item').forEach((b) => b.classList.toggle('active', b.dataset.target === target));
+    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === target));
+    document.getElementById('btnHeaderExamples')?.classList.remove('active');
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function openExamplesTab() {
+    const exPanel = document.getElementById('tab-examples');
+    if (exPanel && exPanel.classList.contains('active')) {
+      switchToTab(lastActiveTab || 'home');
+      return;
+    }
+    const activeNav = document.querySelector('.nav-item.active');
+    if (activeNav?.dataset?.target) {
+      lastActiveTab = activeNav.dataset.target;
+    }
+    document.querySelectorAll('.nav-item').forEach((b) => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === 'examples'));
+    document.getElementById('btnHeaderExamples')?.classList.add('active');
+    const backBtn = document.getElementById('btnExBackHome');
+    if (backBtn) {
+      backBtn.textContent = `← 返回${TAB_LABELS[lastActiveTab] || '上一頁'}`;
+    }
+    renderExamplesTab();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function exampleTagIcon(tag) {
+    const map = { '數據': '📊', '條約': '📜', '人物': '👤', '制度': '🏛️', '事件': '⚔️' };
+    return `${map[tag] || '📌'} ${tag}`;
+  }
+
+  function renderExamplesTab() {
+    const listEl = document.getElementById('exList');
+    if (!listEl) return;
+
+    const eraSelect = document.getElementById('exEraFilter');
+    if (eraSelect) {
+      const eras = Array.from(new Set(examples.map((e) => e.era)));
+      const prev = eraSelect.value;
+      eraSelect.innerHTML = '<option value="all">全部時期</option>' +
+        eras.map((e) => `<option value="${escapeHtml(e)}">${escapeHtml(e)}</option>`).join('');
+      if (eras.includes(prev)) eraSelect.value = prev;
+    }
+
+    const savedSet = new Set(savedExampleIds);
+    const savedValid = examples.filter((e) => savedSet.has(e.id)).length;
+    document.getElementById('exHeroStat').textContent = `已收藏 ${savedValid} / ${examples.length} 條`;
+
+    const query = (document.getElementById('exSearch')?.value || '').trim().toLowerCase();
+    const filtered = examples.filter((e) => {
+      if (exEraFilter !== 'all' && e.era !== exEraFilter) return false;
+      if (exFilter === 'p1' && (e.priority || 3) !== 1) return false;
+      if (exFilter === 'hotTopic' && !e.isHotTopic) return false;
+      if (exFilter === 'saved' && !savedSet.has(e.id)) return false;
+      if (['數據', '條約', '人物', '制度', '事件'].includes(exFilter) && e.tag !== exFilter) return false;
+      if (query) {
+        const hay = `${e.era} ${e.topic} ${e.title} ${(e.facts || []).join(' ')} ${(e.dseYears || []).join(' ')}`.toLowerCase();
+        if (!hay.includes(query)) return false;
+      }
+      return true;
+    });
+
+    document.getElementById('exCountInfo').textContent = `顯示 ${filtered.length} / ${examples.length} 條史實例子`;
+
+    if (filtered.length === 0) {
+      listEl.innerHTML = `<div class="empty-state"><div class="empty-emoji">📚</div><p>找不到符合條件的史實例子，試試切換篩選或清空搜尋。</p></div>`;
+      return;
+    }
+
+    listEl.innerHTML = '';
+    filtered.forEach((ex) => {
+      const isSaved = savedSet.has(ex.id);
+      const yearsHtml = Array.isArray(ex.dseYears) && ex.dseYears.length > 0
+        ? `<div class="topic-years" style="margin-bottom:8px;">📅 DSE：${ex.dseYears.slice(0, 5).map(escapeHtml).join(' · ')}</div>`
+        : '';
+      const card = document.createElement('div');
+      card.className = 'ex-card';
+      card.innerHTML = `
+        <div class="ex-card-top">
+          <div class="ex-card-tags">
+            ${priorityBadgeHtml(ex.priority || 3)}
+            ${ex.isHotTopic ? '<span class="tag tag-hot">🔥 大熱課題</span>' : ''}
+            <span class="tag tag-ex-kind">${escapeHtml(exampleTagIcon(ex.tag))}</span>
+          </div>
+          <button class="ex-bookmark-btn ${isSaved ? 'saved' : ''}">${isSaved ? '★ 已收藏' : '☆ 收藏'}</button>
+        </div>
+        <h3 class="ex-card-title">${escapeHtml(ex.title)}</h3>
+        <div class="ex-card-sub">${escapeHtml(ex.era)} · ${escapeHtml(ex.topic)}</div>
+        ${yearsHtml}
+        <div class="ex-facts-wrap ${exMaskMode ? 'masked' : ''}">
+          <div class="ex-mask-cover">👆 點擊顯示具體史實與數據</div>
+          <ul class="ex-facts-list">
+            ${(ex.facts || []).map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+          </ul>
+        </div>
+      `;
+      card.querySelector('.ex-bookmark-btn').addEventListener('click', () => {
+        if (savedExampleIds.includes(ex.id)) {
+          savedExampleIds = savedExampleIds.filter((id) => id !== ex.id);
+          showToast('已取消收藏');
+        } else {
+          savedExampleIds.push(ex.id);
+          showToast('⭐ 已收藏史實例子');
+        }
+        saveSavedExamples();
+        renderHome();
+        renderExamplesTab();
+      });
+      const wrap = card.querySelector('.ex-facts-wrap');
+      card.querySelector('.ex-mask-cover').addEventListener('click', () => {
+        wrap.classList.remove('masked');
+      });
+      listEl.appendChild(card);
+    });
+  }
+
   // ---------- Events ----------
   function bindEvents() {
     document.querySelectorAll('.nav-item').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const target = btn.dataset.target;
-        document.querySelectorAll('.nav-item').forEach((b) => b.classList.toggle('active', b === btn));
-        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.dataset.tab === target));
-        window.scrollTo({ top: 0, behavior: 'instant' });
+        switchToTab(btn.dataset.target);
       });
+    });
+
+    document.getElementById('btnHeaderExamples')?.addEventListener('click', openExamplesTab);
+    document.getElementById('btnGoExamples')?.addEventListener('click', openExamplesTab);
+    document.getElementById('btnExBackHome')?.addEventListener('click', () => {
+      switchToTab(lastActiveTab || 'home');
+    });
+
+    // NEW v10: Full Paper Mock Exam & AI Key Settings events
+    document.getElementById('btnStartFullMock')?.addEventListener('click', () => openFullMockExam(false));
+    document.getElementById('btnCloseMock')?.addEventListener('click', closeFullMockExam);
+    document.getElementById('btnMockFinishClose')?.addEventListener('click', closeFullMockExam);
+    document.getElementById('btnRegenMockPaper')?.addEventListener('click', () => {
+      if (confirm('重新生成一套全新的 2027 試卷一（90分）預測模擬試卷？現有草稿會重設。')) {
+        openFullMockExam(true);
+        showToast('已生成全新 90 分預測卷！');
+      }
+    });
+    document.getElementById('btnMockNewAfterReport')?.addEventListener('click', () => {
+      openFullMockExam(true);
+      showToast('已生成全新 90 分預測卷！');
+    });
+    document.getElementById('btnMockBackToEdit')?.addEventListener('click', () => {
+      document.getElementById('mockReportView').classList.add('hidden');
+      document.getElementById('mockExamView').classList.remove('hidden');
+      document.getElementById('mockExamFooter').classList.remove('hidden');
+    });
+    document.getElementById('btnToggleMockTimer')?.addEventListener('click', () => {
+      mockTimerPaused = !mockTimerPaused;
+      document.getElementById('btnToggleMockTimer').textContent = mockTimerPaused ? '繼續' : '暫停';
+    });
+    document.querySelectorAll('#mockStepper .mock-step').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        saveMockCurrentAnswer();
+        mockStep = Number(btn.dataset.mstep || 0);
+        renderMockStep();
+      });
+    });
+    document.getElementById('mockAnswerTextarea')?.addEventListener('input', (e) => {
+      saveMockCurrentAnswer();
+      document.getElementById('mockCharCount').textContent = `${e.target.value.trim().length} 字`;
+    });
+    document.getElementById('btnMockPrev')?.addEventListener('click', () => {
+      saveMockCurrentAnswer();
+      if (mockStep > 0) {
+        mockStep--;
+        renderMockStep();
+      }
+    });
+    document.getElementById('btnMockNext')?.addEventListener('click', () => {
+      saveMockCurrentAnswer();
+      if (mockStep < 3) {
+        mockStep++;
+        renderMockStep();
+      }
+    });
+    document.getElementById('btnMockSubmit')?.addEventListener('click', submitFullMockPaper);
+
+    document.getElementById('btnOpenAiKeyModal')?.addEventListener('click', openAiKeyModal);
+    document.getElementById('btnCloseAiKey')?.addEventListener('click', () => {
+      document.getElementById('aiKeyOverlay').classList.add('hidden');
+    });
+    document.getElementById('btnSaveAiKey')?.addEventListener('click', () => {
+      const val = document.getElementById('aiKeyInput').value.trim();
+      window.HkeaaAiEngine.setApiKey(val);
+      document.getElementById('aiKeyOverlay').classList.add('hidden');
+      showToast(val ? '✨ 已儲存 Gemini API Key，將啟用實時深度批改' : '🤖 已切換為免費離線考評局評分引擎');
+    });
+    document.getElementById('btnClearAiKey')?.addEventListener('click', () => {
+      window.HkeaaAiEngine.setApiKey('');
+      document.getElementById('aiKeyInput').value = '';
+      document.getElementById('aiKeyStatus').textContent = '目前模式：🤖 內建考評局評分引擎（免費離線）';
+      showToast('已清除 API Key');
+    });
+    document.getElementById('btnExToggleMask')?.addEventListener('click', () => {
+      exMaskMode = !exMaskMode;
+      const btn = document.getElementById('btnExToggleMask');
+      btn.textContent = exMaskMode ? '👁️ 關閉背誦遮罩' : '🙈 開啟背誦遮罩';
+      renderExamplesTab();
+      showToast(exMaskMode ? '已開啟背誦遮罩，點擊卡片即可揭曉史例' : '已顯示全部史實例子');
+    });
+    document.getElementById('btnExStartQuiz')?.addEventListener('click', () => {
+      const pool = questions.filter((q) => {
+        if (exEraFilter !== 'all' && q.era !== exEraFilter) return false;
+        return q.examType === '史實數據與條約' || q.category === '史實例子' || q.category === '關鍵數據';
+      });
+      const fallback = pool.length > 0 ? pool : questions.filter((q) => q.examType === '史實數據與條約');
+      const label = exEraFilter === 'all' ? '📚 史實例子快測（全時期）' : `📚 史實例子快測 · ${exEraFilter}`;
+      startQuiz(shuffle(fallback).slice(0, 10), label, false);
+    });
+    document.querySelectorAll('#exFilterBar .chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        exFilter = chip.dataset.exfilter;
+        document.querySelectorAll('#exFilterBar .chip').forEach((c) => c.classList.toggle('active', c === chip));
+        renderExamplesTab();
+      });
+    });
+    document.getElementById('exSearch')?.addEventListener('input', renderExamplesTab);
+    document.getElementById('exEraFilter')?.addEventListener('change', (e) => {
+      exEraFilter = e.target.value;
+      renderExamplesTab();
     });
 
     document.getElementById('btnStartDaily').addEventListener('click', () => {
@@ -1913,7 +2489,7 @@
     document.getElementById('addQuestionForm').addEventListener('submit', handleAddFormSubmit);
 
     document.getElementById('btnCopyPrompt').addEventListener('click', () => {
-      const promptText = `請根據我提供的 HKDSE 中國歷史課題內容，以繁體中文出 10 條練習題（包含 mc 選擇題、tf 是非題、match 配對題，重點考核史實例子、關鍵數據及人物制度），只輸出以下 JSON 陣列格式，題目與解析中切勿標明資料來源：\n[\n  {"era":"近代史：新中國","topic":"改革開放","type":"mc","category":"關鍵數據","isHot":true,"dseYears":["2025","2023"],"question":"...","options":["A","B","C","D"],"answer":0,"explanation":"...","keyPoint":"經濟特區"}\n]`;
+      const promptText = `請根據我提供的 HKDSE 中國歷史試卷一（歷代發展）課題內容，以繁體中文出 10 條練習題（包含 mc 選擇題、tf 是非題、match 配對題，重點考核史實例子、關鍵數據及人物制度），只輸出以下 JSON 陣列格式，題目與解析中切勿標明資料來源：\n[\n  {"era":"乙部：新中國","topic":"改革開放","type":"mc","category":"關鍵數據","isHot":true,"dseYears":["2025","2023"],"question":"...","options":["A","B","C","D"],"answer":0,"explanation":"...","keyPoint":"經濟特區"}\n]`;
       navigator.clipboard?.writeText(promptText).then(() => {
         showToast('已複製出題格式指令！');
       }).catch(() => {
@@ -1925,7 +2501,7 @@
     document.getElementById('btnFillSample').addEventListener('click', () => {
       const sample = [
         {
-          era: '古代史：唐宋',
+          era: '甲部：隋唐',
           topic: '安史之亂',
           type: 'mc',
           category: '關鍵數據',

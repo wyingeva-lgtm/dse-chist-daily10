@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=10" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -21,13 +21,16 @@
         <span class="seal-badge" aria-hidden="true">史</span>
         <div>
           <h1 class="app-title">DSE 中史每日十題</h1>
-          <p class="app-subtitle" id="headerDate">HKDSE 中國歷史碎片溫習</p>
+          <p class="app-subtitle" id="headerDate">HKDSE 中國歷史 試卷一（歷代發展）</p>
         </div>
       </div>
-      <div class="streak-pill" id="headerStreak" title="每日連勝天數">
-        <span class="streak-flame">🔥</span>
-        <span id="streakCount">0</span>
-        <span class="streak-unit">天</span>
+      <div class="header-right-actions">
+        <button class="header-ex-btn" id="btnHeaderExamples" title="打開史實例子速查庫">📚 史例</button>
+        <div class="streak-pill" id="headerStreak" title="每日連勝天數">
+          <span class="streak-flame">🔥</span>
+          <span id="streakCount">0</span>
+          <span class="streak-unit">天</span>
+        </div>
       </div>
     </header>
 
@@ -42,7 +45,7 @@
             <span class="hero-count" id="dailyProgressText">0 / 10 題</span>
           </div>
           <h2 class="hero-title">每日十題打卡</h2>
-          <p class="hero-desc" id="dailyHeroDesc">完整涵蓋甲部（西周至明清）及乙部（晚清至新中國及對外關係）共 14 大時期考點，每日 3 分鐘保持手感。</p>
+          <p class="hero-desc" id="dailyHeroDesc">對應考評局試卷一（歷代發展）：涵蓋甲部（上古至十九世紀中葉）及乙部（十九世紀中葉至二十世紀末）共 14 大時期，每日 3 分鐘保持手感。</p>
           <div class="progress-track hero-progress">
             <div class="progress-fill" id="dailyProgressBar" style="width: 0%"></div>
           </div>
@@ -74,6 +77,18 @@
             </div>
           </div>
           <span class="fc-banner-arrow">翻卡 →</span>
+        </button>
+
+        <!-- NEW v8: Pure Historical Examples Vault Banner -->
+        <button class="ex-home-banner" id="btnGoExamples">
+          <div class="fc-banner-left">
+            <span class="ex-banner-icon">📚</span>
+            <div>
+              <div class="ex-banner-title">史實例子速查庫（純史例・零廢話）</div>
+              <div class="ex-banner-sub" id="homeExSub">只收錄數據・條約・人物・制度 · 共 0 條</div>
+            </div>
+          </div>
+          <span class="ex-banner-arrow">速查 →</span>
         </button>
 
         <!-- 7-Day Check-in Strip -->
@@ -165,15 +180,31 @@
       <section class="tab-panel" id="tab-drill" data-tab="drill">
         <div class="drill-hero-card">
           <div class="drill-hero-top">
-            <span class="drill-hero-badge">📝 DSE 卷一操卷實戰</span>
+            <span class="drill-hero-badge">📝 試卷一（歷代發展）操卷</span>
             <span class="drill-hero-stat" id="drillHeroStat">已掌握 0 / 0 題</span>
           </div>
           <h2 class="drill-hero-title">速寫 Point 名 ＋ 史例快檢</h2>
-          <p class="drill-hero-desc">整合歷屆 DSE 真題與 2027 單數年高危預測題。每題只需寫出核心 Point 及例子，系統即時比對關鍵詞並展示 5** 評分框架。</p>
-          <div class="drill-hero-actions">
+          <p class="drill-hero-desc">按考評局試卷一結構編排：整合歷屆真題與 2027 高危預測題。每題只需寫出核心 Point 及例子，系統即時比對關鍵詞並展示 5** 評分框架。</p>
+          <div class="hkeaa-dist-box">
+            <div class="hkeaa-dist-title">🏛️ 考評局卷一考核分佈（佔全科 70% · 2小時15分）</div>
+            <div class="hkeaa-dist-row">• <strong>第一部分（必答題）</strong>：1 題涵蓋甲、乙部（佔 40 分）</div>
+            <div class="hkeaa-dist-row">• <strong>第二部分（選答題）</strong>：甲部（上古至十九世紀中葉）3 選 1（25 分）＋ 乙部（十九世紀中葉至二十世紀末）3 選 1（25 分）</div>
+          </div>
+          <div class="drill-hero-actions drill-hero-actions-wrap">
+            <button class="btn btn-mock-primary" id="btnStartFullMock">📋 AI 生成全卷模擬（90分）</button>
             <button class="btn btn-drill-primary" id="btnDrillPredict2027">🔮 連操 2027 預測題</button>
             <button class="btn btn-drill-ghost" id="btnDrillRandom5">🎲 隨機抽 5 題</button>
+            <button class="btn btn-drill-ghost" id="btnOpenAiKeyModal">⚙️ AI 批改設定</button>
           </div>
+        </div>
+
+        <!-- Mock Exam History Summary (shown when user has past mock runs) -->
+        <div class="card mock-history-card hidden" id="mockHistoryCard">
+          <div class="card-head">
+            <h3>📋 最近全卷模擬成績（滿分 90 分）</h3>
+            <span class="muted-text" id="mockHistoryCount">0 份</span>
+          </div>
+          <div id="mockHistoryList" class="mock-history-list"></div>
         </div>
 
         <div class="filter-bar" id="drillFilterBar">
@@ -181,8 +212,10 @@
           <button class="chip chip-predict" data-dfilter="predict2027">🔮 2027 預測</button>
           <button class="chip chip-pp" data-dfilter="pastpaper">📄 歷屆真題</button>
           <button class="chip chip-p1" data-dfilter="p1">⭐⭐⭐ 必溫</button>
-          <button class="chip" data-dfilter="secA">甲部古代史</button>
-          <button class="chip" data-dfilter="secB">乙部近代史</button>
+          <button class="chip" data-dfilter="part1">📌 第一部分・必答</button>
+          <button class="chip" data-dfilter="part2">📝 第二部分・選答</button>
+          <button class="chip" data-dfilter="secA">甲部（上古至19世紀中）</button>
+          <button class="chip" data-dfilter="secB">乙部（19世紀中至20世紀末）</button>
           <button class="chip" data-dfilter="review">🔖 待重操</button>
           <button class="chip" data-dfilter="unpracticed">🆕 未操過</button>
         </div>
@@ -323,7 +356,7 @@
             <h3>新增自訂題目</h3>
             <div class="form-row">
               <label>時期／大單元</label>
-              <input type="text" id="addEra" class="input" list="eraSuggestions" placeholder="例如：古代史：秦漢 或 近代史：新中國" required />
+              <input type="text" id="addEra" class="input" list="eraSuggestions" placeholder="例如：甲部：秦漢 或 乙部：新中國" required />
               <datalist id="eraSuggestions"></datalist>
             </div>
             <div class="form-row">
@@ -446,6 +479,47 @@
           </div>
         </div>
       </section>
+      <!-- TAB 7 (NEW v8): PURE HISTORICAL EXAMPLES VAULT -->
+      <section class="tab-panel" id="tab-examples" data-tab="examples">
+        <div class="ex-hero-card">
+          <div class="drill-hero-top">
+            <span class="drill-hero-badge">📚 純史實例子庫</span>
+            <span class="drill-hero-stat" id="exHeroStat">已收藏 0 / 0 條</span>
+          </div>
+          <h2 class="drill-hero-title">只收錄具體史實・數據・條約・人物</h2>
+          <p class="drill-hero-desc">專為 DSE 論述舉例打造，覆蓋甲乙部 14 大時期。可開啟「背誦遮罩」自測記憶，或一鍵收藏考前必背史例。</p>
+          <div class="drill-hero-actions">
+            <button class="btn btn-ex-primary" id="btnExToggleMask">🙈 開啟背誦遮罩</button>
+            <button class="btn btn-drill-ghost" id="btnExStartQuiz">🎲 史例快測 10 題</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="exFilterBar">
+          <button class="chip active" data-exfilter="all">全部史例</button>
+          <button class="chip chip-p1" data-exfilter="p1">⭐⭐⭐ 必溫</button>
+          <button class="chip chip-hot" data-exfilter="hotTopic">🔥 大熱課題</button>
+          <button class="chip" data-exfilter="數據">📊 數據</button>
+          <button class="chip" data-exfilter="條約">📜 條約</button>
+          <button class="chip" data-exfilter="人物">👤 人物</button>
+          <button class="chip" data-exfilter="制度">🏛️ 制度</button>
+          <button class="chip" data-exfilter="事件">⚔️ 事件</button>
+          <button class="chip chip-hottype" data-exfilter="saved">⭐ 已收藏</button>
+        </div>
+
+        <div class="search-row" style="margin-bottom: 10px;">
+          <input type="search" id="exSearch" class="input" placeholder="搜尋年份、條約、數據、人物或課題..." />
+          <select id="exEraFilter" class="input select-sm">
+            <option value="all">全部時期</option>
+          </select>
+        </div>
+
+        <div class="drill-list-bar">
+          <span class="muted-text" id="exCountInfo">顯示 0 條史實例子</span>
+          <button class="btn btn-outline btn-sm" id="btnExBackHome">← 返回上一頁</button>
+        </div>
+
+        <div id="exList" class="ex-list"></div>
+      </section>
     </main>
 
     <!-- Bottom Tab Navigation (6 compact tabs) -->
@@ -499,7 +573,7 @@
             <span class="tag tag-p1 hidden" id="qPriorityTag">⭐⭐⭐ 必溫</span>
             <span class="tag tag-hot hidden" id="qHotTopicTag">🔥 大熱課題</span>
             <span class="tag tag-hottype hidden" id="qHotTypeTag">🎯 大熱題型</span>
-            <span class="tag tag-era" id="qEraTag">古代史：秦漢</span>
+            <span class="tag tag-era" id="qEraTag">甲部：秦漢</span>
             <span class="tag tag-topic" id="qTopicTag">秦始皇統治政策</span>
             <span class="tag tag-type" id="qTypeTag">選擇題</span>
             <span class="tag tag-cat hidden" id="qCatTag">史實例子</span>
@@ -589,7 +663,7 @@
             </div>
 
             <div class="drill-check-bar">
-              <button class="btn btn-drill-primary btn-lg btn-block" id="btnCheckDrill">🔍 核對答案 ＆ 關鍵詞快檢</button>
+              <button class="btn btn-drill-primary btn-lg btn-block" id="btnCheckDrill">🤖 AI 考評局自動批改（給分＋評語）</button>
               <button class="btn btn-outline btn-block" id="btnRevealDrillDirect">👁️ 直接展開參考 Point ＆ 史例</button>
             </div>
           </div>
@@ -597,6 +671,7 @@
           <!-- Feedback & Model Answer Area -->
           <div class="drill-feedback hidden" id="drillFeedbackArea">
             <div class="drill-score-banner" id="drillScoreBanner"></div>
+            <div class="ai-rubric-report hidden" id="drillRubricReport"></div>
             <div class="drill-model-list" id="drillModelList"></div>
             <div class="drill-tips-box hidden" id="drillTipsBox"></div>
           </div>
@@ -611,13 +686,110 @@
       </div>
     </div>
 
+    <!-- NEW v10: Full-Screen 90-Mark Full Paper 1 Mock Exam Modal -->
+    <div class="quiz-overlay hidden" id="mockOverlay" role="dialog" aria-modal="true">
+      <div class="quiz-shell">
+        <div class="quiz-header mock-header">
+          <button class="icon-btn" id="btnCloseMock" aria-label="退出全卷模擬">✕</button>
+          <div class="quiz-progress-wrap">
+            <div class="quiz-meta-row">
+              <span class="quiz-mode-label" id="mockPaperTitle">📋 試卷一全卷模擬（90分）</span>
+              <div class="mock-timer-wrap">
+                <span class="mock-timer-pill" id="mockTimerDisplay">2:15:00</span>
+                <button class="btn btn-ghost btn-xs" id="btnToggleMockTimer">暫停</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mock Exam Taking View -->
+        <div class="quiz-body" id="mockExamView">
+          <div class="mock-toolbar-row">
+            <span class="muted-text" id="mockPaperCodeLabel">試卷編號：2027-PRED</span>
+            <button class="btn btn-outline btn-sm" id="btnRegenMockPaper">🔄 重新生成一套預測卷</button>
+          </div>
+
+          <div class="mock-stepper" id="mockStepper">
+            <button class="mock-step active" data-mstep="0">① 必答甲<br/><span>20分</span></button>
+            <button class="mock-step" data-mstep="1">② 必答乙<br/><span>20分</span></button>
+            <button class="mock-step" data-mstep="2">③ 選答甲<br/><span>3選1・25分</span></button>
+            <button class="mock-step" data-mstep="3">④ 選答乙<br/><span>3選1・25分</span></button>
+          </div>
+
+          <!-- 3-Choose-1 Selector (visible only on steps 2 & 3) -->
+          <div class="mock-choose-wrap hidden" id="mockChooseWrap">
+            <div class="mock-choose-title" id="mockChooseTitle">請於以下三題選答一題（25 分）：</div>
+            <div class="mock-choose-list" id="mockChooseList"></div>
+          </div>
+
+          <!-- Active Question Card -->
+          <div class="mock-q-card">
+            <div class="q-tags" id="mockActiveTags"></div>
+            <div class="drill-source-box hidden" id="mockActiveSource"></div>
+            <h3 class="drill-prompt-text" id="mockActivePrompt">題目載入中...</h3>
+          </div>
+
+          <!-- Full Essay Response Area -->
+          <div class="mock-answer-box">
+            <div class="drill-input-head">
+              <span class="drill-input-title" id="mockAnswerLabel">✍️ 完整作答區（支援分段寫 Point 名、史例與論證）</span>
+              <span class="muted-text" id="mockCharCount">0 字</span>
+            </div>
+            <textarea id="mockAnswerTextarea" class="input textarea mock-textarea" rows="8" placeholder="請按考評局試卷一要求分點作答（建議寫出 3–4 個清晰 Point 名，每個 Point 配以具體史實人物、年份、條約或數據，並扣回題目要求分析）..."></textarea>
+          </div>
+        </div>
+
+        <div class="quiz-footer mock-footer" id="mockExamFooter">
+          <button class="btn btn-outline" id="btnMockPrev">← 上一部分</button>
+          <button class="btn btn-primary" id="btnMockNext">下一部分 →</button>
+          <button class="btn btn-drill-primary hidden" id="btnMockSubmit">🤖 交卷・AI 批改全卷 (90分)</button>
+        </div>
+
+        <!-- Mock Exam HKEAA Grading Report View -->
+        <div class="quiz-body hidden" id="mockReportView">
+          <div class="mock-report-hero" id="mockReportHero"></div>
+          <div class="mock-report-parts" id="mockReportParts"></div>
+          <div class="mock-report-actions">
+            <button class="btn btn-drill-primary btn-lg btn-block" id="btnMockNewAfterReport">🔄 再生成新一套 90 分預測卷</button>
+            <button class="btn btn-outline btn-block" id="btnMockBackToEdit">✏️ 返回檢視／修改作答</button>
+            <button class="btn btn-ghost btn-block" id="btnMockFinishClose">返回操卷主頁</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional Gemini API Key Settings Modal -->
+    <div class="quiz-overlay hidden" id="aiKeyOverlay" role="dialog" aria-modal="true">
+      <div class="ai-key-sheet">
+        <div class="card-head">
+          <h3>⚙️ AI 考評局自動批改設定</h3>
+          <button class="icon-btn" id="btnCloseAiKey" aria-label="關閉">✕</button>
+        </div>
+        <p class="muted-text" style="margin-bottom: 10px; line-height: 1.55;">
+          系統已內建<strong>免費離線考評局評分引擎</strong>（按審題覆蓋、史實例證、論證深度、組織條理自動給分及評語，免設定即用）。<br/>
+          如希望升級至 <strong>Gemini 2.5 Flash 實時深度閱卷</strong>，可選填你自己的免費 Google AI Studio API Key（只儲存在你的手機瀏覽器本機，不會上傳至任何伺服器）：
+        </p>
+        <div class="form-row">
+          <label>Gemini API Key（可選填）</label>
+          <input type="password" id="aiKeyInput" class="input" placeholder="AIzaSy...（留空即使用內建離線考評局批改）" />
+        </div>
+        <div class="muted-text small-info" id="aiKeyStatus">目前模式：內建考評局評分引擎（免費離線）</div>
+        <div class="btn-row" style="margin-top: 12px;">
+          <button class="btn btn-primary" id="btnSaveAiKey">儲存設定</button>
+          <button class="btn btn-outline" id="btnClearAiKey">清除金鑰</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Toast Notification -->
     <div class="toast hidden" id="toast"></div>
   </div>
 
-  <script src="./questions.js"></script>
-  <script src="./flashcards.js"></script>
-  <script src="./exam_drill.js"></script>
-  <script src="./app.js"></script>
+  <script src="./questions.js?v=10"></script>
+  <script src="./flashcards.js?v=10"></script>
+  <script src="./exam_drill.js?v=10"></script>
+  <script src="./examples.js?v=10"></script>
+  <script src="./ai_grader_mock.js?v=10"></script>
+  <script src="./app.js?v=10"></script>
 </body>
 </html>
